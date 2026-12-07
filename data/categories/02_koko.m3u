@@ -22,7 +22,7 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://kocet.my.id/pisiompus/oh/wd.php?id=1
+#KODIPROP:inputstream.adaptive.license_key=https://visionplus.vannyruru.workers.dev/?id=1&exp=1797202421995&sig=ToKZe77cnmggqCkV1BE2PjVrP4Ccn5-lt8ILjjwWXwo|R{SSM}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
@@ -42,14 +42,14 @@ https://vididi.bonetv.biz.id/index.mpd?q=204&ext=dash&x=1794938943&k=35b1c928caf
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://kocet.my.id/pisiompus/oh/wd.php?id=8
+#KODIPROP:inputstream.adaptive.license_key=https://visionplus.vannyruru.workers.dev/?id=8&exp=1797203209325&sig=VfvNFYb3Bn9c7i93pm_7W6MOKOEvr7Y1groEzzExfuI|R{SSM}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD OXY
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=sctv
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VD
+##EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VD
 ##KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -69,7 +69,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
-#EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD OXY
+##EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD OXY
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=Indosiar
 
@@ -102,20 +102,21 @@ EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 ##https://rcti-plus.malingtv.workers.dev/mnctv
 
-#EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD V+
+##EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://qplus.livetvgo.workers.dev/?id=10
+#KODIPROP:inputstream.adaptive.license_key=https://visionplus.vannyruru.workers.dev/?id=10&exp=1797204378490&sig=oXVFRlS55IAcWnQh7-Jk0sV6VWfdGDNWIC3LtrD2W3U|R{SSM}
 https://d84q7nw4qf3j3.cloudfront.net/out/v1/0a6c6b1534444ab4bd903af8761e6747/index.mpd
 
-#EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD OXY
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=antv
+#EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD V+
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
-#EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD
+##EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
@@ -3176,719 +3177,226 @@ https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/in
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/drama.png"  group-title="TV MALAYSIA" type="live" radio="false",Drama Hotpot
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] ATLETICO MADRID VS REAL BETIS BALOMPIÉ • LA LIGA (03:00 WIB • 07/12/2026)
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] GUADALAJARA VS MONTERREY • LIGA MX (09:07 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80NDMzNzk2Lm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] FAMALICAO VS VISEU • PRIMEIRA LIGA PORTUGAL (03:30 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80NTM2MjI4Lm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] EISA VS STRINGS • JAPAN WINTER LEAGUE (07:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80NDMzNzAyLm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] FC DALLAS VS ST. LOUIS CITY SC • MLS AMERIKA SERIKAT (03:50 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk1OTg5Lm0zdTg_c3BvcnQ9NCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] BLAZE VS ROCKS • JAPAN WINTER LEAGUE (10:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80NTM3MzUwLm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] COBRESAL VS COLO COLO • DIVISI PRIMER CHILI (04:00 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk1OTkwLm0zdTg_c3BvcnQ9NCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] ATLANTA DRIVE GC VS LOS ANGELES GOLF CLUB • WTGL GOLF (07:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80MzMwMjM1Lm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] UNIVERSIDAD DE CHILE VS UNION LA CALERA • DIVISI PRIMER CHILI (04:00 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTU0Lm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] DENVER NUGGETS VS SACRAMENTO KINGS • NBA (09:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80MzMwMzQ2Lm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] O.HIGGINS VS COQUIMBO UNIDO • DIVISI PRIMER CHILI (04:00 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzODI0Lm0zdTg_c3BvcnQ9MiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] NICARAGUA VS HONDURAS • FIBA U16 AMERICUP 2027 CENTROBASKET QUALIFIERS | GROUP PHASE (09:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80MzMwMzQ4Lm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] BARCELONA SC VS MACARA • SERIE A EKUADOR (04:30 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk1OTcxLm0zdTg_c3BvcnQ9MiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] AGUA CALIENTE CLIPPERS VS STOCKTON KINGS • LIGA G NBA (09:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS80NTA2ODMxLm0zdTg_c3BvcnQ9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] DAY 3 • 2026 WORLD CHAMPIONS CUP (01:00 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzODIzLm0zdTg_c3BvcnQ9MiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] PITTSBURGH STEELERS VS HOUSTON TEXANS • NFL (08:20 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTI5Lm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false", [ 🟢 LIVE ] HERO WORLD CHALLENGE,FINAL ROUND • HERO WORLD CHALLENGE (01:30 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTQ5Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] SEATTLE KRAKEN VS BUFFALO SABRES • NATIONAL HOCKEY LEAGUE (08:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTIzLm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] WORLD SNOOKER TOUR-SNOOKER • WORLD SNOOKER TOUR-SNOOKER (02:00 WIB • 07/12/2026)
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzOTk5Lm0zdTg_c3BvcnQ9MTEiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] 129 • 559 FIGHTS (09:00 WIB • 07/12/2026)
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTExLm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] MLTT VS WEEK 7: NEW YORK SLICE • MAJOR LEAGUE TABLE TENNIS (02:00 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTMyLm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] AMERICA'S DAY AT THE RACES • HORSE RACING (03:30 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTI1Lm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false", [ 🟢 LIVE ] THUNDER BAY,ON VS DAY 6 • GRAND SLAM OF CURLING (04:00 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8xOTgxMTM1Lm0zdTg_c3BvcnQ9OTAiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] HOUSTON ROCKETS VS PHOENIX SUNS • NBA (03:30 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzODAwLm0zdTg_c3BvcnQ9MiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] REDZONE - WEEK 13 • NFL:REDZONE - WEEK 13 (01:00 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk1MDY4Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] ARIZONA CARDINALS VS PHILADELPHIA EAGLES • NFL (04:05 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTQ1Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] DENVER BRONCOS VS MIAMI DOLPHINS • NFL (04:05 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTQ2Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] NEW ENGLAND PATRIOTS VS BUFFALO BILLS • NFL (04:25 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTQ4Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] MINNESOTA VIKINGS VS CAROLINA PANTHERS • NFL (04:25 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTQ3Lm0zdTg_c3BvcnQ9OSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] RC TOULONNAIS VS BORDEAUX BEGLES • TOP 14 (03:05 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk0NTM3Lm0zdTg_c3BvcnQ9OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] PITTSBURGH PENGUINS VS SAN JOSE SHARKS • NATIONAL HOCKEY LEAGUE (03:00 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzOTY1Lm0zdTg_c3BvcnQ9MTEiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ 🟢 LIVE ] MADISON CAPITOLS VS DUBUQUE FIGHTING SAINTS • UNITED STATES HOCKEY LEAGUE (04:05 WIB • 07/12/2026)
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjkzOTgwLm0zdTg_c3BvcnQ9MTEiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] SOL DE AMERICA VS DEPORTIVO RECOLETA • PIALA PARAGUAY (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] BARQUISIMETO VS DEPORTIVO LARA • VENEZUELA SEGUNDA DIVISION (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] RIVER PLATE VS INDEPENDIENTE • DIVISI UTAMA ARGENTINA (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] CLUB ATLÉTICO ATLANTA VS DEPORTIVO MADRYN • PRIMERA B NACIONAL (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] SANTA CRUZ WARRIORS VS SALT LAKE CITY STARS • LIGA G NBA (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] UTAH JAZZ VS MILWAUKEE BUCKS • NBA (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] MOGI DAS CRUZES VS NACIONAL • BASKETBALL CHAMPIONS LEAGUE AMERICAS (05:10 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",[ ⏳ SEGERA ] ST. LOUIS BLUES VS NASHVILLE PREDATORS • NATIONAL HOCKEY LEAGUE (05:00 WIB • 07/12/2026)
-https://kokotv.my.id/Videointro.php
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9kZWZpcmEubXkuaWQvZmlyYXgvbGl2ZS8yMjk1OTk1Lm0zdTg_c3BvcnQ9MTQiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3RlYWdhbjAxYnAubXZrc3N0aWNrOXVxNmNwcm90ZWN0aW9uLmNmZC8iLCJPcmlnaW4iOiJodHRwczovL3d3dy5yYnR2NzcuY29tIiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1NC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiJ9fQ
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Betis | Spanish La Liga | Server 1 | FAWA
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Denver Nuggets vs Sacramento Kings | NBA Basketball | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Betis | Spanish La Liga | Server 2 | FAWA
+http://193.47.62.41/hls/CRRRRAA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Denver Nuggets vs Sacramento Kings | NBA Basketball | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Girona vs Valladolid | Spanish Segunda Liga | FAWA
+http://193.47.62.41/hls/CRRRRAA.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Denver Nuggets vs Sacramento Kings | ColaTV
+https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Guadalajara Chivas vs Monterrey | Mexico Liga MX | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88d9e2b756abcdfaf74665d55ae3cb7c:03a0e43ee8b4db91f226e750ddf5b1dc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r4tho541y6/out/v1/4f5711d329424dfa85b0193eda234fa3/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | beIN ENGLISH - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | FANCODE - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | ESPN DEPORTES - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atlético Madrid vs Real Betis
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88d9e2b756abcdfaf74665d55ae3cb7c:03a0e43ee8b4db91f226e750ddf5b1dc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r4tho541y6/out/v1/4f5711d329424dfa85b0193eda234fa3/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | beIN ENGLISH - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | FANCODE - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | ESPN DEPORTES - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Real Betis | Football | HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Betis | Spanish La Liga | Server 1 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atletico Madrid vs Betis | Spanish La Liga | Server 2 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Girona vs Valladolid | Spanish Segunda Liga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Guabira vs Academia del Balompie | Bolivia Division Profesional | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Bolivar vs Aurora | Bolivia Division Profesional | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOq.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Always Ready vs GV San Jose | Bolivia Division Profesional | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/LSSSS.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Pittsburgh Penguins vs San Jose Sharks | NHL Hockey | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1d8ee27d-06e9-4904-b163-147e395a4a32/master.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Atlético Madrid vs Real Betis Balompié | ColaTV
-https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE CLB Girona vs Real Valladolid | ColaTV
-https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE RC Toulonnais vs Bordeaux Begles | France Rugby Top14 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Houston Rockets vs Phoenix Suns | NBA Basketball | Server 1 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Houston Rockets vs Phoenix Suns | NBA Basketball | Server 2 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/11524668_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Houston Rockets vs Phoenix Suns | NBA Basketball | Server 1 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Houston Rockets vs Phoenix Suns | NBA Basketball | Server 2 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/11524668_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE FC Dallas vs St Louis City | MLS League | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQQQAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Famalicao vs Academico Viseu | Portugal Primeira Liga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BOBOBOqQQQQQA.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Famalicao vs CLB Viseu | ColaTV
-https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Houston Rockets vs Phoenix suns | ColaTV
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE CLB Dallas vs Thành phố St. Louis SC | ColaTV
-https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE U De Chile vs Union La Calera | Chile Liga de Primera | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE OHiggins vs Coquimbo | Chile Liga de Primera | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777A.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Cobresal vs Colo Colo | Chile Liga de Primera | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Arizona Cardinals vs Philadelphia Eagles | American football | SKY SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Minnesota Vikings vs Carolina Panthers | American football | TSN SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Olva Latino vs Regatas Lima - Peruvian LeagueVollyBre
-https://live-evg20.tv360.bitel.com.pe/-lC7yLYcLPW7c1YotctZZQ/1796670006/bitel/Latina-UDP_abr/bitel/Latina-udp_720p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Olva Latino vs Regatas Lima - Peruvian LeagueVollyBre
-https://live-evg20.tv360.bitel.com.pe/-lC7yLYcLPW7c1YotctZZQ/1796670006/bitel/Latina-UDP_abr/bitel/Latina-udp_720p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Barcelona SC vs Macara | Ecuador Liga Pro | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] Utah Jazz vs Milwaukee Bucks | NBA Basketball | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] River Plate vs Independiente | Argentina Liga Profesional | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] Utah Jazz vs Milwaukee Bucks | NBA Basketball | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] River Plate vs Independiente | Argentina Liga Profesional | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] Penarol vs Liverpool M | Uruguay Liga AUF | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] St Louis Blues vs Nashville Predators | NHL Hockey | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/52efa9eb-46ff-4405-a7bc-64765892e1f1/master.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] Sol de America vs Recoleta | Paraguay Copa | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/F7777AAQQ.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] Utah Jazz vs Milwaukee Bucks | ColaTV
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] River Plate vs Independiente | ColaTV
-https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 3 MENIT LAGI [ Belum Mulai ] CA Penarol vs Liverpool M | ColaTV
-https://live05.wecile.app/live/99121525.m3u8
+http://193.47.62.55/hls/XZXZXZAAAQQ.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chivas Guadalajara vs Monterrey | ColaTV
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",华陀2-0强势晋级决赛 2026 Syed Modi India Internasional Badminton | HUYA CN
-http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=7e6b9fdedbc765ab1952892e14e4cda1&wsTime=6b172b40&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=9cb7fb1052510543b304c6e2857d990b&wsTime=6b177a70&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",French梅克尔斩获男单冠军 2026 Syed Modi India Internasional Badminton | HUYA CN
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=a07cb60f35d260702698673bbf375cfe&wsTime=6b172b41&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
-#EXTINF:-1 tvg-id="B0HTVHZ6R6" tvg-name="Italy vs. Finland" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",Italy vs. Finland | Prime Sports
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPM6FYXM" tvg-name="USHL Hockey: Dubuque Fighting Saints vs Madison Capitols" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",USHL Hockey: Dubuque Fighting Saints vs Madison Capitols | Prime Sports
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/n0gubjzzdn/out/v1/4a96409cca884f9780798b74a4a90017/cenc.mpd
-#EXTINF:-1 tvg-id="B0HT4N9PS3" tvg-name="Fleet vs. Sirens" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",Fleet vs. Sirens | Prime Sports
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=e5d2b43f0bd9732b5d93338501f0e68b&wsTime=6b177a72&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+#EXTINF:-1 tvg-id="B0HSLGTD25" tvg-name="Clutch vs. Vanguards" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",Clutch vs. Vanguards | Prime Sports
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPQMP3JC" tvg-name="Megan Redstall vs. Lauryne Brankaer" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",Megan Redstall vs. Lauryne Brankaer | Prime Sports
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Italy Serie A | Server 1 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/G5555.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Italy Serie A | Server 2 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/93663044_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad16f6a2acd943d1c0d70594d25ab1f3:65728b488a561f79dace611d83067f61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a1ef4ebbfa97942ddb1371ec9b1b969b:b6c549ec7b3ad6710c0f9c2e16e6f22d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | TNT SPORTS - AQ
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Pittsburgh Steelers vs Houston Texans | American football | TSN SPORTS 1 - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Pittsburgh Steelers vs Houston Texans | American football | SKY TOP EVENT - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | PEACOCK - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=16f50738c46fc3c5d83ddc1c94b97ffb:900f08c7a28c0b2ce464f15185fb2a4c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppwmdxsnxi/out/v1/ef863de7e55f46bc850ab8b416425e6c/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b19a999f4b9c9ddf139ba2a678f1296e:128d9be27e52290661c6229582736cbe
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmumgt81gy/out/v1/3396a16c0a1a415ab369287a88770d14/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | LIGUE1+ - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Pittsburgh Steelers vs Houston Texans | American football | TSN SPORTS 4 - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | beIN SPANISH - AQ
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Pittsburgh Steelers vs Houston Texans | American football | ESPN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Pittsburgh Steelers vs Houston Texans | American football | TSN SPORTS 5 - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Milan vs Parma
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad16f6a2acd943d1c0d70594d25ab1f3:65728b488a561f79dace611d83067f61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a1ef4ebbfa97942ddb1371ec9b1b969b:b6c549ec7b3ad6710c0f9c2e16e6f22d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | TNT SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | beIN ENGLISH - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Football | PEACOCK - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=16f50738c46fc3c5d83ddc1c94b97ffb:900f08c7a28c0b2ce464f15185fb2a4c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppwmdxsnxi/out/v1/ef863de7e55f46bc850ab8b416425e6c/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b19a999f4b9c9ddf139ba2a678f1296e:128d9be27e52290661c6229582736cbe
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmumgt81gy/out/v1/3396a16c0a1a415ab369287a88770d14/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | LIGUE1+ - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | beIN SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Olympique de Marseille vs OGC Nice | Football | beIN SPANISH - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Italy Serie A | Server 1 | FAWA
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Rosario Central vs Boca Juniors | Argentina Liga Profesional | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/G5555.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI AC Milan vs Parma | Italy Serie A | Server 2 | FAWA
+http://193.47.62.55/hls/XZXZXZAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Rosario Central vs Boca Juniors | Argentina Liga Profesional | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live01-cn-ali.kdptepw.cn/live/93663044_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Marseille vs Nice | Ligue 1 France | Server 1 | FAWA
+http://193.47.62.55/hls/XZXZXZAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Seattle Kraken vs Buffalo Sabres | NHL Hockey | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/G5555A.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Marseille vs Nice | Ligue 1 France | Server 2 | FAWA
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d4085ed3-ee18-4617-b51b-e623cdd5af68//master.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Anaheim Ducks vs Winnipeg Jets | NHL Hockey | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550952_gqzm.m3u8?auth_key=1796592176-0-0-989ba9d3e3552cfd94107c25463117a0&token=f53b337947209acf&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Netherlands W vs Austria W | Handball EHF Euro Women | FAWA
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fed3eacb-2b40-4364-aeb3-4fc6ae0a860e/master.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Alajuelense vs Cartagines | CONCACAF Central American Cup | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444AAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Nouadhibou vs Esperance Tunis | CAF Champions League | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444AAAQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Gremio vs Palmeiras | Brazil Cup | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444AAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Snooker UK Championship | Snooker | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/SASASAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Tecnico U vs Orense | Ecuador Liga Pro | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444AA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Dep Cuenca vs Delfin | Ecuador Liga Pro | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444A.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Norway W vs Switzerland W | Handball EHF Euro Women | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/J444.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Alemannia Aachen vs TSV Havelse | German 3 liga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQQQAAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Entella vs Empoli | Italy Serie B | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQQQAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Beitar Jerusalem vs H Beer Sheva | Israel Ligat ha'Al | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQQQA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Anderlecht U23 vs Dender | Belgium Challenger Pro League | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI HamKam vs Sandefjord | Norway Eliteserien | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Petrolul vs Univ Craiova | Romania Superliga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Honved vs Ferencvaros | Hungary NB 1 Liga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Estoril vs Vitoria Guimaraes | Portugal Primeira Liga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQAQ.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Petrolul vs Univ Craiova | Romania Superliga | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/QAQAQA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Golf World Champions Cup | Golf | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/afffa.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Golf Hero World Challenge | Golf | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.50/hls/gyyyA.m3u8
+http://193.47.62.55/hls/XZXZXZAAA.m3u8
 
-#EXTINF:-1 tvg-id="LAL-LALIGA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png" group-title="EVENT TV 4" type="live" radio="false",🟢LIVE ATLETICO MADRID VS REAL BETIS - LALIGA|[be2us]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-id="MLS"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/dqo6r91549878326.png" group-title="EVENT TV 4" type="live" radio="false",🟢LIVE DALLAS VS LOUIS CITY - MAJOR LEAGUE SOCCER|[foxs1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7d78ea2021a29541136bd5dc8352fe7:6425ac4c0cdf906fe0cce5cf40dc8933
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd
-#EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🟢LIVE Atlético Madrid vs Real Betis
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-id="LIGUE 1"  tvg-logo="" group-title="EVENT TV 4" type="live" radio="false",🔥🔴SELESAI MARSEILLE VS NICE - LIGUE 1|[Espa]
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="LAL-LALIGA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI GETAFE VS VALENCIA - LALIGA|[be2us]
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="SERIE A ITALIA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png" group-title="EVENT TV 4" type="live" radio="false",🔥🔴SELESAI JUVENTUS VS UDINESE - SERIE A ITALIA|[be3us]
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="SERIE A ITALIA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png" group-title="EVENT TV 4" type="live" radio="false",🔥🔴SELESAI MILAN VS PARMA - SERIE A ITALIA|[be3us]
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Tottenham Hotspur vs Arsenal
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Tottenham Hotspur vs Arsenal
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Tottenham Hotspur vs Arsenal
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Athletic Club vs Real Madrid
-https://kokotv.my.id/Videointro.php
+#EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡12JAM LAGI BOY MENUJU Athletic Club vs Real Madrid
+https://kokotv.my.id/Videointro2.php?type=live.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🟡13JAM LAGI BOY MENUJU SPAIN U17 vs IRELAND U17
+https://kokotv.my.id/Videointro2.php?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡13JAM LAGI BOY MENUJU Tottenham Hotspur vs Arsenal
+https://kokotv.my.id/Videointro2.php?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡13JAM LAGI BOY MENUJU Tottenham Hotspur vs Arsenal
+https://kokotv.my.id/Videointro2.php?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡13JAM LAGI BOY MENUJU Tottenham Hotspur vs Arsenal
+https://kokotv.my.id/Videointro2.php?type=live.m3u8
 #EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Getafe vs Valencia
+https://kokotv.my.id/Videointro.php
+#EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Atlético Madrid vs Real Betis
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1  tvg-logo="https://shorter.me/2E6e8" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Juventus vs Udinese
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1  tvg-logo="https://shorter.me/2E6e8" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Milan vs Parma
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PSS SLEMAN vs PERSITA TANGERANG
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI JOHOR DARUL TA'ZIM vs KUALA LUMPUR FC
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI SPAIN U17 vs IRELAND U17
-https://kokotv.my.id/Videointro.php
 #EXTINF:-1  group-title="EVENT TV 4" type="live" radio="false",JADWAL YANG LAIN MASIH DIUPDATE BOY
 https://kokotv.my.id/Videointro2.php?type=live.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/atletico-madrid.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 Atletico Madrid vs Real Betis | Mason [HD]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:00 07/12 Denver Nuggets vs Sacramento Kings | Vịt [HD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796468025_hd/1796468025_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 Atletico Madrid vs Real Betis (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/afc2c9b4-8dc2-4d1d-be66-2227dd99e271"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 Atletico Madrid vs Real Betis (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/atm-betis-laliga/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 [ - ] Atlético Madrid vs Real Betis [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmY3ZG8wZHV6dWx5NGZucHVnOTMwODQxOQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 [ - ] Atlético Madrid vs Real Betis [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmNpZGMya3VzNjVkb3JlMXQxb3huMWkxZA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 [ - ] Atlético Madrid vs Real Betis [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnFjbW0wMnIwbmR5d2o2dG91a2dmMnF3ag/index.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 Atl. Madrid vs Betis | Bóng đá | La Liga | BLV BLV Khô Cóc | Main
+https://tntlrahk96liv.vcdn.cloud/1796539298_hd/1796539298_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5355_guadalajara.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Guadalajara Chivas vs Monterrey | Bóng đá | Liga MX | BLV BLV Xôi Gấc | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:00 07/12 Atl. Madrid vs Betis | Bóng đá | La Liga | BLV BLV Khô Cóc | Main
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5355_guadalajara.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Guadalajara Chivas vs Monterrey | Bóng đá | Liga MX | BLV BLV Xôi Gấc | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-famalicao.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:30 07/12 FC Famalicao vs Academico Viseu | Bee [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796468048_hd/1796468048_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",03:30 07/12 Houston Rockets vs Phoenix Suns | Chồn [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796468088_hd/1796468088_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/WxLvPwFa-KIDlwIzm.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",04:25 07/12 Buffalo Bills vs New England Patriots | Cận [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796559831_hd/1796559831_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",05:00 07/12 Utah Jazz vs Milwaukee Bucks | Sún [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796468111_hd/1796468111_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c7aa5e458bdcad0051f6786ff93c48ed.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",05:00 07/12 River Plate vs CA Independiente (Gà Siêu Tốc) [HLS]
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/872867a492989e6a9a0785cfd0a40680.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey (Gà Siêu Kiêu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a9c892be-f94e-4bf3-ae67-a4b40b38c034"  group-title="EVENT TV 5 COLATV" type="live" radio="false",05:00 07/12 River Plate vs CA Independiente (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/river-cai-argdiv/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",07:00 07/12 LD Alajuelense vs CS Cartagines (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694"  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey (NGƯỜI SÓI) [hls]
+https://hls.lauthaitv.cc/live/guada-rayados-mexliga/index.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey vào | BLV 118206
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/club-deportivo-guadalajara-vs-rayados-de-monterrey-07-12-2026/?blv=118206
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ddc0609d051d17d0b686abce8ae49a15.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",17:30 07/12 Araz Nakhchivan vs Qarabag (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796584966-0-0-6994066f1ea74f273eca9e9ed7e4eb6a
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey vào | BLV 123226
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/club-deportivo-guadalajara-vs-rayados-de-monterrey-07-12-2026/?blv=123226
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZdGHmyWQXZCj8Fw1mYReLatiMvg2j9pMxwh3T1ZyjuSB5V5wYI7TXPe_&s=10"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 DreamLeague Season 30 vs Group Stage R6 | Cú [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=54aa364c422cbbf365906d333b036577&txTime=6b15eca7
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey vào | BLV 147801
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/club-deportivo-guadalajara-vs-rayados-de-monterrey-07-12-2026/?blv=147801
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796524365_hd/1796524365_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/da-nang.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 SHB Đà Nẵng vs Thể Công Viettel | Súp [HD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796565322-0-0-bc118f5153a862d07e6c3e836eaa9cea
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",09:07 07/12 Club Deportivo Guadalajara vs Rayados de Monterrey vào | BLV 360663
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/club-deportivo-guadalajara-vs-rayados-de-monterrey-07-12-2026/?blv=360663
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tntlrahk96liv.vcdn.cloud/1796523803_hd/1796523803_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 SHB Da Nang vs The Cong-Viettel (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796581198-0-0-8229806cf31d7967463721cf7beed265
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",15:30 07/12 Persiku Kudus vs Sumsel United vào | BLV 118206
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/persiku-kudus-vs-sumsel-united-07-12-2026/?blv=118206
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8056_a-nng.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 Da Nang vs Viettel | Bóng đá | V.League 1 | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796609830-0-0-47af4671516908e83cb5d81ed0ec5b37
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",15:30 07/12 Rans Nusantara FC vs Barito Putera vào | BLV 434982
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/rans-nusantara-fc-vs-barito-putera-07-12-2026/?blv=434982
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8056_a-nng.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 Da Nang vs Viettel | Bóng đá | V.League 1 | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796580840-0-0-cf02b04a595194794615dd62733b5bdb
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",16:00 07/12 Yangon City vs ISPE FC vào | BLV 534055
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/yangon-city-vs-ispe-fc-07-12-2026/?blv=534055
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhg9k9ryk0/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 SHB Đà Nẵng vs Thể Công Viettel (LÝ LA LÀNG) [geo]
-https://pull.digitalcdn.net/live/220da5e831134318a51895669af326a1/index.m3u8
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=cd01be10e5ccf7fe92329f7637cbe2bf&txTime=6b15c2b0
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",17:30 07/12 Araz Nakhchivan vs Qarabag vào | BLV 109053
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/araz-nakhchivan-vs-qarabag-07-12-2026/?blv=109053
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=cd4c0962f65e2942cc2d5263d1eed3af&txTime=6b15cc21
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 Gil Vicente U23 vs Leixoes U23 vào | BLV 485739
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/gil-vicente-u23-vs-leixoes-u23-07-12-2026/?blv=485739
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796576133-0-0-98b465310c6d440a5e4400a1e2dfed88
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 SHB Da Nang vs The Cong-Viettel vào | BLV 327159
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shb-da-nang-vs-the-cong-viettel-07-12-2026/?blv=327159
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796609830-0-0-cff7d935e8302e29d7c7195bdad800a8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:00 07/12 SHB Da Nang vs The Cong-Viettel vào | BLV 462413
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shb-da-nang-vs-the-cong-viettel-07-12-2026/?blv=462413
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=aa6c6eaf8acbf49405e14f78ea7b4376&txTime=6b15fc97
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/af8d9f59130550be6228fcd35c70ae11.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",18:35 07/12 Beijing Royal Fighters vs SiChuan Jingqiang Blue Whales | Mason [HD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3913,10 +3421,26 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/de4a30d6-6093-402a-9d5e-9fc3b21924a9"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 PT Prachuap FC vs BG Pathum United (NGƯỜI TRÂU) [hls]
+https://hls.lauthaitv.cc/live/prachu-pathum-thait1/index.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251008_222009_13dbe390.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 Đà Nẵng vs Ninh Bình (Nobita) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzgh714lq82w/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 PT Prachuap FC vs BG Pathum United (LÝ LẦY LỘI) [geo]
-https://pull.digitalcdn.net/live/32e480e631df451b9121098cd1b661ca/index.m3u8
+https://pull1.digitalcdn.net/live/32e480e631df451b9121098cd1b661ca/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 Đà Nẵng vs Ninh Bình (LÝ LIỀU LĨNH) [geo]
-https://pull.digitalcdn.net/live/c1f94bd1a741494fb5929ba45a52b38f/index.m3u8
+https://pull1.digitalcdn.net/live/c1f94bd1a741494fb5929ba45a52b38f/index.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 PT Prachuap FC vs BG Pathum United vào | BLV 139384
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/pt-prachuap-fc-vs-bg-pathum-united-07-12-2026/?blv=139384
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796556849-0-0-a175110e38095b5ce8a520240ca2790c
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 PT Prachuap FC vs BG Pathum United vào | BLV 621843
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/pt-prachuap-fc-vs-bg-pathum-united-07-12-2026/?blv=621843
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796563578-0-0-7b47e80b5e703e16b17e5bb8d1df1e01
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 07/12 Radnicki Nis vs FK IMT Belgrad vào | BLV 250874
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/radnicki-nis-vs-fk-imt-belgrad-07-12-2026/?blv=250874
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1796574442-0-0-142a75221f81f2f114e0ebd6c3f06f56
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:15 07/12 Al Zulfi vs Damac (Gà Siêu Bệu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3925,20 +3449,36 @@ https://live2.zktsva.app/live/289650.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tntlrahk96liv.vcdn.cloud/1796524232_hd/1796524232_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/japan-u17.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Nhật Bản U17 vs Pháp U17 | Cận [HD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tntlrahk96liv.vcdn.cloud/1796568919_hd/1796568919_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/29914_japan-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Japan U17 vs France U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cóc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/29914_japan-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Japan U17 vs France U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cóc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d444ad7ea33c56cfc0d5701b6e79f59.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Japan U17 vs France U17 (Gà Siêu Kiêu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Nagaland vs Chanmari FC (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/33d5a233-cef9-49a1-bd0e-dd7085a24cdf"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Japan U17 vs France U17 (NGƯỜI RÂM) [hls]
+https://hls.lauthaitv.cc/live/jpn-fra-wcu17/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8j6DAJ8k-E1YhvyqD.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Japan U17 vs France U17 (Ricky) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phezgm2wd/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 07/12 Nhật Bản U17 vs Pháp U17 (LÝ LONG) [geo]
-https://pull.digitalcdn.net/live/4225c9f9e07b4305bdb450f6c3a7a8e5/index.m3u8
+https://pull1.digitalcdn.net/live/4225c9f9e07b4305bdb450f6c3a7a8e5/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/abha.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 Abha vs Al Kholood | Trĩ [HD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tntlrahk96liv.vcdn.cloud/1796523963_hd/1796523963_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 Abha vs Al Kholood (Gà Siêu Quỷ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6332_abha.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 Abha vs Al Kholood | Bóng đá | Saudi League | BLV BLV Khô Cay | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3951,6 +3491,14 @@ https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXA
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 Abha vs Al Kholood (Gà Siêu Quỷ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 [ - ] Abha vs Al Kholood [VĐQG Ả Rập Saudi] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3Nzg3NTU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJnMGxvMHB2NzZ4bHdnajhpYzJ6b2M3ZA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 [ - ] Abha vs Al Kholood [VĐQG Ả Rập Saudi] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3Nzg3NTU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmwyMnRoNnQwMWJqcmtqemFyaTZlYmt4bw/index.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:40 07/12 Abha vs Al Kholood
 #EXTVLCOPT:http-referrer=https://khoga1.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3963,8 +3511,24 @@ https://tntlrahk96liv.vcdn.cloud/1796523939_hd/1796523939_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2430e514-a15f-47c4-ae3a-d33ccabeb055"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:45 07/12 Pakhtakor vs Tractor S.C (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/pakh-tractor-afcc1/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/pakhtakor-3970"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:45 07/12 [ - ] Pakhtakor Tashkent vs Tractor Sazi [C1 Châu Á] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwNjg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnJnd2l5Nm91cW5qb2N4MmMybm1rYXRnag/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohk27yq1zp/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:45 07/12 Pakhtakor vs Tractor (LÝ LẠNH LÙNG) [geo]
-https://pull.digitalcdn.net/live/6311b5cb28824629950d1b67fc24ad40/index.m3u8
+https://pull1.digitalcdn.net/live/6311b5cb28824629950d1b67fc24ad40/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/italy-u17.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Ý U17 vs Brazil U17 | Súp [HD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tntlrahk96liv.vcdn.cloud/1796568948_hd/1796568948_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8919_italy-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8919_italy-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/775bc655c77d679c193f1982dac04668.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 (Gà Siêu Son) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3973,20 +3537,26 @@ https://live2.zktsva.app/live/306290.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8919_italy-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8919_italy-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/dee95053-749d-40f9-8ee1-abd94538b89f"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 (NGƯỜI TRÂU) [hls]
+https://hls.lauthaitv.cc/live/ita-bra-wcu17/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 07/12 Italy U17 vs Brazil U17 (LÝ LA LÀNG) [geo]
-https://pull.digitalcdn.net/live/151ce24214194557825769b45b6bb9b3/index.m3u8
+https://pull1.digitalcdn.net/live/151ce24214194557825769b45b6bb9b3/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:30 07/12 Hajer vs Al Wehda Mecca (Gà Siêu Tồ) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/mali-u17.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 | Hứa [HD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tntlrahk96liv.vcdn.cloud/1796568973_hd/1796568973_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/31360_mali-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Mật | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/31360_mali-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Mật | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a94eea42ecd117d87eb79c61bdd656e.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 (Gà Siêu Mõm) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3995,16 +3565,10 @@ https://live2.zktsva.app/live/300523.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/31360_mali-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/31360_mali-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 | Bóng đá | FIFA U17 World Cup | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e0e404b9-64a9-4dff-a7f4-18e93b5918f5"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 (NGƯỜI THỎ) [hls]
+https://hls.lauthaitv.cc/live/mali-sen-wcu17/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohkw4oq1zp/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 07/12 Mali U17 vs Senegal U17 (LÝ LÈO) [geo]
-https://pull.digitalcdn.net/live/d59157843d5f49158f9d25de0ef79482/index.m3u8
+https://pull1.digitalcdn.net/live/d59157843d5f49158f9d25de0ef79482/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e888ca542d892600d3b2818d1c40e22.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:15 07/12 Burgos CF vs Cadiz CF (Gà Siêu Kiêu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4013,6 +3577,30 @@ https://live2.zktsva.app/live/741294.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tntlrahk96liv.vcdn.cloud/1796523982_hd/1796523982_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6330_al-qadsiah.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Shamal | Bóng đá | AFC Champions League Elite | BLV BLV Xôi Gấc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7828_al-wasl.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Wasl vs Al Ittihad | Bóng đá | AFC Champions League Elite | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/23131_spain-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Spain U17 vs Argentina U17 | Bóng đá | FIFA U17 World Cup | BLV Khầy Lương Khô | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6330_al-qadsiah.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Shamal | Bóng đá | AFC Champions League Elite | BLV BLV Xôi Gấc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7828_al-wasl.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Wasl vs Al Ittihad | Bóng đá | AFC Champions League Elite | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/23131_spain-u17.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Spain U17 vs Argentina U17 | Bóng đá | FIFA U17 World Cup | BLV Khầy Lương Khô | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bc74439d19c8bbaa17c57406b120b86d.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Al-Shamal Sports Club (Gà Siêu Bệu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4025,24 +3613,20 @@ https://live2.zktsva.app/live/304565.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6330_al-qadsiah.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Shamal | Bóng đá | AFC Champions League Elite | BLV BLV Xôi Gấc | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7828_al-wasl.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Wasl vs Al Ittihad | Bóng đá | AFC Champions League Elite | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6330_al-qadsiah.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Shamal | Bóng đá | AFC Champions League Elite | BLV BLV Xôi Gấc | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7828_al-wasl.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Wasl vs Al Ittihad | Bóng đá | AFC Champions League Elite | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/253d5beb-5784-4982-9472-97f7d1ca707c"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Qadsiah vs Al Shamal (NGƯỜI NHỆN) [hls]
+https://hls.lauthaitv.cc/live/qadsiah-shamal-afcc1/index.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/94d7c487-e591-47e8-b44c-ec7f2cc82799"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al Wasl SC vs Al Ittihad Club (NGƯỜI CAT) [hls]
+https://hls.lauthaitv.cc/live/wasl-itti-afcc1/index.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2e3d4aea-3a97-4437-b371-cf6d7a0b8998"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Spain U17 vs Argentina U17 (NGƯỜI RÂM) [hls]
+https://hls.lauthaitv.cc/live/esp-arg-wcu17/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-wasl-6931"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 [ - ] Al Wasl vs Al Ittihad [C1 Châu Á] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwNjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmw0d2ljYjl1cXdkcHp1ZndsOWVydW81Zw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alqadsiah-13092"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 [ - ] Al-Qadsiah vs Al Shamal SC [C1 Châu Á] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwNTM6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4Om9pbHZ3cDRpM2xpbWo5aXFuZXg5ZDYxNg/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwnkkqdyj/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Al-Wasl vs Al Ittihad(KSA) (LÃM LÀNG) [geo]
+https://pull1.digitalcdn.net/live/146b6b33897244539c94e3bd1ff17515/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 07/12 Tây Ban Nha U17 vs Argentina U17 (LÝ LONG) [geo]
-https://pull.digitalcdn.net/live/5c3a202ce71f40f092de72c982b00277/index.m3u8
+https://pull1.digitalcdn.net/live/5c3a202ce71f40f092de72c982b00277/index.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SaoKeTV Carot
 https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SaoKeTV Ricky
@@ -4149,6 +3733,26 @@ http://tv.close.vn:8122/udp/225.1.1.31:30120
 http://tv.close.vn:8122/udp/225.1.1.32:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Sự Kiện 9
 http://tv.close.vn:8122/udp/225.1.1.33:30120
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Athletic Bilbao - Real Madrid: Thẻ đỏ & hiệp 2 rượt đuổi (La Liga)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-07/cp_special_laliga-1796583762-real_h1_1_1.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Newcastle - Sunderland: Thảm họa dự bị, đẩy MU trở lại thứ 19 (Ngoại hạng Anh)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-07/cp_special_nha_fpt-1796577306-newcastle_sunderland_fpt_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Kỷ lục của Messi tại La Liga nguy cơ bị phá bởi "kẻ đóng thế" bất ngờ
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_laliga-1796530947-2ban_ra.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Võ sĩ UFC rời lồng đấu, ăn mừng cùng Ronaldo [720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/1796545861-master_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Võ sĩ UFC rời lồng đấu, ăn mừng cùng Ronaldo [720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/1796545867-video9x16-master_720p.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Barcelona - Celta Vigo: 2 lần hụt penalty, dàn sao trút giận (La Liga) [Hiệp 1]
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4157,6 +3761,22 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_laliga-1796
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_laliga-1796509153-barca-h2.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Hà Nội - Hải Phòng: Dấu ấn Văn Tùng, quả 11m định đoạt (V-League) [Hiệp 1 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_v_league-1796568281-hanoi-h1_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Hà Nội - Hải Phòng: Dấu ấn Văn Tùng, quả 11m định đoạt (V-League) [Hiệp 2 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_v_league-1796568281-hanoi-h2_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SLNA - Thanh Hóa: Derby ngang ngửa (V-League) [Hiệp 1 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_v_league-1796563083-slna_h1_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SLNA - Thanh Hóa: Derby ngang ngửa (V-League) [Hiệp 2 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-06/cp_special_v_league-1796563083-slna_h2_720p.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",CĐV quá khích làm náo loạn bản doanh của Man Utd
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4281,10 +3901,6 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_nha_fpt-1796252713-brentford_arsenal_fpt_720p.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Barcelona - Atletico: Tuyệt đỉnh Yamal (La Liga)
-#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796250397-bar_atle_h1.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Chelsea - Crystal Palace: Tuyệt đỉnh ngược dòng, Estevao rực rỡ (Ngoại hạng Anh)
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4297,10 +3913,14 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_nha_fpt-179
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_nha_fpt-1796250071-liverpool_sunderland_fpt_720p.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Newcastle - MU: Harvey Barnes bắn hạ "Quỷ đỏ" (Ngoại hạng Anh)
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Sociedad - Real Madrid: "Kền kền trắng" trút giận hiệp 2 (La Liga) [Hiệp 1]
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_nha_fpt-1796250277-newcastle_manutd_fpt_720p.m3u8
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796241516-real_h1.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Sociedad - Real Madrid: "Kền kền trắng" trút giận hiệp 2 (La Liga) [Hiệp 2]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796241516-real_h2.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",U17 Croatia - U17 Argentina: Rượt đuổi kịch tính (U17 World Cup) [Hiệp 1]
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4317,22 +3937,6 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_video_ban_q
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_video_ban_quyen_khac-1796316987-u17brazil_morocco2.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Ronaldo xin phép Al Nassr để làm đồng đội với Messi (Clip tin nóng bóng đá 24h)
-#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-02/cp_special_c1_ban_quyen-1796223357-tinnong261202.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Võ sĩ MMA tử vong sau trận mưa đòn, giám đốc giải đấu Nhật Bản xin lỗi
-#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-02/1796203262-19412e12295661b0242e9ea25b89514e_720p.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Sociedad - Real Madrid: "Kền kền trắng" trút giận hiệp 2 (La Liga) [Hiệp 1]
-#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796241516-real_h1.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Sociedad - Real Madrid: "Kền kền trắng" trút giận hiệp 2 (La Liga) [Hiệp 2]
-#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-03/cp_special_laliga-1796241516-real_h2.m3u8
 
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AF5OtxI7NwU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-gJvofIGauGsvekSAE-XqNptfVg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",PEGADAIAN CHAMPIONSHIP 26/27 - RANS NUSANTARA FC VS PS... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -4340,58 +3944,76 @@ https://kocet.my.id/event/yt/stream.m3u8?id=AF5OtxI7NwU&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AF5OtxI7NwU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-gJvofIGauGsvekSAE-XqNptfVg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",PEGADAIAN CHAMPIONSHIP 26/27 - RANS NUSANTARA FC VS PS... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=AF5OtxI7NwU&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/z5ufFIwqjC4/hq720.jpg?v=6b152192&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClTZyFWqpnCc2_bmPsqnhyoFYRIA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴SV ELVERSBERG VS VFB STUTTGART | LIVE STREAMING BUNDESLIGA... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=z5ufFIwqjC4&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/z5ufFIwqjC4/hq720.jpg?v=6b152192&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClTZyFWqpnCc2_bmPsqnhyoFYRIA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴SV ELVERSBERG VS VFB STUTTGART | LIVE STREAMING BUNDESLIGA... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=z5ufFIwqjC4&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zJPdtpm5LqE/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjpmtHYBhjg6gQg4KgB&rs=AOn4CLBtPf2nMcqqwTS40ej10vtXTMCOtg&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zJPdtpm5LqE/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfD7bz8WEp7GgpR8liBd2ph7Lmlg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=zJPdtpm5LqE&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zJPdtpm5LqE/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjpmtHYBhjg6gQg4KgB&rs=AOn4CLBtPf2nMcqqwTS40ej10vtXTMCOtg&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zJPdtpm5LqE/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfD7bz8WEp7GgpR8liBd2ph7Lmlg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=zJPdtpm5LqE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ibRA3znrWd0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi1udbYBhjg6gQg4KgB&rs=AOn4CLDSdFE3_hFihn3yUPQIokhciSVXgQ&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Amparo Grisales y Jorge Alí Triana: el reencuentro con Los... [Upcoming | Tayang: 12-06-2026 - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=ibRA3znrWd0&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ibRA3znrWd0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi1udbYBhjg6gQg4KgB&rs=AOn4CLDSdFE3_hFihn3yUPQIokhciSVXgQ&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Amparo Grisales y Jorge Alí Triana: el reencuentro con Los... [Upcoming | Tayang: 12-06-2026 - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=ibRA3znrWd0&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/yqng02svHfc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiM9brYBhjg6gQg4KgB&rs=AOn4CLCSdAiljEuDOFsOz0qXf_1wE8GceQ&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LANUEVA KOZMETİK ANADOLU MARMARA - FENERBAHÇE MEDICANA... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/yqng02svHfc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzHn4k7w4HapPHuUaUHETJPJamPA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LANUEVA KOZMETİK ANADOLU MARMARA - FENERBAHÇE MEDICANA... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=yqng02svHfc&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/yqng02svHfc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiM9brYBhjg6gQg4KgB&rs=AOn4CLCSdAiljEuDOFsOz0qXf_1wE8GceQ&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LANUEVA KOZMETİK ANADOLU MARMARA - FENERBAHÇE MEDICANA... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/yqng02svHfc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzHn4k7w4HapPHuUaUHETJPJamPA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LANUEVA KOZMETİK ANADOLU MARMARA - FENERBAHÇE MEDICANA... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=yqng02svHfc&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0H28xZVORpI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjD37TYBhjg6gQg4KgB&rs=AOn4CLC-UiEwu0u9ye1gyiMkj1Vc-E_Ekw&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARAS KARGO - BEŞİKTAŞ Vodafone Sultanlar Ligi [Upcoming | Tayang: 12-07-2026 - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0H28xZVORpI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXEdWCCLw-wFVDENtzyNLxYTa7pA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARAS KARGO - BEŞİKTAŞ Vodafone Sultanlar Ligi [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=0H28xZVORpI&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0H28xZVORpI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjD37TYBhjg6gQg4KgB&rs=AOn4CLC-UiEwu0u9ye1gyiMkj1Vc-E_Ekw&usqp=CBU" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARAS KARGO - BEŞİKTAŞ Vodafone Sultanlar Ligi [Upcoming | Tayang: 12-07-2026 - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0H28xZVORpI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXEdWCCLw-wFVDENtzyNLxYTa7pA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARAS KARGO - BEŞİKTAŞ Vodafone Sultanlar Ligi [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=0H28xZVORpI&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/szo3TKKlcIk/hq720.jpg?v=6b15f5de&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7hP02lVKBmXyBZDVgn13rH1d9Cw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 2 | Campus League UniGames 2026 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=szo3TKKlcIk&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/szo3TKKlcIk/hq720.jpg?v=6b15f5de&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7hP02lVKBmXyBZDVgn13rH1d9Cw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 2 | Campus League UniGames 2026 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=szo3TKKlcIk&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nmqSwzsYuVU/hq720.jpg?v=6b161f10&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYi5mh4JosaYO_-AZugbENDAkFSg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 4 | Campus League UniGames 2026 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=nmqSwzsYuVU&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nmqSwzsYuVU/hq720.jpg?v=6b161f10&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYi5mh4JosaYO_-AZugbENDAkFSg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 4 | Campus League UniGames 2026 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=nmqSwzsYuVU&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0CrJYWnz1jc/hq720.jpg?v=6b15f5aa&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHhN3lvB0zIhlPj2s7OiSopkvuvg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard- Day 1 | Court 3 | Campus League UniGames 2026 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=0CrJYWnz1jc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0CrJYWnz1jc/hq720.jpg?v=6b15f5aa&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHhN3lvB0zIhlPj2s7OiSopkvuvg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard- Day 1 | Court 3 | Campus League UniGames 2026 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=0CrJYWnz1jc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xRxOtXIgGVw/hq720.jpg?v=6b15f5f6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7kqx9qMlZeABkhZe8mJc3oDYyIw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 1 | Campus League UniGames 2026 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=xRxOtXIgGVw&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xRxOtXIgGVw/hq720.jpg?v=6b15f5f6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7kqx9qMlZeABkhZe8mJc3oDYyIw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Billiard - Day 1 | Court 1 | Campus League UniGames 2026 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=xRxOtXIgGVw&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/J1Shpd6eDRA/hq720.jpg?v=6b15f517&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRDx1GWdSQWEVbRny4g9stgPAgSA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Wushu - Day 2 | Court 1 | Campus League UniGames 2026 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=J1Shpd6eDRA&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/J1Shpd6eDRA/hq720.jpg?v=6b15f517&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRDx1GWdSQWEVbRny4g9stgPAgSA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",Wushu - Day 2 | Court 1 | Campus League UniGames 2026 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=J1Shpd6eDRA&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/RyrWgPxob0A/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgMGE_8FSiTu62eeWt6c5OIOSm5Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BLU vs UNJ | Sepak Bola Wanita - Day 2 | Campus League... [Upcoming | Tayang: 12-06-2026 - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=RyrWgPxob0A&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/RyrWgPxob0A/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgMGE_8FSiTu62eeWt6c5OIOSm5Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BLU vs UNJ | Sepak Bola Wanita - Day 2 | Campus League... [Upcoming | Tayang: 12-06-2026 - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=RyrWgPxob0A&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/SnijCXUnlTI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjsAaUuT3bPRSZ1KgRkycTCWhZAQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE: JRU vs SAN BEDA | NCAA SEASON 102 MEN’S BASKETBALL... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=SnijCXUnlTI&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/SnijCXUnlTI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjsAaUuT3bPRSZ1KgRkycTCWhZAQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE: JRU vs SAN BEDA | NCAA SEASON 102 MEN’S BASKETBALL... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=SnijCXUnlTI&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/i_7rBA4CwTY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTIi8KnnNK0GJkfgxU0pjMxU0kng&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Buka-bukaan Kepala Bappisus Soal Isu Penyadapan |... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/i_7rBA4CwTY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTIi8KnnNK0GJkfgxU0pjMxU0kng" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Buka-bukaan Kepala Bappisus Soal Isu Penyadapan |... [Upcoming | Tayang: 12-07-2026 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=i_7rBA4CwTY&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/i_7rBA4CwTY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTIi8KnnNK0GJkfgxU0pjMxU0kng&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Buka-bukaan Kepala Bappisus Soal Isu Penyadapan |... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/i_7rBA4CwTY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTIi8KnnNK0GJkfgxU0pjMxU0kng" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Buka-bukaan Kepala Bappisus Soal Isu Penyadapan |... [Upcoming | Tayang: 12-07-2026 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=i_7rBA4CwTY&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/vzguspYdwyA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgGUd80MUrDUFRCCn0Orj138Ldnw&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Perundungan Berujung Maut, Aksi Kekerasan Selalu... [Upcoming | Tayang: 12-06-2026 - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=vzguspYdwyA&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/vzguspYdwyA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgGUd80MUrDUFRCCn0Orj138Ldnw&usqp=CBQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Perundungan Berujung Maut, Aksi Kekerasan Selalu... [Upcoming | Tayang: 12-06-2026 - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=vzguspYdwyA&stream=2
 
