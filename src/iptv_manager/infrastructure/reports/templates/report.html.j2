@@ -76,6 +76,10 @@
   }
   .badge.online { background: rgba(61,220,132,0.15); color: var(--ok); }
   .badge.offline, .badge.error { background: rgba(240,84,107,0.15); color: var(--bad); }
+  .badge.active, .badge.readable { background: rgba(61,220,132,0.15); color: var(--ok); }
+  .badge.inactive { background: rgba(240,84,107,0.15); color: var(--bad); }
+  .badge.recheck, .badge.unreadable { background: rgba(245,185,66,0.15); color: var(--warn); }
+  .badge.not_probed { background: rgba(128,128,128,0.15); color: var(--muted); }
   .badge.timeout, .badge.dns_error, .badge.ssl_error, .badge.geo_restricted { background: rgba(245,185,66,0.15); color: var(--warn); }
   .empty-note { color: var(--muted); font-style: italic; font-size: 0.85rem; }
   .scroll { max-height: 420px; overflow-y: auto; border-radius: 10px; }
@@ -117,10 +121,17 @@
     <div class="stat-card"><div class="value">{{ report.stream_summary.total }}</div><div class="label">Total streams</div></div>
     <div class="stat-card"><div class="value ok">{{ report.stream_summary.online_count }}</div><div class="label">Online</div></div>
     <div class="stat-card"><div class="value bad">{{ report.stream_summary.offline_count }}</div><div class="label">Offline / issues</div></div>
+    <div class="stat-card"><div class="value warn">{{ report.stream_summary.timeout_count }}</div><div class="label">Timeout</div></div>
+    <div class="stat-card"><div class="value warn">{{ report.stream_summary.geo_restricted_count }}</div><div class="label">Geo restricted</div></div>
+    <div class="stat-card"><div class="value ok">{{ report.stream_summary.active_count }}</div><div class="label">Active</div></div>
+    <div class="stat-card"><div class="value bad">{{ report.stream_summary.inactive_count }}</div><div class="label">Inactive</div></div>
+    <div class="stat-card"><div class="value warn">{{ report.stream_summary.recheck_count }}</div><div class="label">Needs recheck</div></div>
+    <div class="stat-card"><div class="value">{{ report.stream_summary.probed_count }}</div><div class="label">FFprobe probed</div></div>
+    <div class="stat-card"><div class="value ok">{{ report.stream_summary.readable_count }}</div><div class="label">FFprobe readable</div></div>
   </div>
   <div class="scroll">
   <table>
-    <thead><tr><th>Channel</th><th>Group</th><th>Status</th><th>HTTP</th><th>Response Time</th><th>Detail</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Group</th><th>Status</th><th>HTTP</th><th>Response Time</th><th>Health</th><th>FFprobe</th><th>Media</th><th>Detail</th></tr></thead>
     <tbody>
     {% for result in report.stream_summary.results %}
       <tr>
@@ -129,6 +140,9 @@
         <td><span class="badge {{ result.status.value }}">{{ result.status.value }}</span></td>
         <td>{{ result.http_status or "-" }}</td>
         <td>{{ "%.0f ms"|format(result.response_time_ms) if result.response_time_ms else "-" }}</td>
+        <td><span class="badge {{ result.health.value }}">{{ result.health.value }}</span></td>
+        <td><span class="badge {{ result.ffprobe_state }}">{{ result.ffprobe_state }}</span></td>
+        <td>{% if result.media_info %}{{ result.media_info.resolution or "?" }} {{ result.media_info.video_codec or "" }}{% if result.media_info.audio_codec %} / {{ result.media_info.audio_codec }}{% endif %}{% else %}-{% endif %}</td>
         <td>{{ result.error_message or "-" }}</td>
       </tr>
     {% endfor %}

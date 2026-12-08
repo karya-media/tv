@@ -24,6 +24,7 @@ from iptv_manager.domain.entities.channel import Channel
 from iptv_manager.domain.entities.epg_channel import EPGChannel
 from iptv_manager.domain.entities.logo_validation_result import LogoValidationResult
 from iptv_manager.domain.entities.playlist import Playlist
+from iptv_manager.domain.entities.stream_media_info import StreamMediaInfo
 from iptv_manager.domain.entities.stream_validation_result import (
     StreamStatus,
     StreamValidationResult,
@@ -108,4 +109,34 @@ def build_minimal_report() -> ValidationReport:
         generated_at=datetime(2026, 7, 28, 10, 0, tzinfo=UTC),
         master_playlist_name="master",
         merge_result=merge_result,
+    )
+
+
+def build_probed_report() -> ValidationReport:
+    """A report whose stream results cover every health class and
+    FFprobe outcome: readable, unreadable, not probed, offline,
+    timeout, geo-restricted."""
+    names = ["Readable", "Garbled", "Unprobed", "Dead", "Slow", "Blocked"]
+    ch = {n: make_channel(n, f"http://x.com/{n.lower()}.m3u8") for n in names}
+    results = [
+        StreamValidationResult(channel=ch["Readable"], status=StreamStatus.ONLINE, http_status=200)
+        .with_media_info(
+            StreamMediaInfo(resolution="1920x1080", video_codec="h264", audio_codec="aac")
+        ),
+        StreamValidationResult(
+            channel=ch["Garbled"], status=StreamStatus.ONLINE, http_status=200
+        ).with_media_info(None),
+        StreamValidationResult(channel=ch["Unprobed"], status=StreamStatus.ONLINE, http_status=200),
+        StreamValidationResult(
+            channel=ch["Dead"], status=StreamStatus.OFFLINE, error_message="HTTP 404"
+        ),
+        StreamValidationResult(channel=ch["Slow"], status=StreamStatus.TIMEOUT),
+        StreamValidationResult(channel=ch["Blocked"], status=StreamStatus.GEO_RESTRICTED),
+    ]
+    master = Playlist(name="master", channels=list(ch.values()))
+    return ValidationReport(
+        generated_at=datetime(2026, 7, 28, 10, 0, tzinfo=UTC),
+        master_playlist_name="master",
+        merge_result=MergeResult(master=master, total_channels_before=6, total_channels_after=6),
+        stream_summary=StreamValidationSummary(results=results),
     )

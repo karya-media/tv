@@ -29,7 +29,7 @@ NEWS_M3U = (
 @pytest.fixture
 def isolated_settings(tmp_path: Path, monkeypatch):
     get_settings.cache_clear()
-    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings = Settings(project_root=tmp_path, github_repository=None, ffprobe_max_streams=0)
     settings.ensure_directories()
     (settings.categories_path / "sports.m3u").write_text(SPORTS_M3U, encoding="utf-8")
     (settings.categories_path / "news.m3u").write_text(NEWS_M3U, encoding="utf-8")
@@ -104,7 +104,7 @@ def test_report_command_with_epg_populates_epg_section(isolated_settings: Settin
 
 def test_report_command_fails_cleanly_with_no_categories(tmp_path: Path, monkeypatch):
     get_settings.cache_clear()
-    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings = Settings(project_root=tmp_path, github_repository=None, ffprobe_max_streams=0)
     settings.ensure_directories()
     monkeypatch.setattr(cli_main, "get_settings", lambda: settings)
 
@@ -163,7 +163,7 @@ class _FakeStreamValidator:
 
 def test_report_command_limits_variants_to_online_ones(tmp_path: Path, monkeypatch):
     get_settings.cache_clear()
-    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings = Settings(project_root=tmp_path, github_repository=None, ffprobe_max_streams=0)
     settings.ensure_directories()
     rcti_m3u = (
         "#EXTM3U\n"
@@ -204,7 +204,7 @@ def test_report_command_limits_variants_to_online_ones(tmp_path: Path, monkeypat
 
 def test_wildcard_bundle_is_never_variant_limited_but_others_are(tmp_path: Path, monkeypatch):
     get_settings.cache_clear()
-    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings = Settings(project_root=tmp_path, github_repository=None, ffprobe_max_streams=0)
     settings.ensure_directories()
     rcti_m3u = (
         "#EXTM3U\n"
@@ -249,7 +249,7 @@ def test_wildcard_bundle_is_never_variant_limited_but_others_are(tmp_path: Path,
 def test_variant_limiting_is_off_by_default(tmp_path: Path, monkeypatch):
     """Without --max-variants, no bundle drops any channel."""
     get_settings.cache_clear()
-    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings = Settings(project_root=tmp_path, github_repository=None, ffprobe_max_streams=0)
     settings.ensure_directories()
     (settings.categories_path / "national.m3u").write_text(
         "#EXTM3U\n"
@@ -281,4 +281,108 @@ def test_variant_limiting_is_off_by_default(tmp_path: Path, monkeypatch):
     for bundle in ("all", "master"):
         text = (settings.master_path / f"{bundle}.m3u").read_text(encoding="utf-8")
         assert text.count("#EXTINF") == 3
+    get_settings.cache_clear()
+
+
+class _FakeFFprobeAnalyzer:
+    """Stand-in for FFprobeAnalyzer: only URLs containing 'readable'
+    can be read. No subprocess, no network."""
+
+    def __init__(self, **_kwargs):
+        pass
+
+    async def analyze(self, stream_url):
+        from iptv_manager.domain.entities.stream_media_info import StreamMediaInfo
+
+        if "readable" in stream_url:
+            return StreamMediaInfo(resolution="1280x720", video_codec="h264")
+        return None
+
+
+def _ffprobe_settings(tmp_path: Path, monkeypatch) -> Settings:
+    get_settings.cache_clear()
+    settings = Settings(project_root=tmp_path, github_repository=None)
+    settings.ensure_directories()
+    (settings.categories_path / "sports.m3u").write_text(
+        "#EXTM3U\n"
+        '#EXTINF:-1 group-title="Sports",Good\n'
+        "http://example.com/readable.m3u8\n"
+        '#EXTINF:-1 group-title="Sports",Unreadable\n'
+        "http://example.com/garbled.m3u8\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(cli_main, "get_settings", lambda: settings)
+    monkeypatch.setattr(
+        cli_main,
+        "HttpStreamValidator",
+        lambda **_kwargs: _FakeStreamValidator(
+            online_urls={"http://example.com/readable.m3u8", "http://example.com/garbled.m3u8"}
+        ),
+    )
+    return settings
+
+
+def test_report_runs_ffprobe_on_streams_that_passed_http(tmp_path: Path, monkeypatch):
+    settings = _ffprobe_settings(tmp_path, monkeypatch)
+    monkeypatch.setattr(cli_main.shutil, "which", lambda _name: "/usr/bin/ffprobe")
+    monkeypatch.setattr(cli_main, "FFprobeAnalyzer", _FakeFFprobeAnalyzer)
+
+    result = runner.invoke(cli_main.app, ["report", "--skip-logos", "--formats", "json"])
+
+    assert result.exit_code == 0, result.output
+    assert "FFprobe: probed 2 stream(s), 1 readable" in result.output
+    get_settings.cache_clear()
+    assert settings.project_root == tmp_path
+
+
+def test_ffprobe_limit_option_overrides_the_default(tmp_path: Path, monkeypatch):
+    _ffprobe_settings(tmp_path, monkeypatch)
+    monkeypatch.setattr(cli_main.shutil, "which", lambda _name: "/usr/bin/ffprobe")
+    monkeypatch.setattr(cli_main, "FFprobeAnalyzer", _FakeFFprobeAnalyzer)
+
+    result = runner.invoke(
+        cli_main.app, ["report", "--skip-logos", "--formats", "json", "--ffprobe-limit", "1"]
+    )
+
+    assert result.exit_code == 0, result.output
+    assert "FFprobe: probed 1 stream(s)" in result.output
+    get_settings.cache_clear()
+
+
+def test_ffprobe_limit_zero_disables_ffprobe(tmp_path: Path, monkeypatch):
+    _ffprobe_settings(tmp_path, monkeypatch)
+    monkeypatch.setattr(cli_main.shutil, "which", lambda _name: "/usr/bin/ffprobe")
+    monkeypatch.setattr(cli_main, "FFprobeAnalyzer", _FakeFFprobeAnalyzer)
+
+    result = runner.invoke(
+        cli_main.app, ["report", "--skip-logos", "--formats", "json", "--ffprobe-limit", "0"]
+    )
+
+    assert result.exit_code == 0, result.output
+    assert "FFprobe" not in result.output
+    get_settings.cache_clear()
+
+
+def test_missing_ffprobe_binary_is_skipped_not_fatal(tmp_path: Path, monkeypatch):
+    _ffprobe_settings(tmp_path, monkeypatch)
+    monkeypatch.setattr(cli_main.shutil, "which", lambda _name: None)
+
+    result = runner.invoke(cli_main.app, ["report", "--skip-logos", "--formats", "json"])
+
+    assert result.exit_code == 0, result.output
+    assert "FFprobe skipped" in result.output
+    get_settings.cache_clear()
+
+
+def test_ffprobe_is_not_run_with_skip_streams(tmp_path: Path, monkeypatch):
+    _ffprobe_settings(tmp_path, monkeypatch)
+    monkeypatch.setattr(cli_main.shutil, "which", lambda _name: "/usr/bin/ffprobe")
+    monkeypatch.setattr(cli_main, "FFprobeAnalyzer", _FakeFFprobeAnalyzer)
+
+    result = runner.invoke(
+        cli_main.app, ["report", "--skip-streams", "--skip-logos", "--formats", "json"]
+    )
+
+    assert result.exit_code == 0, result.output
+    assert "FFprobe" not in result.output
     get_settings.cache_clear()

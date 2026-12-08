@@ -53,5 +53,6 @@ def test_header_row_matches_expected_fieldnames(tmp_path: Path):
     with output.open(encoding="utf-8") as f:
         header = f.readline().strip()
     assert header == (
-        "name,group_title,tvg_id,url,stream_status,http_status,response_time_ms,logo_status"
+        "name,group_title,tvg_id,url,stream_status,http_status,response_time_ms,logo_status,"
+        "health,ffprobe,resolution,video_codec,audio_codec"
     )

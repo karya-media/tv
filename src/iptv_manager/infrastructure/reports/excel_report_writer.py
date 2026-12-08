@@ -71,6 +71,13 @@ class ExcelReportWriter:
             _append(ws, ["Total streams", summary.total])
             _append(ws, ["Online", summary.online_count])
             _append(ws, ["Offline", summary.offline_count])
+            _append(ws, ["Timeout", summary.timeout_count])
+            _append(ws, ["Geo restricted", summary.geo_restricted_count])
+            _append(ws, ["Active", summary.active_count])
+            _append(ws, ["Inactive", summary.inactive_count])
+            _append(ws, ["Needs recheck", summary.recheck_count])
+            _append(ws, ["FFprobe probed", summary.probed_count])
+            _append(ws, ["FFprobe readable", summary.readable_count])
             _append(ws, [])
 
         if report.logo_summary is not None:
@@ -102,7 +109,20 @@ class ExcelReportWriter:
     def _write_streams_sheet(self, ws: Worksheet, report: ValidationReport) -> None:
         assert report.stream_summary is not None
         self._header_row(
-            ws, ["Name", "Group", "URL", "Status", "HTTP Status", "Response Time (ms)", "Error"]
+            ws, [
+                "Name",
+                "Group",
+                "URL",
+                "Status",
+                "HTTP Status",
+                "Response Time (ms)",
+                "Error",
+                "Health",
+                "FFprobe",
+                "Resolution",
+                "Video Codec",
+                "Audio Codec",
+            ],
         )
         for result in report.stream_summary.results:
             _append(
@@ -115,6 +135,11 @@ class ExcelReportWriter:
                     result.http_status,
                     result.response_time_ms,
                     result.error_message,
+                    result.health.value,
+                    result.ffprobe_state,
+                    result.media_info.resolution if result.media_info else None,
+                    result.media_info.video_codec if result.media_info else None,
+                    result.media_info.audio_codec if result.media_info else None,
                 ],
             )
 

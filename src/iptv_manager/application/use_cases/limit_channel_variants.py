@@ -22,7 +22,7 @@ from __future__ import annotations
 from iptv_manager.application.use_cases.apply_channel_order import group_channels_by_slot
 from iptv_manager.domain.entities.playlist import Playlist
 from iptv_manager.domain.entities.stream_validation_result import (
-    StreamStatus,
+    StreamHealth,
     StreamValidationResult,
 )
 
@@ -30,7 +30,7 @@ from iptv_manager.domain.entities.stream_validation_result import (
 def online_urls_from_results(results: list[StreamValidationResult]) -> set[str]:
     """Build the `online_urls` set LimitChannelVariantsUseCase expects
     from a StreamValidationSummary's .results list."""
-    return {result.channel.url.raw for result in results if result.status is StreamStatus.ONLINE}
+    return {result.channel.url.raw for result in results if result.health is StreamHealth.ACTIVE}
 
 
 class LimitChannelVariantsUseCase:

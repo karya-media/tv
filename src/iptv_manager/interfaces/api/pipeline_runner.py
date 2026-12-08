@@ -67,6 +67,7 @@ async def execute_and_persist(
             max_concurrency=settings.validation_max_concurrency,
             user_agent=settings.user_agent,
             retries=settings.validation_retries,
+            retry_delay_seconds=settings.validation_retry_delay_seconds,
         )
         logo_validator = LogoImageValidator(
             timeout_seconds=settings.validation_timeout_seconds,
