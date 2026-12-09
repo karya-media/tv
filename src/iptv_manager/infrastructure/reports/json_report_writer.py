@@ -11,6 +11,7 @@ internal shape.
 from __future__ import annotations
 
 import json
+from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
@@ -40,6 +41,9 @@ def _stream_result_to_dict(result: StreamValidationResult) -> dict[str, Any]:
         "redirected": result.redirected,
         "final_url": result.final_url,
         "error_message": result.error_message,
+        "health": result.health.value,
+        "ffprobe": result.ffprobe_state,
+        "media_info": asdict(result.media_info) if result.media_info is not None else None,
     }
 
 
@@ -77,6 +81,17 @@ class JSONReportWriter:
                 "total": report.stream_summary.total,
                 "online": report.stream_summary.online_count,
                 "offline": report.stream_summary.offline_count,
+                "timeout": report.stream_summary.timeout_count,
+                "geo_restricted": report.stream_summary.geo_restricted_count,
+                "health": {
+                    "active": report.stream_summary.active_count,
+                    "inactive": report.stream_summary.inactive_count,
+                    "recheck": report.stream_summary.recheck_count,
+                },
+                "ffprobe": {
+                    "probed": report.stream_summary.probed_count,
+                    "readable": report.stream_summary.readable_count,
+                },
                 "results": [_stream_result_to_dict(r) for r in report.stream_summary.results],
             }
 

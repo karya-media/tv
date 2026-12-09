@@ -19,6 +19,7 @@ from pathlib import Path
 from iptv_manager.application.dto.validation_report import ValidationReport
 from iptv_manager.domain.entities.channel import Channel
 from iptv_manager.domain.entities.logo_validation_result import LogoValidationResult
+from iptv_manager.domain.entities.stream_validation_result import StreamValidationResult
 
 _FIELDNAMES = [
     "name",
@@ -29,6 +30,11 @@ _FIELDNAMES = [
     "http_status",
     "response_time_ms",
     "logo_status",
+    "health",
+    "ffprobe",
+    "resolution",
+    "video_codec",
+    "audio_codec",
 ]
 
 
@@ -58,6 +64,7 @@ class CSVReportWriter:
                         status=stream_result.status.value,
                         http_status=stream_result.http_status,
                         response_time_ms=stream_result.response_time_ms,
+                        result=stream_result,
                     )
                 )
         elif report.merge_result is not None:
@@ -77,7 +84,9 @@ class CSVReportWriter:
         status: str = "",
         http_status: int | None = None,
         response_time_ms: float | None = None,
+        result: StreamValidationResult | None = None,
     ) -> dict[str, str | float | None]:
+        media = result.media_info if result is not None else None
         return {
             "name": channel.name,
             "group_title": str(channel.group_title),
@@ -87,4 +96,9 @@ class CSVReportWriter:
             "http_status": http_status if http_status is not None else "",
             "response_time_ms": response_time_ms if response_time_ms is not None else "",
             "logo_status": logo_by_url.get(channel.url.normalized_key, ""),
+            "health": result.health.value if result is not None else "",
+            "ffprobe": result.ffprobe_state if result is not None else "",
+            "resolution": (media.resolution or "") if media is not None else "",
+            "video_codec": (media.video_codec or "") if media is not None else "",
+            "audio_codec": (media.audio_codec or "") if media is not None else "",
         }

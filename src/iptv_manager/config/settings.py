@@ -87,12 +87,23 @@ class Settings(BaseSettings):
     # --- Validation / networking ---
     validation_timeout_seconds: float = 10.0
     validation_max_concurrency: int = 50
-    validation_retries: int = 1
+    # Total attempts per stream (2 = one retry), only for transient
+    # failures (timeouts, 5xx/429); see HttpStreamValidator.
+    validation_retries: int = 2
+    validation_retry_delay_seconds: float = 2.0
+    # Overall cap on the whole stream-validation phase. Streams not
+    # reached by then are recorded as inconclusive, not as dead.
+    validation_deadline_seconds: float = 2400.0
     user_agent: str = "IPTV-Playlist-Manager/0.1"
 
     # --- FFprobe ---
     ffprobe_binary: str = "ffprobe"
     ffprobe_timeout_seconds: float = 15.0
+    ffprobe_max_concurrency: int = 8
+    # Streams FFprobe is run on per pipeline run (0 disables it) - it is
+    # far heavier than an HTTP check, so it targets pinned channels first.
+    ffprobe_max_streams: int = 300
+    ffprobe_deadline_seconds: float = 600.0
 
     # --- GitHub publishing ---
     github_repository: str | None = None  # e.g. "username/iptv-repo"

@@ -15,6 +15,7 @@ Commands:
 from __future__ import annotations
 
 import asyncio
+import shutil
 from collections.abc import Callable
 from pathlib import Path
 from typing import Protocol
@@ -22,7 +23,10 @@ from typing import Protocol
 import typer
 
 from iptv_manager.application.dto.validation_report import ValidationReport
-from iptv_manager.application.use_cases.apply_channel_order import ApplyChannelOrderUseCase
+from iptv_manager.application.use_cases.apply_channel_order import (
+    ApplyChannelOrderUseCase,
+    group_channels_by_slot,
+)
 from iptv_manager.application.use_cases.apply_overrides import ApplyOverridesUseCase
 from iptv_manager.application.use_cases.assign_channel_numbers import AssignChannelNumbersUseCase
 from iptv_manager.application.use_cases.backfill_tvg_id import BackfillTvgIdFromExactNameUseCase
@@ -37,6 +41,7 @@ from iptv_manager.application.use_cases.limit_channel_variants import (
 from iptv_manager.application.use_cases.match_tvg_id_from_epg import MatchTvgIdFromEpgUseCase
 from iptv_manager.application.use_cases.merge_epg_sources import MergeEPGSourcesUseCase
 from iptv_manager.application.use_cases.merge_playlists import MergePlaylistsUseCase, MergeResult
+from iptv_manager.application.use_cases.probe_streams import ProbeStreamsUseCase
 from iptv_manager.application.use_cases.sync_sources import SyncSourcesUseCase
 from iptv_manager.application.use_cases.validate_logos import (
     LogoValidationSummary,
@@ -70,6 +75,7 @@ from iptv_manager.infrastructure.sources.local_file_source import LocalFilePlayl
 from iptv_manager.infrastructure.sources.playlist_bundles_file import parse_playlist_bundles_file
 from iptv_manager.infrastructure.sources.remote_url_source import RemoteUrlPlaylistSource
 from iptv_manager.infrastructure.sources.sources_file import parse_sources_file
+from iptv_manager.infrastructure.validators.ffprobe_analyzer import FFprobeAnalyzer
 from iptv_manager.infrastructure.validators.http_stream_validator import HttpStreamValidator
 from iptv_manager.infrastructure.validators.logo_validator import LogoImageValidator
 
@@ -457,6 +463,65 @@ def _publish_bundle(
         docs_path.write_text(serialized, encoding="utf-8")
 
 
+def _build_stream_validator(settings: Settings) -> HttpStreamValidator:
+    return HttpStreamValidator(
+        timeout_seconds=settings.validation_timeout_seconds,
+        max_concurrency=settings.validation_max_concurrency,
+        user_agent=settings.user_agent,
+        retries=settings.validation_retries,
+        retry_delay_seconds=settings.validation_retry_delay_seconds,
+    )
+
+
+def _pinned_channel_urls(settings: Settings, playlist: Playlist) -> set[str]:
+    """URLs of channels matched by data/channel_order.txt - the ones
+    people actually watch, so they get FFprobe'd first."""
+    order_path = settings.project_root / "data" / "channel_order.txt"
+    priority_slots = parse_channel_order_file(order_path)
+    if not priority_slots:
+        return set()
+    channels = list(playlist)
+    groups = group_channels_by_slot(priority_slots, channels)
+    return {channels[i].url.raw for group in groups for i in group}
+
+
+def _probe_with_ffprobe(
+    settings: Settings,
+    summary: StreamValidationSummary,
+    playlist: Playlist,
+    limit: int,
+) -> StreamValidationSummary:
+    """Run FFprobe on (a selection of) the streams HTTP found online.
+    Skipped, with a warning, when disabled or when the ffprobe binary
+    isn't installed - a missing tool must never fail the pipeline or be
+    mistaken for a verdict on any stream."""
+    if limit <= 0:
+        return summary
+    if shutil.which(settings.ffprobe_binary) is None:
+        typer.echo(
+            f"FFprobe skipped: {settings.ffprobe_binary!r} was not found on PATH.", err=True
+        )
+        return summary
+
+    analyzer = FFprobeAnalyzer(
+        ffprobe_binary=settings.ffprobe_binary,
+        timeout_seconds=settings.ffprobe_timeout_seconds,
+        max_concurrency=settings.ffprobe_max_concurrency,
+    )
+    probed = asyncio.run(
+        ProbeStreamsUseCase(analyzer).execute(
+            summary,
+            limit=limit,
+            priority_urls=_pinned_channel_urls(settings, playlist),
+            deadline_seconds=settings.ffprobe_deadline_seconds,
+        )
+    )
+    typer.echo(
+        f"FFprobe: probed {probed.probed_count} stream(s), {probed.readable_count} readable"
+    )
+    return probed
+
+
 @app.command("export-overrides")
 def export_overrides() -> None:
     """(Re-)generate data/overrides.xlsx from every data/categories/
@@ -530,13 +595,12 @@ def validate_streams() -> None:
     raw_text = settings.master_playlist_path.read_text(encoding="utf-8")
     playlist = parser.parse(raw_text, name="master")
 
-    validator = HttpStreamValidator(
-        timeout_seconds=settings.validation_timeout_seconds,
-        max_concurrency=settings.validation_max_concurrency,
-        user_agent=settings.user_agent,
-        retries=settings.validation_retries,
+    validator = _build_stream_validator(settings)
+    summary = asyncio.run(
+        ValidateStreamsUseCase(
+            validator=validator, deadline_seconds=settings.validation_deadline_seconds
+        ).execute(playlist)
     )
-    summary = asyncio.run(ValidateStreamsUseCase(validator=validator).execute(playlist))
 
     typer.echo(f"Validated {summary.total} stream(s)")
     typer.echo(f"  online:  {summary.online_count}")
@@ -770,6 +834,16 @@ def generate_report(
         False, "--skip-streams", help="Skip stream validation (faster, e.g. for quick re-merges)"
     ),
     skip_logos: bool = typer.Option(False, "--skip-logos", help="Skip logo validation"),
+    ffprobe_limit: int | None = typer.Option(
+        None,
+        "--ffprobe-limit",
+        help=(
+            "Run FFprobe on up to this many streams that passed the HTTP check "
+            "(channels pinned in data/channel_order.txt first) to confirm they are "
+            "really readable and record resolution/codecs. 0 disables FFprobe. "
+            "Default: IPTV_FFPROBE_MAX_STREAMS (300). Ignored with --skip-streams."
+        ),
+    ),
     max_variants: int = typer.Option(
         0,
         "--max-variants",
@@ -797,17 +871,20 @@ def generate_report(
 
     stream_summary: StreamValidationSummary | None = None
     if not skip_streams:
-        validator = HttpStreamValidator(
-            timeout_seconds=settings.validation_timeout_seconds,
-            max_concurrency=settings.validation_max_concurrency,
-            user_agent=settings.user_agent,
-            retries=settings.validation_retries,
-        )
+        validator = _build_stream_validator(settings)
         stream_summary = asyncio.run(
-            ValidateStreamsUseCase(validator=validator).execute(merge_result.master)
+            ValidateStreamsUseCase(
+                validator=validator, deadline_seconds=settings.validation_deadline_seconds
+            ).execute(merge_result.master)
         )
         typer.echo(
             f"Validated streams: {stream_summary.online_count}/{stream_summary.total} online"
+        )
+        stream_summary = _probe_with_ffprobe(
+            settings,
+            stream_summary,
+            merge_result.master,
+            settings.ffprobe_max_streams if ffprobe_limit is None else ffprobe_limit,
         )
 
     logo_summary: LogoValidationSummary | None = None
