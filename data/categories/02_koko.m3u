@@ -26,10 +26,6 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
-##EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VIDIO
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-http://gvisiontv2.channell.my.id/chx/id/oxy2.php/.m3u8?id=sctv
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -41,9 +37,6 @@ http://gvisiontv2.channell.my.id/chx/id/oxy2.php/.m3u8?id=sctv
 https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
 
 
-##XTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png" ,SCTV HD OXY
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-http://gvisiontv2.channell.my.id/chx/id/oxy2.php/.m3u8?id=indosi
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VD
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
@@ -63,19 +56,6 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/in
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=Indosiar
 
-##EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
-
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",MNCTV HD R+
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",MNCTV HD V+
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -88,27 +68,13 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/d6b026ad50f14b7f9af5ddd5450007d4/index.mpd
 
-EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-##https://rcti-plus.malingtv.workers.dev/mnctv
 
-##EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-http://gvisiontv2.channell.my.id/chx/id/oxy2.php/.m3u8?id=antv
 
 #EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD V+
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
-##EXTINF:-1 tvg-id="ANTV.id@SD"  tvg-logo="https://64.media.tumblr.com/77d7b93e54d6a77a81b2bec8d1932691/tumblr_ofkh5xUTcX1rqdxf9o1_1280.gif" group-title="KOKO TV LOKAL" type="live" radio="false",ANTV HD
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png" group-title="KOKO TV LOKAL" type="live" radio="false",TVONE HD 
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
@@ -119,10 +85,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
-##EXTINF:-1 tvg-id="TransTV 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/trans-tv-id.png?raw=true"  group-title="KOKO TV LOKAL" type="live" radio="false", TRANS TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/transtv/index.m3u8
 
 #EXTINF:-1 tvg-id="TransTV 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/trans-tv-id.png?raw=true"  group-title="KOKO TV LOKAL" type="live" radio="false", TRANS TV HD V+
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -141,10 +103,6 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/in
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
-##EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/trans-7-id.png?raw=true"  group-title="KOKO TV LOKAL" type="live" radio="false", TRANS 7 HD 
-EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/trans7/index.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/trans-7-id.png?raw=true"  group-title="KOKO TV LOKAL" type="live" radio="false", TRANS 7 HD V+
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -369,7 +327,7 @@ https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #https://tvstreamcast.com/indonesiana.m3u8
 
-###BERITA INTERNASIONAL###
+
 #EXTINF:-1 tvg-id="154" tvg-logo="https://www.visionplus.id/images/repository/678/678-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",EWTN
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -453,101 +411,10 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/444f3d7b909d470f9f5a55c781a79728/in
 https://d2tjypxxy769fn.cloudfront.net/out/v1/23af54d57d8a447dbf0621ec71d89e7e/index.mpd
 
 
-##EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_phoenixch.png" group-title="KOKO TV LOKAL" type="live" radio="false",Phoenix Chinese 
-https://cdn10jtedge.indihometv.com/atm/DASH/phoenixchinese/phoenixchinese-avc1_2500000=7-3277707030000000.mpd 
-##EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_phoenixinfonews.png" group-title="KOKO TV LOKAL" type="live" radio="false",Phoenix InfoNews 
-https://cdn10jtedge.indihometv.com/atm/DASH/phoenixinfonews/phoenixinfonews-avc1_2500000=7-3277707030000000.mpd 
+
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-RT_2025_10_24_15_49_57.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",Russia Today 
 https://cdn10jtedge.indihometv.com/atm/DASH/rusiatv/rusiatv-avc1_2500000=7-3277707030000000.mpd 
-##EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/logo_trtworld_small.png" group-title="KOKO TV LOKAL" type="live" radio="false",TRT World 
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey 
-#KODIPROP:inputstream.adaptive.license_key=e4b5eab488e149e68f3e421615ffd0d2:2556a421a56e53ab9b6ccefdf464581e 
-https://d2tjypxxy769fn.cloudfront.net/out/v1/be2bcc4b75e348e5b331fc5f99aa3daf/index.mpd
-##EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvbsnews.png" group-title="KOKO TV LOKAL" type="live" radio="false",TVBS News 
-https://cdn10jtedge.indihometv.com/atm/DASH/TVBS_NEWS/TVBS_NEWS-avc1_2500000=7-3277707030000000.mpd
 
-###FILM###
-
-
-
-
-
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BRAZZERS
-http://193.239.186.231/BRAZZERS/index.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",LIVE CAMS
-http://cdn.adultiptv.net/livecams.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",MILF
-http://cdn.adultiptv.net/milf.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BIG DICK
-http://cdn.adultiptv.net/bigdick.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BIG TITS
-http://cdn.adultiptv.net/bigtits.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",FETISH
-http://cdn.adultiptv.net/fetish.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",PORNSTAR
-http://cdn.adultiptv.net/pornstar.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BIGASS
-http://cdn.adultiptv.net/bigass.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",INTERRACIAL
-http://cdn.adultiptv.net/interracial.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",LATINA
-http://cdn.adultiptv.net/latina.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",POV
-http://cdn.adultiptv.net/pov.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BLOWJOB
-http://cdn.adultiptv.net/blowjob.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",HARDCORE
-http://cdn.adultiptv.net/hardcore.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",CUCKLOD
-http://cdn.adultiptv.net/cuckold.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",THREESOME
-http://cdn.adultiptv.net/threesome.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",RUSSIAN
-http://cdn.adultiptv.net/russian.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",LESBIAN
-http://cdn.adultiptv.net/lesbian.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",ROUGH
-http://cdn.adultiptv.net/rough.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",GANGBANG
-http://cdn.adultiptv.net/gangbang.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",ANAL
-http://cdn.adultiptv.net/anal.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",COMPILATION
-http://cdn.adultiptv.net/compilation.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BRUNETTE
-http://cdn.adultiptv.net/brunette.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",BLONDE
-http://cdn.adultiptv.net/blonde.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",GAY
-http://cdn.adultiptv.net/gay.m3u8
-
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNIhgE28VR2pat9RKK5_8qXZX6jYZOeHeSA&s" group-title="KOKO TV LOKAL" type="live" radio="false",ASIAN
-http://cdn.adultiptv.net/asian.m3u8
 
 
 
@@ -627,15 +494,10 @@ https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8?md5=A6xt4QGoFw-kZy-yBt6
 
 
 
-##EXTINF:-1 tvg-id="Okey" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Okey_RTM.png" group-title="KOKO TV LOKAL" type="live" radio="false",TV Okey
-https://cuwf8jayq1.tenbytecdn.com/live/tvokey/abr/tvokey_1080p/chunks.m3u8?md5=vSHmoPyovEsJyxo9uXgjfg&expires=1791226922
 
 #EXTINF:-1  tvg-logo="https://i.imgur.com/PZcz6Pw.png" group-title="KOKO TV LOKAL" type="live" radio="false", FREE MOVIES
 https://cuwf8jayq1.tenbytecdn.com/live/freemovies/abr/freemovies_1080p/chunks.m3u8?md5=9TG9j_y0NfXDler8ZMMRpA&expires=1791227645
 
-
-##EXTINF:-1 tvg-id="108"  tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://e7.pngegg.com/pngimages/130/418/png-clipart-8tv-malaysia-media-prima-television-tv3-bulan-sabit-purple-television.png" group-title="KOKO TV LOKAL" type="live" radio="false",8TV Malaysia
-https://cdn.qd.je/163189.php?id=8tv
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -699,14 +561,6 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://unifi.com.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1  tvg-id=Dunia Sinema HD"  tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6a/Dunia_Sinema_New.png/revision/latest?cb=20210712100310" group-title="KOKO TV LOKAL" type="live" radio="false",Dunia Sinema HD
-https://unifi-live05.secureswiftcontent.com/UnifiHD/live27-1080FHD.m3u8
-
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-referrer=https://www.astro.com.my/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="AstroAwani.my" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Astro_Awani.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Astro Awani
@@ -756,32 +610,6 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 https://f9169865dbd747b4a24602e856a9c7a2.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/951fbca46ac9b52422f8e3d6d4d6dab33623c3cc/FASTOO_CH7_CERIA/dash.mpd
 
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1 tvg-id=""  ch-number="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Astro_Aura_NEW.png" group-title="KOKO TV LOKAL" type="live" radio="false",Astro Rania
-https://load.perfecttv.net/rwt.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=raniahd
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1 tvg-id=""  ch-number="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/12/Astro_Rania_NEW.png" group-title="KOKO TV LOKAL" type="live" radio="false",Astro Aura
-https://load.perfecttv.net/rwt.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=aurahd
-
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Astro_Ria_HD_%282015%29.png" group-title="KOKO TV LOKAL" type="live" radio="false",Astro Ria
-https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/Ria.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Astro_Sensasi_%282024%29.png" group-title="KOKO TV LOKAL" type="live" radio="false",Astro Sensasi
-https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/Sensasi.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-##EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Astro_Prima_%282024%29.png" group-title="KOKO TV LOKAL" type="live" radio="false",Astro Prima
-https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/Prima.m3u8
 
 
 ###PENGETAHUAN####
@@ -1982,6 +1810,32 @@ https://jmp2.uk/rok-0128b5f756acf1e1c488509fd76b0a61.m3u8
 #EXTINF:-1 channel-id="8a55c26c63bdd14653c2b02230b4ac64" tvg-id="8a55c26c63bdd14653c2b02230b4ac64" tvg-chno="266" tvg-name="MSG Sports Zone" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8a55c26c63bdd14653c2b02230b4ac64/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1730998042302_MSGSPORTZONE_Image_HUD.png"  group-title="KOKO TV SPORT" type="live" radio="false",MSG Sports Zone
 https://jmp2.uk/rok-8a55c26c63bdd14653c2b02230b4ac64.m3u8
 
+#EXTINF:-1 tvg-id="411.astro" tvg-name="HBO" tvg-logo="https://linear-poster.astro.com.my/prod/logo/HBO_v1.png"  group-title="KOKO TV MOVIE" type="live" radio="false",HBO IND
+#KODIPROP:inputstream.adaptive.license_type=widevine
+#KODIPROP:inputstream.adaptive.license_key=https://sckita.my.id/kita/max/wd.php?id=0_xgdr0qbd&type=drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://sckita.my.id/kita/max/stream.mpd?id=0_xgdr0qbd&type=dash
+#EXTINF:-1 tvg-name="HBO Hits" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYRrgJyVxiORjqkL9Wo_HBGNHI6CTWAMtMeQ&s"  group-title="KOKO TV MOVIE" type="live" radio="false",HBO HITS IND
+#KODIPROP:inputstream.adaptive.license_type=widevine
+#KODIPROP:inputstream.adaptive.license_key=https://sckita.my.id/kita/max/wd.php?id=0_k7eh4erk&type=drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://sckita.my.id/kita/max/stream.mpd?id=0_k7eh4erk&type=dash
+#EXTINF:-1 tvg-id="414.astro" tvg-name="HBO Family" tvg-logo="https://linear-poster.astro.com.my/prod/logo/HBO_Family.png"  group-title="KOKO TV MOVIE" type="live" radio="false",HBO FAMILU IND
+#KODIPROP:inputstream.adaptive.license_type=widevine
+#KODIPROP:inputstream.adaptive.license_key=https://sckita.my.id/kita/max/wd.php?id=0_qqui53si&type=drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://sckita.my.id/kita/max/stream.mpd?id=0_qqui53si&type=dash
+#EXTINF:-1 tvg-name="HBO Signature" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch114_160_115"  group-title="KOKO TV MOVIE" type="live" radio="false",HBO Signature IND
+#KODIPROP:inputstream.adaptive.license_type=widevine
+#KODIPROP:inputstream.adaptive.license_key=https://sckita.my.id/kita/max/wd.php?id=0_s6bo567h&type=drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://sckita.my.id/kita/max/stream.mpd?id=0_s6bo567h&type=dash
+#EXTINF:-1 tvg-name="Cinemax" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7cJbdKf_BbwC9Q1V0rXAxmavdau1-hILuRA&s"  group-title="KOKO TV MOVIE" type="live" radio="false",Cinemax IND
+#KODIPROP:inputstream.adaptive.license_type=widevine
+#KODIPROP:inputstream.adaptive.license_key=https://sckita.my.id/kita/max/wd.php?id=0_7vx2webw&type=drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://sckita.my.id/kita/max/stream.mpd?id=0_7vx2webw&type=dash
+
 #EXTINF:-1 tvg-id="105.trans"  group-logo="https://i.imgur.com/o4iB2wH.png" tvg-logo="https://i.ibb.co.com/LgqX1qJ/hbo.png" group-title="KOKO TV MOVIE" type="live" radio="false", HBO
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2745,378 +2599,410 @@ https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/in
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/drama.png"  group-title="TV MALAYSIA" type="live" radio="false",Drama Hotpot
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] live 🔴 fiba #3x3worldtour rio de janeiro final 2026 vs finals • #3x3Basketball (04:30 WIB • 14/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Montenegro W vs Romania Women • European Championship Women (21:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDIyMTYubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Eczacibasi W vs Vakifbank W • Club World Championship Women (06:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDEzOTcubTN1OD9zcG9ydD0xNiZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] 1 de Agosto Women vs MFM queens women • FIBA Basketball Africa Women League (20:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDMxNzEubTN1OD9zcG9ydD0xMyZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Costa Rica vs Nicaragua • FIBA U16 Women's AmeriCup 2027 Qualifiers #1 (06:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDQxNzAubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Abu Dhabi Knight Riders vs Dubai Capitals • International League T20 (21:30 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDIyMTkubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/friendly.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Alianza Lima vs Universitario • Liga 1 Peru (05:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExOTYubTN1OD9zcG9ydD02JmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Kerala Blasters vs Punjab • ISL (21:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ1MzgxMzAubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Independiente Santa Fe vs Bucaramanga • Liga Primera A Kolombia (06:30 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ1MTcyMjMubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] BC Novosibirsk vs Rusichi Kursk • Liga Super (19:30 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ1Mzk2NzUubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Central FC vs Morvant Caledonia Utd • Liga Pro (05:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExNTIubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Olimp Chelyabinsk vs Dynamo Grozny • Liga Super (20:40 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ1MzkzOTAubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Colegio Los Leones vs Universidad de Concepción • LNB Chili (06:30 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExNTMubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Metallurg Magnitogorsk vs CSKA Moscow 2 • Liga Super (21:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDIxNTcubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] MLTT vs Week 8: Bay Area Blasters • Major League Table Tennis (05:30 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExNTQubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Turan Tovuz vs Araz Nakhchivan • Liga Utama Azerbaijan (20:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzE5ODEyNDMubTN1OD9zcG9ydD05MCZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] New York Rangers vs Columbus Blue Jackets • National Hockey League (06:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ0NTY1MjYubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false", 🔴 [Live] Putra: Satria VC Mojokerto vs Bimantara Muda Bali Jaya • Livoli Divisi 1 2027 Rayon Jawa,Bali & Nusa Tenggara (20:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDEyNjYubTN1OD9zcG9ydD0xMSZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Indiana Pacers vs Detroit Pistons • NBA (05:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDQyNDQubTN1OD9zcG9ydD0xMyZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Thương Mại vs Dịch Vụ Việt Nam 2026 • Lễ Tôn Vinh Và Trao Giải Thưởng Công Nghiệp (20:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExMTkubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Chicago Bulls vs Houston Rockets • NBA (06:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDQyNDUubTN1OD9zcG9ydD0xMyZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Muay Thai Alliance 2026 Ep.47 • Muay Thai Alliance 2026 Ep.47 (17:50 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDExMjUubTN1OD9zcG9ydD0yJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Las Vegas Raiders vs Los Angeles Chargers • NFL (04:05 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDMwOTAubTN1OD9zcG9ydD0xNCZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Rajadamnern Knockout (14 December 2026) • Rajadamnern Knockout (14 December 2026) (19:10 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDE4MTIubTN1OD9zcG9ydD05JmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] San Francisco 49ers vs Los Angeles Rams • NFL (04:25 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDQwODIubTN1OD9zcG9ydD0xNCZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] World Snooker Tour-Snooker • World Snooker Tour-Snooker (20:00 WIB • 14/12/2026) - BG
 #EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
 #EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
 #EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDE4MTMubTN1OD9zcG9ydD05JmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Seattle Seahawks vs New York Giants • NFL (04:25 WIB • 14/12/2026) - BG
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDE4MTQubTN1OD9zcG9ydD05JmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] San Luis de Quillota vs Deportes Antofagasta • Primera B Chile (06:30 WIB • 14/12/2026) - BG
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzQ1Mzg5MjkubTN1OD9zcG9ydD0xJmRpcmVjdD0xIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQvIiwiT3JpZ2luIjoiaHR0cHM6Ly93d3cucmJ0djc3LmNvbSIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IEspIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTQuMC4wLjAgTW9iaWxlIFNhZmFyaS81MzcuMzYifX0
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",🔴 [Live] Sioux City Musketeers vs Lincoln Stars • United States Hockey League (06:05 WIB • 14/12/2026) - BG
-#EXTVLCOPT:http-user-agent=enc:TW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2
-#EXTVLCOPT:http-origin=enc:aHR0cHM6Ly93d3cucmJ0djc3LmNvbQ
-#EXTVLCOPT:http-referrer=enc:aHR0cHM6Ly90ZWFnYW4wMWJwLm12a3NzdGljazl1cTZjcHJvdGVjdGlvbi5jZmQv
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzIzMDEyNjgubTN1OD9zcG9ydD0xMSZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] SV Britannia vs SV Dakota • Aruba Division Di Honor (07:00 WIB • 14/12/2026) - BG
+https://tivoratv.vanyruru04.workers.dev/?key=Awasadasule&p=eyJ1IjoiaHR0cHM6Ly9rb2tvdHYubXkuaWQvaW5pcmJ0di9saXZlLzE5ODEyNjMubTN1OD9zcG9ydD05MCZkaXJlY3Q9MSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdGVhZ2FuMDFicC5tdmtzc3RpY2s5dXE2Y3Byb3RlY3Rpb24uY2ZkLyIsIk9yaWdpbiI6Imh0dHBzOi8vd3d3LnJidHY3Ny5jb20iLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEwOyBLKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU0LjAuMC4wIE1vYmlsZSBTYWZhcmkvNTM3LjM2In19
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] FUS Rabat Women vs UTS Touarga (W) • Division 1 Féminin (22:00 WIB • 14/12/2026) - BG
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] Point Fortin vs National Defense Forces • Liga Pro (07:00 WIB • 14/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] ZED FC vs Petrojet • Liga Primer Mesir (22:00 WIB • 14/12/2026) - BG
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] Toronto Maple Leafs vs Anaheim Ducks • National Hockey League (07:00 WIB • 14/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] Smouha  vs Zamalek • Liga Primer Mesir (22:00 WIB • 14/12/2026) - BG
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] San Antonio Spurs vs Los Angeles Clippers • NBA (07:00 WIB • 14/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] Uniao Leiria U23 vs Braga U23 • Liga Revelacao U23 (22:00 WIB • 14/12/2026) - BG
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] EC Pinheiros vs Gimnasia Comodoro • Champions League Americas (07:10 WIB • 14/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] Dome-Springs Izhevsk vs Temp Sumz Revda • Liga Super (22:00 WIB • 14/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg"  group-title="EVENT TV UTAMA" type="live" radio="false",⏳ [Upcoming] CAB Madeira vs Benfica • Portugal Liga de Basquetebol (22:00 WIB • 14/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE 🔴 fiba #3x3worldtour rio de janeiro final 2026 vs finals
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Montenegro W vs Romania Women
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2302216.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Eczacibasi W vs Vakifbank W
+https://kokotv.my.id/inirbtv/live/2301397.m3u8?sport=16&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE 1 de Agosto Women vs MFM queens women
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2303171.m3u8?sport=13&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Costa Rica vs Nicaragua
+https://kokotv.my.id/inirbtv/live/2304170.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Abu Dhabi Knight Riders vs Dubai Capitals
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2302219.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Alianza Lima vs Universitario
+https://kokotv.my.id/inirbtv/live/2301196.m3u8?sport=6&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Kerala Blasters vs Punjab
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4538130.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Independiente Santa Fe vs Bucaramanga
+https://kokotv.my.id/inirbtv/live/4517223.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE BC Novosibirsk vs Rusichi Kursk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539675.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Central FC vs Morvant Caledonia Utd
+https://kokotv.my.id/inirbtv/live/2301152.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Olimp Chelyabinsk vs Dynamo Grozny
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539390.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Colegio Los Leones vs Universidad de Concepción
+https://kokotv.my.id/inirbtv/live/2301153.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Metallurg Magnitogorsk vs CSKA Moscow 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2302157.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE MLTT vs Week 8: Bay Area Blasters
+https://kokotv.my.id/inirbtv/live/2301154.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Turan Tovuz vs Araz Nakhchivan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/1981243.m3u8?sport=90&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE New York Rangers vs Columbus Blue Jackets
+https://kokotv.my.id/inirbtv/live/4456526.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Thương Mại vs Dịch Vụ Việt Nam 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301266.m3u8?sport=11&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Indiana Pacers vs Detroit Pistons
+https://kokotv.my.id/inirbtv/live/2304245.m3u8?sport=13&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Muay Thai Alliance 2026 Ep.47
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301119.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Chicago Bulls vs Houston Rockets
+https://kokotv.my.id/inirbtv/live/2303090.m3u8?sport=14&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Rajadamnern Knockout (14 December 2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301125.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Las Vegas Raiders vs Los Angeles Chargers
+https://kokotv.my.id/inirbtv/live/2304082.m3u8?sport=14&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE World Snooker Tour-Snooker
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301812.m3u8?sport=9&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE San Francisco 49ers vs Los Angeles Rams
+https://kokotv.my.id/inirbtv/live/1981263.m3u8?sport=90&direct=1
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 2" type="live" radio="false", 🔴 [Live] Putra: Satria VC Mojokerto vs Bimantara Muda Bali Jaya • Livoli Divisi 1 2027 Rayon Jawa,Bali & Nusa Tenggara (20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301813.m3u8?sport=9&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Seattle Seahawks vs New York Giants
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301814.m3u8?sport=9&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE San Luis de Quillota vs Deportes Antofagasta
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4538929.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/logolive.jpeg"  group-title="EVENT TV 2" type="live" radio="false",🔴LIVE Sioux City Musketeers vs Lincoln Stars
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301268.m3u8?sport=11&direct=1
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fbfe42953e6f5e85777a85d498ec888e3.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff59c0f419d3806670e800ed3c52823d1.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] SV Britannia vs SV Dakota
+https://kokotv.my.id/inirbtv/live/2304244.m3u8?sport=13&direct=1
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/1f6cf2f6ddbfec0b19a954aed98ed756.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] FUS Rabat Women vs UTS Touarga (W)
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa595c9f956b3c6939cb22c86cf75891d.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd9fb7e60439f7d77c5045977d9e344cb.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] Point Fortin vs National Defense Forces
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa08754ab96c283bacbf148154a50c7fc.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff81f7bb9cf129a0f1c66880d7fba5d7b.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] ZED FC vs Petrojet
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2F0830774efaeb10993b0feb9ca9e5bc52.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2F547b650e4b3ebb2c7c8bd6d1c3348586.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] Toronto Maple Leafs vs Anaheim Ducks
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F2859c6dc44290631fe151b7d306dfde6.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F6ad4e821a96f050ba29f431fbf57801e.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] Smouha vs Zamalek
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F5305d1a7b721b5bef418041eff53ba82.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F848b21021b2a1db7bde95ea52a1e021b.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] San Antonio Spurs vs Los Angeles Clippers
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0dcf33de2f32bb2d72fe50250c612c31.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb6a144b441bfd3ff6d4179d4b04b9693.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] Uniao Leiria U23 vs Braga U23
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fc4633f31b19b0c41c2ade5ca8d6e2d3d.gif&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fadaf6aab0a7a401eb25b4a281e4eb3e9.gif"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] EC Pinheiros vs Gimnasia Comodoro
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ff4a2ca03b686ac2f2e2653d31b63adf1.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ff7af8d36172aaa55296c0e259676319e.png"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] Dome-Springs Izhevsk vs Temp Sumz Revda
+https://kokotv.my.id/Videointro.php
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fb3b88b54b46aece6a8283002154ec9ce.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fe9ae695ed7ecca000d09c0934e23bf30.jpg"  group-title="EVENT TV 2" type="live" radio="false",⏳ [Upcoming] CAB Madeira vs Benfica
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Indiana Pacers vs Detroit Pistons | NBA Basketball | Server 1 | FAWA
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Turan Tovuz vs Araz | Azerbaijan Premier League | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVGAAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Indiana Pacers vs Detroit Pistons | NBA Basketball | Server 2 | FAWA
+http://193.47.62.41/hls/VEEEAAAQQQA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Snooker Scottish Open --- Table 1 | Snooker | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e19677c3-9974-471e-a01c-71db813c1b58/master.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Indiana Pacers vs Detroit Pistons | NBA Basketball | Server 1 | FAWA
+http://193.47.62.41/hls/D333AAA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Snooker Scottish Open --- Table 2 | Snooker | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVGAAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Indiana Pacers vs Detroit Pistons | NBA Basketball | Server 2 | FAWA
+http://193.47.62.41/hls/D333AA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Snooker Scottish Open --- Table 3 | Snooker | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e19677c3-9974-471e-a01c-71db813c1b58/master.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Alianza Lima vs U de Deportes | Peru Liga 1 Apertura | FAWA
+http://193.47.62.41/hls/D333A.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Snooker Scottish Open --- Table 4 | Snooker | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVGAAAA.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Alianza Lima vs U. de Deportes | ColaTV
-https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Indiana Pacers vs Detroit Pistons | ColaTV
-https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chicago Bulls vs Houston Rockets | NBA Basketball | Server 1 | FAWA
+http://193.47.62.41/hls/D333.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE CLB Turan Tovuz vs Araz Nakhchivan | ColaTV
+https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Karditsa vs Chrisoupolis | ColaTV
+https://live05.wecile.app/live/08552895.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Montenegro W vs Romania W | Handball EHF Euro Women | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QKKK.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chicago Bulls vs Houston Rockets | NBA Basketball | Server 2 | FAWA
+http://193.47.62.41/hls/NGGG.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Kerala Blasters vs Punjab | India ISL League | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/63c4168e-cba9-48dc-a557-ca8d24a6d8c5/master.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chicago Bulls vs Houston Rockets | NBA Basketball | Server 1 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QKKK.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chicago Bulls vs Houston Rockets | NBA Basketball | Server 2 | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/63c4168e-cba9-48dc-a557-ca8d24a6d8c5/master.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Iowa vs Western Illinois | NCAA Basketball | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QKKKAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Iowa State vs N Carolina Central | NCAA Basketball | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QKKKA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE New York Rangers vs Columbus Blue Jackets | NHL Hockey | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3969d1af-f514-4d3b-bbbf-cc327bc30037/master.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Chicago Bulls vs Houston Rockets | ColaTV
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Santa Fe vs Bucaramanga | Colombia Primera A | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QKKKAAA.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE CLB Santa Fe vs Bucaramanga | ColaTV
-https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟡DIMULAI DALAM 5 MENIT LAGI [ Belum Mulai ] San Antonio Spurs vs Los Angeles Clippers | ColaTV
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI U Catolica vs LDU Quito | Ecuador Liga Pro | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVGAA.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Macara vs Aucas | Ecuador Liga Pro | FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVGA.m3u8
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Seattle Seahawks vs New York Giants | American football | TSN SPORTS 1 - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Kerala Blasters vs Punjab | ColaTV
+https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🟢LIVE Al Kuwait vs Al-Fahaheel | ColaTV
+https://live05.wecile.app/live/41943555.m3u8
+#EXTINF:-1 tvg-id="B0HQCN32F8" tvg-name="International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals | Prime Sports
+#KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Seattle Seahawks vs New York Giants | American football | TSN SPORTS 3 - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Seattle Seahawks vs New York Giants | American football | TSN SPORTS 5 - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Colo Colo vs U De Chile | Chile Copa | FAWA
+#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",[ Belum Mulai ] 22:00 WIB Smouha vs Zamalek | Egypt Premier League | FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VGVGVG.m3u8
+http://193.47.62.41/hls/NGGGQQ.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",[ Belum Mulai ] 22:00 WIB ZED vs Petrojet | Egypt Premier League | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/NGGGQ.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",[ Belum Mulai ] 22:00 WIB Smouha vs Zamalek | ColaTV
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",[ Belum Mulai ] 22:00 WIB Uniao Leiria U23 vs Braga U23 | ColaTV
+https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Al Taee vs Al Najma | Saudi Division 1 | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/POOOAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI WWE Monday Night RAW | WWE Wrestling | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/GTTTTT.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persik Kediri vs Persijap Jepara | Indonesia Liga 1 | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAAQQA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persib Bandung vs PSS Sleman | Indonesia Liga 1 | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAAQA.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persib vs PSS Sleman
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4614460.m3u8?txSecret=8b79bf92835497739e6948d27a2a4852&txTime=6B1FEC07
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persib vs PSS Sleman
+https://pul-tenm.gkykp.com/live/sd-1-4614460.m3u8?txSecret=422daf1dc9aadaa9ab0f8f1000cf2333&txTime=6B212A58
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persib vs PSS Sleman
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persik Kediri vs Persijap
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4614461.m3u8?txSecret=040c2224a3b0c9d3b55974b5c2ccbbc8&txTime=6B1FEC07
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persik Kediri vs Persijap
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI WWE Monday Night RAW | WWE Wrestling | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/GTTTTT.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persik Kediri vs Persijap Jepara | Indonesia Liga 1 | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAAQQA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Persib Bandung vs PSS Sleman | Indonesia Liga 1 | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAAQA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Obolon vs Epitsentr | Ukraine Premier League | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg"  group-title="EVENT TV 3" type="live" radio="false",🔴SELESAI Ararat-Armenia vs Ararat | Armenia Premier League | FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/VEEEAAA.m3u8
 
-#EXTINF:-1  group-title="EVENT TV 4" type="live" radio="false",TERUS PANTAU BOY
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🟡2JAM LAGI BOY MENUJU SPAIN U17 VS IRELAND U17
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1  group-title="EVENT TV 4" type="live" radio="false",JADWAL HARI INI MASIH DIUPDATE BOY
+#EXTINF:-1 tvg-id="SUPER LIG TURKI"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/dikktz1785779891.png" group-title="EVENT TV 4" type="live" radio="false",🟡3JAM LAGI BOY MENUJU GAZIANTEP VS BESIKTAS - SUPER LIG TURKI
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="SERIE A ITALIA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png" group-title="EVENT TV 4" type="live" radio="false",🟡3JAM LAGI BOY MENUJU ATALANTA VS GENOA - SERIE A ITALIA
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10" group-title="EVENT TV 4" type="live" radio="false",🟡3JAM LAGI BOY MENUJU Atalanta VS Genoa
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="SERIE A ITALIA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU JUVENTUS VS MONZA - SERIE A ITALIA
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU Juventus VS Monza
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU HULL CITY VS TOTTENHAM HOTSPUR - PREMIER LEAGUE
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="LAL-LALIGA"  tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU ESPANYOL VS CELTA DE VIG0 - LALIGA SPANYOL
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU Hull City VS Tottenham Hotspur
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU Espanyol VS Celta de Vigo
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="PRIMEIRA LIGA PORTUGAL"  tvg-logo="" group-title="EVENT TV 4" type="live" radio="false",🟡6JAM LAGI BOY MENUJU BENFICA VS SPORTING BRAGA -PRIMEIRA LIGA PORTUGAL
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  group-logo="https://i.imgur.com/vzXPJsq.png" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIB VS PSS SLEMAN - BRI SUPER LEAGUE
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  group-logo="https://i.imgur.com/vzXPJsq.png" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIB VS PSS SLEMAN - BRI SUPER LEAGUE
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  group-logo="https://i.imgur.com/vzXPJsq.png" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIK KEDIRI VS PERSIJAP - BRI SUPER LEAGUE
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  group-logo="https://i.imgur.com/vzXPJsq.png" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIK KEDIRI VS PERSIJAP - BRI SUPER LEAGUE
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Persib VS PSS Sleman
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Persib VS PSS Sleman
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Persib VS PSS Sleman
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Persik Kediri VS Persijap
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg" group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI Persik Kediri VS Persijap
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSITA TANGERANG VS BHAYANGKARA FC
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PSIM YOGYAKARTA VS AREMA FC
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIB BANDUNG VS PSS SLEMAN
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://kokotv.my.id/Foto/logoselesai.jpeg"  group-title="EVENT TV 4" type="live" radio="false",🔴SELESAI PERSIK KEDIRI VS PERSIJAP JEPARA
+https://kokotv.my.id/kokotv/introselesai.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1  group-title="EVENT TV 4" type="live" radio="false",JADWAL YANG LAIN MASIH DIUPDATE BOY
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a73d5e80-072d-4189-aed9-9acff737a8a0"  group-title="EVENT TV 5 COLATV" type="live" radio="false",05:00 14/12 Alianza Lima vs Universitario De Deportes (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/alian-deportes-peru/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/35d46f0a-e4f1-4980-82bb-9a4e1f2bfa0f"  group-title="EVENT TV 5 COLATV" type="live" radio="false",06:00 14/12 Colon de Santa Fe vs Deportivo Madryn (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/colon-deport-argprim/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5761c77ebe56b383931a6870372f5e46.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",06:30 14/12 Independiente Santa Fe vs Atletico Bucaramanga (Gà Siêu Son) [HLS]
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 14/12 Sanat Naft Vs Gol Gohar Fc [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/14215ad91a839ba1b4f216001eb02d91.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 14/12 Turan Tovuz vs Araz Nakhchivan (Gà Ô Long) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b3c66f6f52c354c8f7281e49485b2f2b.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",07:00 14/12 Antigua GFC vs Xelaju MC (Gà Siêu Tốc) [HLS]
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0b50249a-a435-44bb-92c0-4caf61951616"  group-title="EVENT TV 5 COLATV" type="live" radio="false",20:00 14/12 Sanat-Naft vs Gol Gohar FC (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/sanat-gohar-irnpro/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 14/12 Kerala Blasters FC vs Minerva Punjab (Gà Siêu Péo) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/da85ffb03146e72ce9928729dcabda51.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",15:30 14/12 Persita Tangerang vs Bhayangkara Presisi Indonesia FC (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 14/12 Kerala Blasters Fc Vs Minerva Punjab [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b728ec120708bb81d6b9ab29a32d7a52.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 14/12 BEC Tero Sasana vs Chiangmai United FC (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/10355_kerala-blasters.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 14/12 Kerala Blasters vs Punjab | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",19:00 14/12 Persib Bandung vs PSS Sleman (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/10355_kerala-blasters.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:00 14/12 Kerala Blasters vs Punjab | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",21:20 14/12 Al Kuwait SC vs Al Fahaheel SC (Gà Siêu Tốc) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2168_slavia-sofia.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Slavia Sofia vs CSKA Sofia | Bóng đá | Cup | BLV Khầy Lương Khô | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 14/12 Smouha SC vs Zamalek SC (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/372_al-sadd.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Al-Sadd vs Al Rayyan | Bóng đá | Qatar Cup | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 14/12 Smouha Sc Vs Zamalek Sc [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2168_slavia-sofia.jpg"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Slavia Sofia vs CSKA Sofia | Bóng đá | Cup | BLV Khầy Lương Khô | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a08754ab96c283bacbf148154a50c7fc.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 14/12 ZED FC vs Petrojet (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Al Sadd vs Al-Rayyan SC (LÝ LÈO) [geo]
-https://pull1.digitalcdn.net/live/76c0e816233b437491a7d2cd0ef4625a/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8gh6p6r6od/image/small"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Slavia Sofia vs CSKA Sofia (Unknown) [geo]
-https://pull1.digitalcdn.net/live/ac5a5445a1374d1da5f49fb311627793/index.m3u8
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c94f128d-fa6b-4e89-bdb8-b32c13e41b01"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:00 14/12 Smouha SC vs Zamalek SC (NGƯỜI LỬNG) [hls]
+https://hls.lauthaitv.cc/live/smouha-zamalek-egyprem/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2d9ea2234c3ada82b3d0355791c45669.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",22:15 14/12 FC Neftci Baku vs İmişli FK (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Al Sadd Sports Club Vs Al Rayyan Sports Club [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e087c9b939975c0cb726253fc3c3e418.png"  group-title="EVENT TV 5 COLATV" type="live" radio="false",23:00 14/12 Slavia Sofia vs CSKA Sofia (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SaoKeTV Carot
 https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",SaoKeTV Ricky
 https://stm6dad62063600.stream.hdplaylink.com/sklive/ricky/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play 1 - Chuỗi Thể thao và Giải trí
-http://tv.close.vn:8122/udp/225.1.1.2:30120
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play 2
-https://livecdn.fptplay.net/event/ttlogin/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play 3
-http://tv.close.vn:8122/udp/225.1.4.199:30120
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Multiview VTV1 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.21:30120
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Multiview VTV2 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.22:30120
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Multiview VTV3 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.23:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Quảng Cáo Dolife Hospital
 http://tv.close.vn:8122/udp/225.1.1.127:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Quảng Cáo Grand Phoenix Hotel
@@ -3207,6 +3093,26 @@ http://tv.close.vn:8122/udp/225.1.1.31:30120
 http://tv.close.vn:8122/udp/225.1.1.32:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT TV 5 COLATV" type="live" radio="false",FPT Play Sự Kiện 9
 http://tv.close.vn:8122/udp/225.1.1.33:30120
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Mourinho đạt 100 trận thắng nhanh nhất La Liga, phá kỷ lục của Guardiola
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_laliga-1797201997-real-osasuna-5goal.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Arsenal - Bournemouth: Sụp đổ hoàn toàn trong hiệp hai (Ngoại hạng Anh)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_nha_fpt-1797181637-arsenal-bournemouth-fpt_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Madrid - Osasuna: Mbappe & dàn sao phô diễn đẳng cấp (La Liga) [Hiệp 1 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_laliga-1797201715-real-osasuna1.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Real Madrid - Osasuna: Mbappe & dàn sao phô diễn đẳng cấp (La Liga) [Hiệp 2 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_laliga-1797201715-real-osasuna2.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Hot girl Kim “vén váy” khóc hết nước mắt vì chấn thương nặng, tuyên bố tạm biệt pickleball
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/1797172316-video9x16-kim_720p.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Man City nối gót MU thành "kho điểm", Yamal lung lay suất đá chính ở Barcelona (Clip 1 phút Bóng đá 24H)
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3227,7 +3133,31 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/1797103608-al-nassr-al
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_nha_fpt-1797107382-chelsea_720p.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false","Vua giang hồ" Fury đấu kinh điển Joshua, hận thù 10 năm định đoạt sau 12 hiệp
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Thanh Hóa - Công an TPHCM: Cú sốc 2 thẻ đỏ & 4 bàn thua (V-League) [Hiệp 1 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_v_league-1797164858-thanhhoa_h1_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Thanh Hóa - Công an TPHCM: Cú sốc 2 thẻ đỏ & 4 bàn thua (V-League) [Hiệp 2 | 720p]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_v_league-1797164858-thanhhoa_h2_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Liverpool - Leeds United: Những pha bỏ lỡ khó tin (Ngoại hạng Anh)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_nha_fpt-1797104515-liver_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",U17 Senegal - U17 Pháp: Siêu phẩm của "ngọc quý" Sega Mbodji (U17 World Cup) [Hiệp 1]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_video_ban_quyen_khac-1797171997-u17phap_h1.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",U17 Senegal - U17 Pháp: Siêu phẩm của "ngọc quý" Sega Mbodji (U17 World Cup) [Hiệp 2]
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-13/cp_special_video_ban_quyen_khac-1797171997-u17phap_h2.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Con trai mở tỉ số trong ngày Rooney cùng Carrick tới xem, U18 MU đại thắng 4-0
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-12/1797091969-mu_720p.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT TV 5 COLATV" type="live" radio="false",Joshua nguy cơ bị tước đai sau đại chiến Fury, người cắt cỏ hạ nhà vô địch UFC
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-12/1797050068-dam_720p.m3u8
@@ -3320,42 +3250,240 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-10/cp_special_c1_ban_quye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-10/cp_special_video_ban_quyen_khac-1796921550-u17phap_h1_1.m3u8
 
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Lmeh2RaQFdk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiQh_TYBhjg6gQg4KgB&rs=AOn4CLDGjw2geLEnRtCwbROK3mPa5TBQdw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴Live Persib Bandung vs Johor Darul Ta'zim FC | Live Match... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Lmeh2RaQFdk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2zFHqvlZB8iu-y9zOrkKalxpWrA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴Live Persib Bandung vs Johor Darul Ta'zim FC | Live Match... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=Lmeh2RaQFdk&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Lmeh2RaQFdk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiQh_TYBhjg6gQg4KgB&rs=AOn4CLDGjw2geLEnRtCwbROK3mPa5TBQdw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴Live Persib Bandung vs Johor Darul Ta'zim FC | Live Match... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Lmeh2RaQFdk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2zFHqvlZB8iu-y9zOrkKalxpWrA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",🔴Live Persib Bandung vs Johor Darul Ta'zim FC | Live Match... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=Lmeh2RaQFdk&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nKJicnAXtOw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBoZP32B6vLOA5Be5JNKLXH0MtI_A" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARKAS SPOR - KOCAELİ BŞB KAĞIT SPOR Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/kwfpBDYjUpU/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHC5cXpvaQG6i8LGG3YDz6-ZAGmQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=nKJicnAXtOw&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nKJicnAXtOw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBoZP32B6vLOA5Be5JNKLXH0MtI_A" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ARKAS SPOR - KOCAELİ BŞB KAĞIT SPOR Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=kwfpBDYjUpU&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/kwfpBDYjUpU/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHC5cXpvaQG6i8LGG3YDz6-ZAGmQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=nKJicnAXtOw&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/MpSCA6aIwj0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHob7WFXFvMwDCB5dPjYYekZ0o8Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - ÜNSAL GROUP ŞİRAN AKADEMİ Arabica... [Upcoming | Tayang: Segera - STREAM 1]
+https://kocet.my.id/event/yt/stream.m3u8?id=kwfpBDYjUpU&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/V0M41iwfOTo/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzNxY_lztJZSzDUkcaR8hv5U_YLw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=MpSCA6aIwj0&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/MpSCA6aIwj0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHob7WFXFvMwDCB5dPjYYekZ0o8Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - ÜNSAL GROUP ŞİRAN AKADEMİ Arabica... [Upcoming | Tayang: Segera - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=V0M41iwfOTo&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/V0M41iwfOTo/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzNxY_lztJZSzDUkcaR8hv5U_YLw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=MpSCA6aIwj0&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiBqKDXBhjg6gQg4KgB&rs=AOn4CLBDE0UFw1QF3oKMWS9JLoTkEzFF9g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
+https://kocet.my.id/event/yt/stream.m3u8?id=V0M41iwfOTo&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/3OGrUfCXjc0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOpKLES2QqouLzLQEP2Fy0k6nEOw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=3OGrUfCXjc0&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/3OGrUfCXjc0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOpKLES2QqouLzLQEP2Fy0k6nEOw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=3OGrUfCXjc0&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/wTKM5xjUCOw/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRlsdJIpHchW2AykgmN1un8fDHjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=wTKM5xjUCOw&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/wTKM5xjUCOw/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRlsdJIpHchW2AykgmN1un8fDHjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=wTKM5xjUCOw&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/4rQQgwfa9e4/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASJPo3Qco23Y67I2hctpsd2_OfLg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=4rQQgwfa9e4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/4rQQgwfa9e4/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASJPo3Qco23Y67I2hctpsd2_OfLg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=4rQQgwfa9e4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/tuxjart902U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC84lWB3l0b-ZuCGjB10gXVgfra3A" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ANKARA BAROSU - ANKARA DSİ Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=tuxjart902U&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/tuxjart902U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC84lWB3l0b-ZuCGjB10gXVgfra3A" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ANKARA BAROSU - ANKARA DSİ Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=tuxjart902U&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ULBcQENuoow/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATlR6-B3LhVAx_r4DXqB935Al-3g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",DEV ATAŞEHİR - ÇENGELKÖY VOLEYBOL Uzman Posta Kadınlar 2.... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=ULBcQENuoow&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ULBcQENuoow/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATlR6-B3LhVAx_r4DXqB935Al-3g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",DEV ATAŞEHİR - ÇENGELKÖY VOLEYBOL Uzman Posta Kadınlar 2.... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=ULBcQENuoow&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/TCNoomfwlY0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5scou1NkFnZQm1YMyLpDwOhBteQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT ZİRVE - TED ANKARA KOLEJLİLER Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=TCNoomfwlY0&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/TCNoomfwlY0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5scou1NkFnZQm1YMyLpDwOhBteQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT ZİRVE - TED ANKARA KOLEJLİLER Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=TCNoomfwlY0&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/bYKRBtnEgYM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_rVpUCyyzcYwgGqchvLUTdr3wAA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ECZACIBAŞI PERON İSTANBUL - NİLÜFER BELEDİYESPOR EKER... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=bYKRBtnEgYM&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/bYKRBtnEgYM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_rVpUCyyzcYwgGqchvLUTdr3wAA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ECZACIBAŞI PERON İSTANBUL - NİLÜFER BELEDİYESPOR EKER... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=bYKRBtnEgYM&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/-Sky5OFtCxY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLL68G1IfFLBAgm7-B9G5XsxEUpA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",DOĞU AKADEMİ - LANUEVA KOZMETİK ANADOLU MARMARA Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=-Sky5OFtCxY&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/-Sky5OFtCxY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLL68G1IfFLBAgm7-B9G5XsxEUpA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",DOĞU AKADEMİ - LANUEVA KOZMETİK ANADOLU MARMARA Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=-Sky5OFtCxY&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/sux96NV-4Yc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBN3rs1e9wxRGmSpdJ4vzVqCKc9ZQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MALİYE VOLEYBOL - MSA GROUP ÇANKIRI BİRLİK SPOR Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=sux96NV-4Yc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/sux96NV-4Yc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBN3rs1e9wxRGmSpdJ4vzVqCKc9ZQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MALİYE VOLEYBOL - MSA GROUP ÇANKIRI BİRLİK SPOR Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=sux96NV-4Yc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/JRzL_JcnBAE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSUUQR-mSgbOpaGOLNJtsaUbpAEA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ZEREN SPOR - ARAS KARGO Vodafone Sultanlar Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=JRzL_JcnBAE&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/JRzL_JcnBAE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSUUQR-mSgbOpaGOLNJtsaUbpAEA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ZEREN SPOR - ARAS KARGO Vodafone Sultanlar Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=JRzL_JcnBAE&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/I9E4TQpOGy4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADtO43cwZhCNiKxMqgV0sWUn085g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",GÖZTEPE YUPPO - İLBANK Vodafone Sultanlar Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=I9E4TQpOGy4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/I9E4TQpOGy4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADtO43cwZhCNiKxMqgV0sWUn085g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",GÖZTEPE YUPPO - İLBANK Vodafone Sultanlar Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=I9E4TQpOGy4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/E6QxcV8dFMo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtrl4x56kjrmCWE8P_FAFt8ufLug" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MANİSA BÜYÜKŞEHİR BELEDİYE SPOR - FENERBAHÇE MEDICANA... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=E6QxcV8dFMo&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/E6QxcV8dFMo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtrl4x56kjrmCWE8P_FAFt8ufLug" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MANİSA BÜYÜKŞEHİR BELEDİYE SPOR - FENERBAHÇE MEDICANA... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=E6QxcV8dFMo&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/8xhr_CGnbyo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6m2OmUgOLjzx2NKQLo_sYN8JZyg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MISIROĞLU BEYTEPE - PTT Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=8xhr_CGnbyo&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/8xhr_CGnbyo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6m2OmUgOLjzx2NKQLo_sYN8JZyg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MISIROĞLU BEYTEPE - PTT Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=8xhr_CGnbyo&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ZiJNbDXzRt4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAK_J16_R6iwK2hp6HV-vKoUEpaiA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",TOYZZ SHOP DİNAMO SPOR - GALATASARAY Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=ZiJNbDXzRt4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ZiJNbDXzRt4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAK_J16_R6iwK2hp6HV-vKoUEpaiA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",TOYZZ SHOP DİNAMO SPOR - GALATASARAY Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=ZiJNbDXzRt4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xG9HAeXE7gM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEUA51_0ufS0JG0pso8BTTNsTZXQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT ARMA - ETİMESGUT BLD. GELİŞİM Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=xG9HAeXE7gM&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xG9HAeXE7gM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEUA51_0ufS0JG0pso8BTTNsTZXQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT ARMA - ETİMESGUT BLD. GELİŞİM Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=xG9HAeXE7gM&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/VRWXJ1Uri_4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgjcjgIstvYWPATYAL0QCn1a8FOQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",TVF SPOR LİSESİ - ANKARA BAROSU Uzman Posta Erkekler 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=VRWXJ1Uri_4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/VRWXJ1Uri_4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgjcjgIstvYWPATYAL0QCn1a8FOQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",TVF SPOR LİSESİ - ANKARA BAROSU Uzman Posta Erkekler 2. Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=VRWXJ1Uri_4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/-Uiw1OwLCC4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5wyxEIsiNGIl19PdmcI69Wpszxg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ - KUZEYBORU Vodafone... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=-Uiw1OwLCC4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/-Uiw1OwLCC4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5wyxEIsiNGIl19PdmcI69Wpszxg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ - KUZEYBORU Vodafone... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=-Uiw1OwLCC4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/x23MDY6elMc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAlLFzgFs26FaQGdEFHRRBZWGFjfQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT BEŞİKTAŞLILAR - HALKBANK Uzman Posta Erkekler 2.... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=x23MDY6elMc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/x23MDY6elMc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAlLFzgFs26FaQGdEFHRRBZWGFjfQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BAŞKENT BEŞİKTAŞLILAR - HALKBANK Uzman Posta Erkekler 2.... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=x23MDY6elMc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/U4Ux8utKmqs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-K8buE_Td_7C19MDnkEIj5FKKxg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ÇAYYOLU SPORTSA - GÖLBAŞI İNCEK SPOR Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=U4Ux8utKmqs&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/U4Ux8utKmqs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-K8buE_Td_7C19MDnkEIj5FKKxg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ÇAYYOLU SPORTSA - GÖLBAŞI İNCEK SPOR Uzman Posta Kadınlar... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=U4Ux8utKmqs&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/hHfKDR4smaY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHJkHlFR9vptuKgn8Lt8vXS8JGow" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ALTEKMA - İSTANBUL GENÇLİK SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=hHfKDR4smaY&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/hHfKDR4smaY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHJkHlFR9vptuKgn8Lt8vXS8JGow" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ALTEKMA - İSTANBUL GENÇLİK SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=hHfKDR4smaY&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/fwS_iN_ewDs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAI8RdWv6ZF_-k688b3_PMK3IZJA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ERYAMAN GELİŞİM - VEGA ATLETİK Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=fwS_iN_ewDs&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/fwS_iN_ewDs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAI8RdWv6ZF_-k688b3_PMK3IZJA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ERYAMAN GELİŞİM - VEGA ATLETİK Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=fwS_iN_ewDs&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/5QcVcwA_0do/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLQf-bddzf2_ZjJSDp_W97W4XHcw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - KUZEY YILDIZLARI SPEED SPOR Uzman... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=5QcVcwA_0do&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/5QcVcwA_0do/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLQf-bddzf2_ZjJSDp_W97W4XHcw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - KUZEY YILDIZLARI SPEED SPOR Uzman... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=5QcVcwA_0do&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/gwpAZxW7pVs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAoz45kR4ADw7QswN7VHdcX8a2_gg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",İBB SPOR KULÜBÜ - SPOR TOTO SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=gwpAZxW7pVs&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/gwpAZxW7pVs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAoz45kR4ADw7QswN7VHdcX8a2_gg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",İBB SPOR KULÜBÜ - SPOR TOTO SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=gwpAZxW7pVs&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/L9Pfrtppauc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCY1CxI16YDieirxFh7rHmiBqBiDA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - ESENLER BLD. SPOR Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=L9Pfrtppauc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/L9Pfrtppauc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCY1CxI16YDieirxFh7rHmiBqBiDA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",FENERBAHÇE MEDICANA - ESENLER BLD. SPOR Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=L9Pfrtppauc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/wA8B3ximivc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFiVM3AW8h1g568wsS_SzLpj_H8w" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BÜYÜKŞEHİR BELEDİYESİ ANKARA SPOR - 07 MEGA SPOR Arabica... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=wA8B3ximivc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/wA8B3ximivc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFiVM3AW8h1g568wsS_SzLpj_H8w" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",BÜYÜKŞEHİR BELEDİYESİ ANKARA SPOR - 07 MEGA SPOR Arabica... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=wA8B3ximivc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/aVIb3CjUKic/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTaC05GgMmlB6f4XzBELLFBka-xQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",NİLÜFER BELEDİYESPOR - ALFEMO ZEREN SPOR Arabica Coffee... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=aVIb3CjUKic&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/aVIb3CjUKic/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTaC05GgMmlB6f4XzBELLFBka-xQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",NİLÜFER BELEDİYESPOR - ALFEMO ZEREN SPOR Arabica Coffee... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=aVIb3CjUKic&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Us4y95JO7NU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCe5Lhns5WYbfsRHlisyGVHkk-epA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",GAZİANTEP GENÇLİK SPOR - AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=Us4y95JO7NU&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Us4y95JO7NU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCe5Lhns5WYbfsRHlisyGVHkk-epA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",GAZİANTEP GENÇLİK SPOR - AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=Us4y95JO7NU&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/7owaXY5LXcQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjBmULz8m9kyfAt5yOJgG6PyRSCw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ENGLISH TIME SPOR - İLBANK Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=7owaXY5LXcQ&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/7owaXY5LXcQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjBmULz8m9kyfAt5yOJgG6PyRSCw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ENGLISH TIME SPOR - İLBANK Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=7owaXY5LXcQ&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AMp9EgdOVFM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7pQiYtWu32pChKxPuaGIDm40I9w" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ALTINORDU - FENERBAHÇE MEDICANA Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=AMp9EgdOVFM&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AMp9EgdOVFM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7pQiYtWu32pChKxPuaGIDm40I9w" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ALTINORDU - FENERBAHÇE MEDICANA Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=AMp9EgdOVFM&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/A94hdWsmCKY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZcSdqN00oUZ_ppqnHgjL6V9Q0jQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",SÜREYYAPAŞA DOĞU AKADEMİ - İSTANBUL VOLEYBOL Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=A94hdWsmCKY&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/A94hdWsmCKY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZcSdqN00oUZ_ppqnHgjL6V9Q0jQ" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",SÜREYYAPAŞA DOĞU AKADEMİ - İSTANBUL VOLEYBOL Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=A94hdWsmCKY&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/WIau3TU9iDs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuS9ETB2sw-d-9qVvH-bpWz5DbEw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",İLBANK - KUZEYBORU MAXİPİPE SPOR Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=WIau3TU9iDs&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/WIau3TU9iDs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuS9ETB2sw-d-9qVvH-bpWz5DbEw" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",İLBANK - KUZEYBORU MAXİPİPE SPOR Arabica Coffee House... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=WIau3TU9iDs&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/RpPgPRAphqQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChvze67lD79vn86nl9DgldEmzVGg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ÇABA SPOR - MEDİA FİRST TEK METAL SPORTİF Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=RpPgPRAphqQ&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/RpPgPRAphqQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChvze67lD79vn86nl9DgldEmzVGg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",ÇABA SPOR - MEDİA FİRST TEK METAL SPORTİF Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=RpPgPRAphqQ&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/J0_xvzGkJgU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDtPa-xuOEKPhEedKWSOQfdg2Gp9Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MKE ANKARAGÜCÜ T.E.B. - TVF SPOR LİSESİ Uzman Posta... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=J0_xvzGkJgU&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/J0_xvzGkJgU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDtPa-xuOEKPhEedKWSOQfdg2Gp9Q" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",MKE ANKARAGÜCÜ T.E.B. - TVF SPOR LİSESİ Uzman Posta... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=J0_xvzGkJgU&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/cVVn9Oj52G4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjgufnYBhjg6gQg4KgB&rs=AOn4CLBIql5cw4xTwWL-_xtpIRDdjlw5CA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE: JRU vs SAN BEDA | NCAA SEASON 102 MEN’S BASKETBALL... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=cVVn9Oj52G4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/cVVn9Oj52G4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjgufnYBhjg6gQg4KgB&rs=AOn4CLBIql5cw4xTwWL-_xtpIRDdjlw5CA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE: JRU vs SAN BEDA | NCAA SEASON 102 MEN’S BASKETBALL... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=cVVn9Oj52G4&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiBqKDXBhjg6gQg4KgB&rs=AOn4CLBDE0UFw1QF3oKMWS9JLoTkEzFF9g" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AT6hCkSTO2Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiA6_rYBhjg6gQg4KgB&rs=AOn4CLAamymvXb1PJ-x1ydDx2CzrdHE9Ng" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] EKSKLUSIF! Menko Polkam blak-blakan Soal kisruh... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Hdgs6y_Ba0s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJl6g5x423sSJuXSE1FAvbP4dXRg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Siapa Memimpin di Paruh Musim | SPORT CAST [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=AT6hCkSTO2Y&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/AT6hCkSTO2Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiA6_rYBhjg6gQg4KgB&rs=AOn4CLAamymvXb1PJ-x1ydDx2CzrdHE9Ng" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] EKSKLUSIF! Menko Polkam blak-blakan Soal kisruh... [Upcoming | Tayang: Segera - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=Hdgs6y_Ba0s&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Hdgs6y_Ba0s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJl6g5x423sSJuXSE1FAvbP4dXRg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Siapa Memimpin di Paruh Musim | SPORT CAST [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=AT6hCkSTO2Y&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/u2ya05JnjMY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjF2frYBhjg6gQg4KgB&rs=AOn4CLAr_518f7l8YAJfn9cccgXU9_iwkg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Duet Politisi–Teknokrat Di Puncak Kekuasaan | DARI... [Upcoming | Tayang: Segera - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=u2ya05JnjMY&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/u2ya05JnjMY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjF2frYBhjg6gQg4KgB&rs=AOn4CLAr_518f7l8YAJfn9cccgXU9_iwkg" group-title="EVENT TV 6 LIVE YT" type="live" radio="false",[LIVE] Duet Politisi–Teknokrat Di Puncak Kekuasaan | DARI... [Upcoming | Tayang: Segera - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=u2ya05JnjMY&stream=2
+https://kocet.my.id/event/yt/stream.m3u8?id=Hdgs6y_Ba0s&stream=2
 
 #EXTINF:-1 tvg-id="5391" tvg-name="HBO Boxing" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_6d3c024cca6ed64d841c1639775e2d51c5009872.png"  group-title="SPORT CAMPUR" type="live" radio="false",HBO Boxing
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
