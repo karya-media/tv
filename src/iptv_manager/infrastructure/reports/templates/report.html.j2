@@ -83,6 +83,7 @@
   .badge.timeout, .badge.dns_error, .badge.ssl_error, .badge.geo_restricted { background: rgba(245,185,66,0.15); color: var(--warn); }
   .empty-note { color: var(--muted); font-style: italic; font-size: 0.85rem; }
   .scroll { max-height: 420px; overflow-y: auto; border-radius: 10px; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
 <body>
@@ -149,6 +150,41 @@
     </tbody>
   </table>
   </div>
+  {% endif %}
+
+  {% if report.quarantine %}
+  <h2>Offline Channels Removed</h2>
+  <div class="stat-grid">
+    <div class="stat-card"><div class="value bad">{{ report.quarantine.removed | length }}</div><div class="label">Removed from playlists</div></div>
+    <div class="stat-card"><div class="value warn">{{ report.quarantine.newly_removed_count }}</div><div class="label">Newly removed</div></div>
+    <div class="stat-card"><div class="value ok">{{ report.quarantine.recovered_count }}</div><div class="label">Recovered</div></div>
+    <div class="stat-card"><div class="value">{{ report.quarantine.tracked_count }}</div><div class="label">Being tracked</div></div>
+  </div>
+  <p class="muted">A channel is removed after {{ report.quarantine.threshold }} separate checks prove it is offline, and returns automatically as soon as it works again. Timeouts and geo-blocks never count.</p>
+  {% if report.quarantine.skipped_reason %}
+  <p class="muted">History not updated this run: {{ report.quarantine.skipped_reason }}</p>
+  {% endif %}
+  {% if report.quarantine.removed %}
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Name</th><th>Last status</th><th>Dead checks</th><th>Failing since</th><th>URL</th></tr></thead>
+    <tbody>
+    {% for channel in report.quarantine.removed[:200] %}
+      <tr>
+        <td>{{ channel.name }}</td>
+        <td><span class="badge offline">{{ channel.last_status }}</span></td>
+        <td>{{ channel.strikes }}</td>
+        <td>{{ channel.since.strftime("%Y-%m-%d %H:%M") }}</td>
+        <td>{{ channel.url }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% if report.quarantine.removed | length > 200 %}
+  <p class="muted">Showing the first 200 of {{ report.quarantine.removed | length }}. The JSON and XLSX reports list all of them.</p>
+  {% endif %}
+  {% endif %}
   {% endif %}
 
   {% if report.logo_summary %}

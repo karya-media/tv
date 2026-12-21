@@ -46,6 +46,8 @@ class ExcelReportWriter:
             self._write_duplicates_sheet(workbook.create_sheet("Duplicates"), report)
         if report.epg_comparison is not None:
             self._write_epg_sheet(workbook.create_sheet("EPG Issues"), report)
+        if report.quarantine is not None:
+            self._write_removed_sheet(workbook.create_sheet("Removed (offline)"), report)
 
         workbook.save(path)
 
@@ -87,6 +89,18 @@ class ExcelReportWriter:
             _append(ws, ["Reachable", logos.reachable_count])
             _append(ws, ["Missing", logos.missing_count])
             _append(ws, ["Unreachable", logos.unreachable_count])
+            _append(ws, [])
+
+        if report.quarantine is not None:
+            quarantine = report.quarantine
+            self._section_header(ws, "Offline channels removed from playlists")
+            _append(ws, ["Removed from playlists", len(quarantine.removed)])
+            _append(ws, ["Newly removed this run", quarantine.newly_removed_count])
+            _append(ws, ["Recovered this run", quarantine.recovered_count])
+            _append(ws, ["Being tracked (not yet removed)", quarantine.tracked_count])
+            _append(ws, ["Dead checks needed for removal", quarantine.threshold])
+            if quarantine.skipped_reason:
+                _append(ws, ["History not updated", quarantine.skipped_reason])
             _append(ws, [])
 
         if report.epg_comparison is not None:
@@ -164,6 +178,21 @@ class ExcelReportWriter:
         for group in report.merge_result.duplicate_urls:
             for removed in group.removed:
                 _append(ws, [group.key, group.kept.name, removed.name])
+
+    def _write_removed_sheet(self, ws: Worksheet, report: ValidationReport) -> None:
+        assert report.quarantine is not None
+        self._header_row(ws, ["Name", "URL", "Last Status", "Dead Checks", "Failing Since"])
+        for channel in report.quarantine.removed:
+            _append(
+                ws,
+                [
+                    channel.name,
+                    channel.url,
+                    channel.last_status,
+                    channel.strikes,
+                    channel.since.isoformat(),
+                ],
+            )
 
     def _write_epg_sheet(self, ws: Worksheet, report: ValidationReport) -> None:
         epg = report.epg_comparison

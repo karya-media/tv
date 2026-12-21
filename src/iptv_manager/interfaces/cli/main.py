@@ -17,12 +17,17 @@ from __future__ import annotations
 import asyncio
 import shutil
 from collections.abc import Callable
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Protocol
 
 import typer
 
-from iptv_manager.application.dto.validation_report import ValidationReport
+from iptv_manager.application.dto.validation_report import (
+    QuarantinedChannel,
+    QuarantineSummary,
+    ValidationReport,
+)
 from iptv_manager.application.use_cases.apply_channel_order import (
     ApplyChannelOrderUseCase,
     group_channels_by_slot,
@@ -32,6 +37,7 @@ from iptv_manager.application.use_cases.assign_channel_numbers import AssignChan
 from iptv_manager.application.use_cases.backfill_tvg_id import BackfillTvgIdFromExactNameUseCase
 from iptv_manager.application.use_cases.categorize_by_country import CategorizeByCountryUseCase
 from iptv_manager.application.use_cases.compare_with_xmltv import CompareWithXMLTVUseCase
+from iptv_manager.application.use_cases.exclude_channels import ExcludeChannelsUseCase
 from iptv_manager.application.use_cases.generate_report import GenerateReportUseCase
 from iptv_manager.application.use_cases.import_playlist import ImportPlaylistUseCase
 from iptv_manager.application.use_cases.limit_channel_variants import (
@@ -43,6 +49,10 @@ from iptv_manager.application.use_cases.merge_epg_sources import MergeEPGSources
 from iptv_manager.application.use_cases.merge_playlists import MergePlaylistsUseCase, MergeResult
 from iptv_manager.application.use_cases.probe_streams import ProbeStreamsUseCase
 from iptv_manager.application.use_cases.sync_sources import SyncSourcesUseCase
+from iptv_manager.application.use_cases.update_validation_history import (
+    QuarantinePolicy,
+    UpdateValidationHistoryUseCase,
+)
 from iptv_manager.application.use_cases.validate_logos import (
     LogoValidationSummary,
     ValidateLogosUseCase,
@@ -57,6 +67,7 @@ from iptv_manager.domain.entities.epg_channel import EPGChannel
 from iptv_manager.domain.entities.epg_programme import EPGProgramme
 from iptv_manager.domain.entities.playlist import Playlist
 from iptv_manager.domain.entities.stream_validation_result import StreamStatus
+from iptv_manager.domain.entities.validation_history import ValidationHistory
 from iptv_manager.infrastructure.parsers.m3u_parser import M3UParser
 from iptv_manager.infrastructure.parsers.overrides_excel_reader import (
     OverridesExcelReadError,
@@ -68,6 +79,11 @@ from iptv_manager.infrastructure.reports.excel_report_writer import ExcelReportW
 from iptv_manager.infrastructure.reports.html_report_writer import HTMLReportWriter
 from iptv_manager.infrastructure.reports.json_report_writer import JSONReportWriter
 from iptv_manager.infrastructure.reports.overrides_excel_writer import OverridesExcelWriter
+from iptv_manager.infrastructure.repositories.validation_history_store import (
+    ValidationHistoryError,
+    load_validation_history,
+    save_validation_history,
+)
 from iptv_manager.infrastructure.serializers.xmltv_writer import write_xmltv
 from iptv_manager.infrastructure.sources.channel_order_file import parse_channel_order_file
 from iptv_manager.infrastructure.sources.epg_sources_file import parse_epg_sources_file
@@ -206,20 +222,20 @@ def _merge_and_publish(settings: Settings, parser: M3UParser) -> tuple[int, Merg
     fully-processed data those extra steps produce.
     """
     category_file_count, everything_result, publish = _build_everything_result(settings, parser)
-    publish(everything_result, 0, None)
+    publish(everything_result, 0, None, _load_quarantined_urls(settings))
     return category_file_count, everything_result
 
 
 def _build_everything_result(
     settings: Settings, parser: M3UParser
-) -> tuple[int, MergeResult, Callable[[MergeResult, int, set[str] | None], None]]:
+) -> tuple[int, MergeResult, Callable[[MergeResult, int, set[str] | None, set[str]], None]]:
     """Load every category file and merge ALL of them into one
     comprehensive result (used for validation and the report - every
     channel that exists anywhere gets checked, and this is also what
     every bundle is ultimately built from).
 
     Returns (category_file_count, everything_result, publish) - call
-    publish(everything_result, max_variants, online_urls) once you're
+    publish(everything_result, max_variants, online_urls, excluded_urls) once you're
     done mutating everything_result.master (stream validation, EPG
     matching, ...) to split it into and write every bundle from
     data/playlists.txt (falling back to a single "master" bundle
@@ -296,7 +312,12 @@ def _build_everything_result(
             priority_slots, everything_result.master
         )
 
-    def publish(result: MergeResult, max_variants: int, online_urls: set[str] | None) -> None:
+    def publish(
+        result: MergeResult,
+        max_variants: int,
+        online_urls: set[str] | None,
+        excluded_urls: set[str],
+    ) -> None:
         _publish_bundles(
             settings,
             parser,
@@ -306,6 +327,7 @@ def _build_everything_result(
             priority_slots,
             max_variants,
             online_urls,
+            excluded_urls,
         )
 
     return len(category_files), everything_result, publish
@@ -320,12 +342,20 @@ def _publish_bundles(
     priority_slots: list[list[str]],
     max_variants: int = 0,
     online_urls: set[str] | None = None,
+    excluded_urls: set[str] | None = None,
 ) -> None:
     """Split everything_result.master into every bundle named in
     data/playlists.txt (stem-based, group:-based, "*", or any mix) and
     write each one out. See _build_everything_result()'s docstring for
     why this is a separate step instead of happening inline, and for
-    max_variants/online_urls' per-bundle-except-"*" limiting rule."""
+    max_variants/online_urls' per-bundle-except-"*" limiting rule.
+
+    excluded_urls are channels confirmed dead (quarantined, see
+    UpdateValidationHistoryUseCase): removed from *every* bundle,
+    including "*" ones. Only the published output changes - the
+    category files they came from are never touched."""
+    excluded = excluded_urls or set()
+    exclude = ExcludeChannelsUseCase()
     bundles_path = settings.project_root / "data" / "playlists.txt"
     bundle_specs = parse_playlist_bundles_file(bundles_path)
     if not bundle_specs:
@@ -334,7 +364,7 @@ def _publish_bundles(
         # before this feature existed - including variant-limiting,
         # which used to apply unconditionally in this single-output
         # world.
-        master = everything_result.master
+        master = exclude.execute(everything_result.master, excluded)
         if max_variants > 0 and priority_slots:
             before_count = len(master)
             master = LimitChannelVariantsUseCase().execute(
@@ -361,12 +391,19 @@ def _publish_bundles(
             # Numbered in its own copy - everything_result.master itself
             # stays untouched, since it's reused below (and by other "*"
             # bundles, if more than one is configured).
-            numbered = AssignChannelNumbersUseCase().execute(everything_result.master)
+            kept = exclude.execute(everything_result.master, excluded)
+            numbered = AssignChannelNumbersUseCase().execute(kept)
             _publish_bundle(settings, parser, bundle_name, numbered)
-            published_urls.update(channel.url.raw for channel in everything_result.master)
+            published_urls.update(channel.url.raw for channel in kept)
+            offline_note = (
+                f", {len(everything_result.master) - len(kept)} offline removed"
+                if len(kept) != len(everything_result.master)
+                else ""
+            )
             typer.echo(
-                f"  bundle {bundle_name!r}: {len(everything_result.master)} channel(s) "
-                f"(all {len(category_files)} categor(y/ies), via '*', no variant limit)"
+                f"  bundle {bundle_name!r}: {len(kept)} channel(s) "
+                f"(all {len(category_files)} categor(y/ies), via '*', no variant limit"
+                f"{offline_note})"
             )
             continue
 
@@ -403,10 +440,15 @@ def _publish_bundles(
             and any(channel.group_title.matches_prefix(p) for p in spec.group_prefixes)
         ]
 
-        bundle_channels = stem_channels + group_channels
-        if not bundle_channels:
+        matched_channels = stem_channels + group_channels
+        if not matched_channels:
             typer.echo(f"  warning: bundle {bundle_name!r} matched no channels - skipped", err=True)
             continue
+        # Dead channels are dropped here, after matching, so a bundle
+        # whose every channel is dead is still rewritten (as empty)
+        # rather than left holding a stale file full of them.
+        bundle_channels = [c for c in matched_channels if c.url.raw not in excluded]
+        offline_removed = len(matched_channels) - len(bundle_channels)
 
         bundle_master = Playlist(name=bundle_name, channels=bundle_channels)
 
@@ -425,6 +467,8 @@ def _publish_bundles(
         _publish_bundle(settings, parser, bundle_name, bundle_master)
         published_urls.update(channel.url.raw for channel in bundle_master)
         limit_note = f", dropped {dropped_count} extra variant(s)" if dropped_count else ""
+        if offline_removed:
+            limit_note += f", {offline_removed} offline removed"
         typer.echo(
             f"  bundle {bundle_name!r}: {len(bundle_master)} channel(s) "
             f"({len(stem_channels)} from {len(bundle_playlists)}/{len(spec.stems)} "
@@ -439,7 +483,8 @@ def _publish_bundles(
     orphaned_stems = sorted(
         stem
         for stem, playlist in playlists_by_stem.items()
-        if playlist and not any(channel.url.raw in published_urls for channel in playlist)
+        if any(c.url.raw not in excluded for c in playlist)
+        and not any(channel.url.raw in published_urls for channel in playlist)
     )
     if orphaned_stems:
         typer.echo(
@@ -461,6 +506,83 @@ def _publish_bundle(
     if settings.publish_target in (PublishTarget.PAGES_ONLY, PublishTarget.BOTH):
         docs_path = settings.project_root / settings.docs_dir / f"{bundle_name}.m3u"
         docs_path.write_text(serialized, encoding="utf-8")
+
+
+def _quarantine_policy(settings: Settings) -> QuarantinePolicy:
+    return QuarantinePolicy(
+        strikes=settings.quarantine_strikes,
+        min_interval=timedelta(minutes=settings.quarantine_min_interval_minutes),
+        min_active_ratio=settings.quarantine_min_active_ratio,
+        guard_min_sample=settings.quarantine_guard_min_sample,
+    )
+
+
+def _load_history(settings: Settings) -> ValidationHistory:
+    """An unreadable history file starts a fresh one - the safe
+    direction: with no strikes on record, nothing gets removed."""
+    path = settings.validation_history_path
+    try:
+        return load_validation_history(path)
+    except ValidationHistoryError as exc:
+        typer.echo(f"warning: ignoring {path}: {exc}", err=True)
+        return ValidationHistory()
+
+
+def _load_quarantined_urls(settings: Settings) -> set[str]:
+    return _load_history(settings).quarantined_urls(settings.quarantine_strikes)
+
+
+def _update_quarantine(
+    settings: Settings, summary: StreamValidationSummary
+) -> tuple[set[str], QuarantineSummary | None]:
+    """Fold this run's validation results into the history file and
+    return (URLs to keep out of the published playlists, report data).
+    With quarantine disabled (IPTV_QUARANTINE_STRIKES=0) nothing is
+    tracked or removed."""
+    threshold = settings.quarantine_strikes
+    if threshold <= 0:
+        return set(), None
+
+    update = UpdateValidationHistoryUseCase().execute(
+        _load_history(settings),
+        summary.results,
+        now=datetime.now(UTC),
+        policy=_quarantine_policy(settings),
+    )
+    save_validation_history(update.history, settings.validation_history_path)
+    if update.skipped_reason:
+        typer.echo(f"warning: quarantine not updated: {update.skipped_reason}", err=True)
+
+    entries = update.history.entries
+    excluded = update.history.quarantined_urls(threshold)
+    removed = sorted(
+        (
+            QuarantinedChannel(
+                name=e.name,
+                url=url,
+                strikes=e.strikes,
+                last_status=e.last_status,
+                since=e.first_failed_at,
+            )
+            for url, e in entries.items()
+            if url in excluded
+        ),
+        key=lambda c: (c.name.casefold(), c.url),
+    )
+    quarantine = QuarantineSummary(
+        threshold=threshold,
+        removed=removed,
+        newly_removed_count=len(update.newly_quarantined),
+        recovered_count=len(update.recovered),
+        tracked_count=len(entries) - len(excluded),
+        skipped_reason=update.skipped_reason,
+    )
+    typer.echo(
+        f"Quarantine: {len(excluded)} offline channel(s) removed from playlists "
+        f"({quarantine.newly_removed_count} newly removed, {quarantine.recovered_count} "
+        f"recovered, {quarantine.tracked_count} being tracked)"
+    )
+    return excluded, quarantine
 
 
 def _build_stream_validator(settings: Settings) -> HttpStreamValidator:
@@ -870,6 +992,10 @@ def generate_report(
     )
 
     stream_summary: StreamValidationSummary | None = None
+    quarantine: QuarantineSummary | None = None
+    # Without fresh validation results (--skip-streams) the history is
+    # left untouched, but channels already confirmed dead stay out.
+    excluded_urls: set[str] = _load_quarantined_urls(settings) if skip_streams else set()
     if not skip_streams:
         validator = _build_stream_validator(settings)
         stream_summary = asyncio.run(
@@ -886,6 +1012,7 @@ def generate_report(
             merge_result.master,
             settings.ffprobe_max_streams if ffprobe_limit is None else ffprobe_limit,
         )
+        excluded_urls, quarantine = _update_quarantine(settings, stream_summary)
 
     logo_summary: LogoValidationSummary | None = None
     if not skip_logos:
@@ -940,6 +1067,7 @@ def generate_report(
         merge_result,
         max_variants,
         online_urls_from_results(stream_summary.results) if stream_summary else None,
+        excluded_urls,
     )
 
     report: ValidationReport = GenerateReportUseCase().execute(
@@ -948,6 +1076,7 @@ def generate_report(
         stream_summary=stream_summary,
         logo_summary=logo_summary,
         epg_comparison=epg_comparison,
+        quarantine=quarantine,
     )
 
     requested_formats = [f.strip().lower() for f in formats.split(",") if f.strip()]
