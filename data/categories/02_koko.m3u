@@ -3,7 +3,7 @@
 #EXTINF:-1 type="live" radio="false" group-title="ℹ️ INFORMASI AKUN & MASA AKTIF" tvg-logo="https://kokotv.my.id/logo.png", 🟢 MASA AKTIF AKTIF S.D: 21-12-2027
 https://kokotv.my.id/Videointro2.php?type=live.m3u8
 
-#EXTINF:-1 type="live" radio="false" group-title="ℹ️ INFORMASI AKUN & MASA AKTIF" tvg-logo="https://kokotv.my.id/logo.png", 📱 KUOTA DEVICE TERPAKAI: 2 / 3 DEV
+#EXTINF:-1 type="live" radio="false" group-title="ℹ️ INFORMASI AKUN & MASA AKTIF" tvg-logo="https://kokotv.my.id/logo.png", 📱 KUOTA DEVICE TERPAKAI: 3 / 3 DEV
 https://kokotv.my.id/Videointro2.php?type=live.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ytimg.com/vi/nD2jotM50x4/maxresdefault.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false", THE TIMELINER MOVIE SEASON 1
@@ -21,33 +21,26 @@ https://dl.dropboxusercontent.com/scl/fi/b5prq0jxxh3q145ejub7f/vidssave.com-The-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD V+
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://kocet.my.id/pisiompus/oh/wd.php?id=8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h0217/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VD
-https://astatv.karaa.web.id/api/s/871.m3u8
-
-#EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD V+
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://kocet.my.id/pisiompus/oh/wd.php?id=9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SCTV HD VIDIO
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.mpd?id=204
 
 #EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD
-https://astatv.karaa.web.id/api/s/1053.m3u8
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+http://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
+
+#EXTINF:-1  tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybzViNzNhMjV5dWJycmw5aGZhcGtydjN3ODhzb2V5cTV4eGYxN3VoeSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fGI87nRZ42IncYkGP5/giphy.gif" group-title="KOKO TV LOKAL" type="live" radio="false",INDOSIAR HD VIDIO
+http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
 
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",MNCTV HD V+
@@ -163,9 +156,9 @@ https://edge.medcom.id/live-edge/smil:magna.smil/chunklist_w521170343_b1128000_s
 
 
 #EXTINF:-1 tvg-id="SindoNews" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://nabelsakha.com/wp-content/uploads/2023/10/Sindonews.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SindoNews
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/sindonews/index.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 
 #EXTINF:-1  tvg-id="TVRIWorld.id" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmMttM8TJZr2gQTIN0IFj1Lh2Et_lXiXbWTN_YAEByqg&s=10" group-title="KOKO TV LOKAL" type="live" radio="false",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
@@ -186,22 +179,12 @@ https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w46702288_b384000_sleng.m
 #EXTVLCOPT:http-user-agent=Mozilla/5.0  
 https://video.detik.com/livecnn/smil:cnntv/chunklist_w2073324730_b384000_sleng.m3u8
 
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_IDX-180x180_2025_11_06_13_10_27.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",IDX Channel 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=134
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d2xx73ro32cip.cloudfront.net/out/v1/db34a1b61f414d2181c29f1892bc8d0b/index.mpd
-
 
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_inews.png" group-title="KOKO TV LOKAL" type="live" radio="false",iNews
-#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
+https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_kompastv.png" group-title="KOKO TV LOKAL" type="live" radio="false",Kompas TV 
 https://op-flashcon-digdayahd-1.dens.tv/s/s104/01.m3u8?app_type=web&userid=lite&chname=Kompas_TV
@@ -223,23 +206,15 @@ https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
 ###DAERAH###
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_balitv.png" group-title="KOKO TV LOKAL" type="live" radio="false",Bali TV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=26
-https://d2tjypxxy769fn.cloudfront.net/out/v1/44a2d1ab71a740babb233cf14832c59d/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/balitv/index.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/BandungTV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Bandung TV 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=27
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/f16b53f0d5ed459da208c459049c9bb0/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bandungtv/index.m3u8
 #EXTINF:-1  tvg-logo="https://pic.dens.tv/tv_183x174/BN_Channel_(Trial)_1.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",BN Channel 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 
-https://op-group1-swiftservehd-1.dens.tv/h/h39/index.m3u8
+
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -258,40 +233,36 @@ https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8
  
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/705/243705-LOGO-m.png" group-title="KOKO TV LOKAL" type="live" radio="false",Hanacaraka TV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/hanacaraka/index.m3u8 
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indonesianatv.png" group-title="KOKO TV LOKAL" type="live" radio="false",Indonesiana TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 
 https://tvstreamcast.com/indonesiana.m3u8 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_jaktv.png" group-title="KOKO TV LOKAL" type="live" radio="false",JakTV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 
-https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jaktv/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_jtv.png" group-title="KOKO TV LOKAL" type="live" radio="false",JTV 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/77641c37b4834a9db823ec5137774973/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmIGatnH1GMFj7Y7UMVyCHdz5xtihqtt6jZC7cEZg3XQ&s=10"  group-title="KOKO TV LOKAL" type="live" radio="false",Jawa Pos TV
-https://jawapostv.siar.us/jawapostv/live/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/Surabaya_TV_%282017%29.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SURABAYA TV
-https://e.siar.us/live/surabayatv.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://lingkartv.com/assets/img/logo-square.png"  group-title="KOKO TV LOKAL" type="live" radio="false",LINGKARTV 
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Inspira.png"  group-title="KOKO TV LOKAL" type="live" radio="false",INSPIRA TV
-https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYSVdhaMAbDI7t7HJv8iWxq3_ZvMcWQYQlsQ&usqp=CAU"  group-title="KOKO TV LOKAL" type="live" radio="false",JITV HD
 
@@ -299,10 +270,10 @@ https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv_high.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/SANGAJI_TV_JOGJA.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",SANGAJI TV
-https://cdn.gunadarma.ac.id/streams/sangajitv/ingestsangajitv.m3u8
+
 
 #EXTINF:-1 tvg-id="SaktiTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSPjmPj8Q1gCWpLb4DyLQ5WdTm8_jxXrSIjg&s"  group-title="KOKO TV LOKAL" type="live" radio="false",Sakti TV
-https://saktitv.siar.us/saktitv/live/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="DutaTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScF6WtPeFsrYQrpOYAPnMt_Mttr0RFchhlh4RwLjq8fA&s=10"  group-title="KOKO TV LOKAL" type="live" radio="false",Duta TV
 https://dutatv.siar.us/dutatv/live/playlist.m3u8
@@ -319,174 +290,100 @@ https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="154" tvg-logo="https://www.visionplus.id/images/repository/678/678-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",EWTN
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=154
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/96e20532df53449ab254f765073ec866/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/ewtn/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_aljazeera.png" group-title="KOKO TV LOKAL" type="live" radio="false",Al Jazeera English 
-https://cdn10jtedge.indihometv.com/atm/DASH/aljazeera/aljazeera-avc1_2500000=7-3277707030000000.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/aljazeera/index.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180_BBC_NEWS_2025_12_03_10_30_32.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",BBC World News 
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey 
-#KODIPROP:inputstream.adaptive.license_key=0e7c10b448444c53904de46d1a30f427:d638c2cb75ff93d38b5ec8b6f5098dea 
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/7d38a4525dfa42b08a94c22c173061da/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bbcworld/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_bloomberg.png" group-title="KOKO TV LOKAL" type="live" radio="false",Bloomberg 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=133
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/3212c95b42154b6284671f28cc2c943c/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bloomberg/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/680/680-LOGO-m.png" group-title="KOKO TV LOKAL" type="live" radio="false",CGTN 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=156
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3rzhldmr21hry.cloudfront.net/out/v1/c3e6d7241fbf404082087774d7221635/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/cgtn/index.m3u8
 #EXTINF:-1 tvg-id="155" tvg-logo="https://www.visionplus.id/images/repository/679/679-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",CGTN Documentary
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=155
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/cgtndoc/index.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_chinesenewsasia.png" group-title="KOKO TV LOKAL" type="live" radio="false",Channel News Asia 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=131
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/e8d3f81aae4b46fbacf545140b86f2c4/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/cna/index.m3u8
 
 #EXTINF:-1 tvg-id="146" tvg-logo="https://www.visionplus.id/images/repository/670/670-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",DW News
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=146
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://dv6fza91pwlw3.cloudfront.net/out/v1/3c64eec3b1594ec98aa758ed334fa6a0/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/dwtv/index.m3u8
 #EXTINF:-1 tvg-id="132" tvg-logo="https://www.visionplus.id/images/repository/662/662-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Fox News Channel
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=132
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/444f3d7b909d470f9f5a55c781a79728/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/foxnews/index.m3u8
 #EXTINF:-1 tvg-id="151" tvg-logo="https://www.visionplus.id/images/repository/675/675-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Euro News
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cindodev.co-id.id/testing/vplus-26/widevine?id=151
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d2tjypxxy769fn.cloudfront.net/out/v1/23af54d57d8a447dbf0621ec71d89e7e/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/euronews/index.m3u8
 
 
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-RT_2025_10_24_15_49_57.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",Russia Today 
-https://cdn10jtedge.indihometv.com/atm/DASH/rusiatv/rusiatv-avc1_2500000=7-3277707030000000.mpd 
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/rt/index.m3u8
 
 
 
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_alquranalkareem.png" group-title="KOKO TV LOKAL" type="live" radio="false",Al Quran Al Kareem
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=153
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/099aba2d60b44679915cd56f303b975d/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/alquran/index.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvmu.png" group-title="KOKO TV LOKAL" type="live" radio="false",Muhammadiyah TV 
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey 
-#KODIPROP:inputstream.adaptive.license_key=94f0b3d645c64f0dbe2e0990ec290cdf:0dc311915f9decffaf7dfee30c4d8482 
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/980cfe26ff00479c97eb8057a1129c7f/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvmu/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/664/664-LOGO-m.png" group-title="KOKO TV LOKAL" type="live" radio="false",Muslim TV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=137
-https://d2gr3zenqo3tg4.cloudfront.net/out/v1/a8f14e34c687494fb1454b88742db085/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/muslimtv/index.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_rodjatv.png" group-title="KOKO TV LOKAL" type="live" radio="false",Rodja TV 
 https://wahyu1ptv.pages.dev/RodjaTV-HD.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tv9.png" group-title="KOKO TV LOKAL" type="live" radio="false",TV9 NU 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=28
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9688c51b534d4165bf4b0b328e53b980/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tv9/index.m3u8
 #EXTINF:-1 tvg-id="29" tvg-logo="https://www.visionplus.id/images/repository/839/437839-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",DMI TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=29
-https://d2tjypxxy769fn.cloudfront.net/out/v1/319544fbde164be4b023d62fcd116d14/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/dmi/index.m3u8
 #EXTINF:-1 tvg-id="30" tvg-logo="https://www.visionplus.id/images/repository/603/603-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",TV MU
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=30
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/980cfe26ff00479c97eb8057a1129c7f/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvmu/index.m3u8
 
 #EXTINF:-1 tvg-id="138" tvg-logo="https://www.visionplus.id/images/repository/665/665-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=138
-https://d2xx73ro32cip.cloudfront.net/out/v1/a61250017f23459692bf28a6841cf087/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/life/index.m3u8
 
 #EXTINF:-1 tvg-id="139" tvg-logo="https://www.visionplus.id/images/repository/666/666-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Reformed 21
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=139
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/623c771560e443f2920ea5be99016b7e/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/reformed/index.m3u8
 
 
 
 <========================================================================== Malaysia ============================================================================>
 
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/Sukan_RTM_1_April.png" group-title="KOKO TV LOKAL" type="live" radio="false", SUKAN RTM
-https://shorter.me/SUKAN
-
-#EXTINF:-1  tvg-logo="https://i.imgur.com/EpQCkcy.png" group-title="KOKO TV LOKAL" type="live" radio="false", MYSPORTS
-https://cuwf8jayq1.tenbytecdn.com/live/mysport/abr/mysport_720p/chunks.m3u8?md5=bdP8cbWMDLGkyqjwqUJ6KQ&expires=1791228591
-
-
-#EXTINF:-1 tvg-id="TV1" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tv1-rtm-logo-vector-720x340.jpg" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"   group-title="KOKO TV LOKAL" type="live" radio="false",TV 1
-https://cuwf8jayq1.tenbytecdn.com/live/tv1/playlist.m3u8?md5=G-4cSa-H6862aWGy5h070Q&expires=1791657810
-
-
-#EXTINF:-1 tvg-id="TV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5c/TV2_RTM.png" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml"  group-title="KOKO TV LOKAL" type="live" radio="false",TV 2
-https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8?md5=A6xt4QGoFw-kZy-yBt6HfQ&expires=1791658297
-
-
-
-#EXTINF:-1 tvg-id="TV3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOLNL2Q2P9Ri5UIE-uEmh2-mnGac34W7a12A&s" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml"  group-title="KOKO TV LOKAL" type="live" radio="false",TV 3
-
-
-
-
-#EXTINF:-1  tvg-logo="https://i.imgur.com/PZcz6Pw.png" group-title="KOKO TV LOKAL" type="live" radio="false", FREE MOVIES
-https://cuwf8jayq1.tenbytecdn.com/live/freemovies/abr/freemovies_1080p/chunks.m3u8?md5=9TG9j_y0NfXDler8ZMMRpA&expires=1791227645
 
 
 #KODIPROP:inputstream=inputstream.adaptive
@@ -556,13 +453,6 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 tvg-id="AstroAwani.my" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Astro_Awani.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Astro Awani
 https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8?c
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-id=""  tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/RTMAsean.png" group-title="KOKO TV LOKAL" type="live" radio="false",RTM Asean
-https://d25tgymtnqzu8s.cloudfront.net/event/smil:event1/chunklist_b2596000_slENG.m3u8
-
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -604,15 +494,6 @@ https://f9169865dbd747b4a24602e856a9c7a2.mediatailor.ap-southeast-1.amazonaws.co
 
 ###PENGETAHUAN####
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://youtv.live/data/channel/whatsapp-image-2025-01-21-at-09.15.19_20250121091819.jpeg"  group-title="KOKO TV LOKAL" type="live" radio="false",MATEMATIKA SEKOLAH DASAR
-https://flv.intechmedia.net/live/ch80.m3u8|user-agent=Mozilla/5.0
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://youtv.live/data/channel/sd-bahasa-inggris_20250123111906.jpeg"  group-title="KOKO TV LOKAL" type="live" radio="false",BAHASA INGGRIS SEKOLAH DASAR
-https://flv.intechmedia.net/live/ch83.m3u8|user-agent=Mozilla/5.0
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://youtv.live/data/channel/smp-matematika_20250123112134.jpeg"  group-title="KOKO TV LOKAL" type="live" radio="false",MATEMATIKA SEKOLAH MENENGAH PERTAMA
-https://flv.intechmedia.net/live/ch141.m3u8|user-agent=Mozilla/5.0
-
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -622,11 +503,9 @@ http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 
 
 #EXTINF:-1  tvg-id="JTV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://static.mncnow.id/images/channel/9e658daa/252e_r32.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",JTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=24
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/77641c37b4834a9db823ec5137774973/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -634,64 +513,20 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/77641c37b4834a9db823ec5137774973/in
 #EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://static.mncnow.id/images/channel/9e658daa/252e_r32.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",JTV Kediri
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
 
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cf20a8618854bb8bf3b7891c6cb5606:7284d5c76c7f913632c715f3d5c5aa8a
-#EXTINF:-1  tvg-id="Bali TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://static.mncnow.id/images/channel/cda6a457/7e41_r32.jpg" group-title="KOKO TV LOKAL" type="live" radio="false",Bali TV
-https://d2tjypxxy769fn.cloudfront.net/out/v1/44a2d1ab71a740babb233cf14832c59d/index.mpd
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="Jawapos TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/250px-Logo_Jawapos_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jawapos TV Semarang
-http://122.248.43.242:1935/JAWAPOSTVSEMARANG/_definst_/myStream/playlist.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="Jawapos TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/250px-Logo_Jawapos_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jawapos TV Magelang
-http://122.248.43.242:1935/JAWAPOSTVMAGELANG/_definst_/myStream/playlist.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="Jawapos TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/250px-Logo_Jawapos_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jawapos TV Madiun
-http://122.248.43.242:1935/JAWAPOSTVMADIUN/_definst_/myStream/playlist.m3u8
-
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 #EXTINF:-1  tvg-id="Jawapos TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/250px-Logo_Jawapos_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jawapos TV Jakarta
 http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="Jawapos TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/250px-Logo_Jawapos_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jawapos TV Bali
-http://122.248.43.242:1935/JAWAPOSTVBALI/_definst_/myStream/playlist.m3u8
 
-#EXTVLCOPT:http-referrer=https://jitv.jogjaprov.go.id/
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/VEqQfTu.png" group-title="KOKO TV LOKAL" type="live" radio="false",JITV Jogja
-https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w1213012954.m3u8
 
-#EXTVLCOPT:http-referrer=https://jogjatv.tv/
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="Jogja TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://jogjatv.tv/wp-content/uploads/2015/08/LOGO-JOGJA-TV-NEW-pii-new.png" group-title="KOKO TV LOKAL" type="live" radio="false",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 
 
 #EXTINF:-1 tvg-id="JakTV.id" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_113.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",JAK TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=25
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/fea2c4b90ae2472d891389eb8b95571c/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jaktv/index.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -699,11 +534,6 @@ https://d84q7nw4qf3j3.cloudfront.net/out/v1/fea2c4b90ae2472d891389eb8b95571c/ind
 #EXTINF:-1  "" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://lingkartv.com/assets/img/logo-square.png" group-title="KOKO TV LOKAL" type="live" radio="false",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  "" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/60/Logo_Davika_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",DavikaTV Lampung
-https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -711,12 +541,11 @@ https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8
 #EXTINF:-1  tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" group-title="KOKO TV LOKAL" type="live" radio="false",CarubanTV
 https://stream.carubantv.id/hls/0/stream.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=86e50e1506af46c780233c0091b67159:549788738d10df77094a0d4efaf0d567
-#EXTVLCOPT:http-referrer=https://www.visionplus.id
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="BandungTV.id" tvg-name="Bandung TV" tvg-logo="https://iili.io/Jbtnh2j.png"  group-title="KOKO TV LOKAL" type="live" radio="false", Bandung TV
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/f16b53f0d5ed459da208c459049c9bb0/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bandungtv/index.m3u8
+
 
 #EXTVLCOPT:http-referrer=https://kstv.co.id/
 #KODIPROP:inputstream=inputstream.adaptive
@@ -725,12 +554,6 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/f16b53f0d5ed459da208c459049c9bb0/in
 #EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://wiki.edunitas.com/_sepakbola/_baca_image.php?td=21&kodegb=200px-Kilisuci_TV.png" group-title="KOKO TV LOKAL" type="live" radio="false",Kilisuci TV Kediri
 https://5bf7b725107e5.streamlock.net/kstv/kstv/chunklist_w1799577873.m3u8
 
-#EXTVLCOPT:http-referrer=https://cdn.siar.us
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/Surabaya_TV_%282017%29.png" group-title="KOKO TV LOKAL" type="live" radio="false",Surabaya TV
-https://e.siar.us/live/surabayatv.m3u8
 
 #EXTVLCOPT:http-referrer=https://cdn.siar.us/
 #KODIPROP:inputstream=inputstream.adaptive
@@ -746,12 +569,6 @@ https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://tvtabalong.com/wp-content/uploads/2022/03/logo-tv-tabalong.png"  group-title="KOKO TV LOKAL" type="live" radio="false",TV Tabalong
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/chunklist_w1267801285.m3u8
 
-#EXTVLCOPT:http-referrer=https://bungotv.com/
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="ttps://upload.wikimedia.org/wikipedia/id/f/f1/Bungo_TV.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Bungo TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/chunklist_w1429108522.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -783,17 +600,7 @@ http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/8cFJa8G.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Sampit TV
-https://sampit-tv.siar.us/live/sampit-tv.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/cmpbNJz.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Sultra TV
-http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -825,23 +632,13 @@ https://bandung.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://lingkar.tv//assets/img/logo-lingkartv.png" group-title="KOKO TV LOKAL" type="live" radio="false",LingkarTV
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/DUY5WXf.png" group-title="KOKO TV LOKAL" type="live" radio="false",AKTV
-https://e.siar.us/live/aktv.m3u8
+
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 #EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/TA76a10.png" group-title="KOKO TV LOKAL" type="live" radio="false",BanjarTV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="KOKO TV LOKAL" type="live" radio="false",BantenTV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -855,145 +652,13 @@ https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 #EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" group-title="KOKO TV LOKAL" type="live" radio="false",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/3iC41QX.png" group-title="KOKO TV LOKAL" type="live" radio="false",DMTV Malang
-https://e.siar.us/live/dmtv.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/wh75d1f.png" group-title="KOKO TV LOKAL" type="live" radio="false",EfarinaTV
-https://live.efarinatv.net/hls/stream123/index.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://i.imgur.com/iYTimXh.png" group-title="KOKO TV LOKAL" type="live" radio="false",JEK TV
-http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
-
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#KODIPROP:mimetype=application/x-mpegURL
-#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
-#KODIPROP:inputstream.ffmpegdirect.stream_mode=timeshift
-#KODIPROP:inputstream.ffmpegdirect.manifest_type=mpd
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="http://p2k.unkris.ac.id/_sepakbola/_baca_image.php?td=12&kodegb=SSFM_Logo.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Suara Surabaya FM
-https://ssfm.siar.us/ssfm/live/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-Radio Jakarta
-https://n06.radiojar.com/4ywdgup3bnzuv?rj-ttl=5&rj-tok=AAABkpgfN-4Aa0hCvbo_2Vwz6w
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-Radio Bandung
-https://stream.radiojar.com/u6ppe6hswk8uv
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-Radio Jogja
-https://stream.radiojar.com/hnf2cbv80k8uv
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-iRadio Medan
-https://stream.radiojar.com/hkuevehswk8uv
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-Radio Makasar
-https://stream.radiojar.com/seqmzfeu5k8uv
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png"  group-title="KOKO TV LOKAL" type="live" radio="false",i-Radio Banjarmasin
-https://stream.radiojar.com/qfqd2aw80k8uv
-
-#EXTINF:-1 tvg-logo="https://ardanradio.com/storage/logo/Logo%20Ardan.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Ardan Radio Bandung
-https://n15.rcs.revma.com/ugpyzu9n5k3vv?rj-ttl=5&rj-tok=AAABmDGUs7cAw6dhoajf1Wk4kg
-
-#EXTINF:-1 tvg-logo="https://traxonsky.com/wp-content/uploads/2021/12/trax-all-new-logo-2022-02-300x138.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Trax FM Jakarta
-https://stream.radiojar.com/rrqf78p3bnzuv.mp3?1729556952
-
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e8/Nagaswara-FM-Cirebon.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Nagaswara FM
-https://live.nagaswarafm.com:9900/stream
-
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8b/OZ_Radio_bandung.png"  group-title="KOKO TV LOKAL" type="live" radio="false",OZ Radio FM
-http://45.64.97.211:1031/;stream.nsv
-
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://cimanggubogor.com/wp-content/uploads/2019/03/logo-kisi-fm-bogor.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",KISI FM Bogor
-http://live.serverstreaming.net:9340/kisifm
-
-#EXTINF:-1 tvg-logo="http://choos.wap.sh/images/radio/7004.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",Prambors
-https://cdnbal1.indihometv.com/atm/DASH/pramborstv/pramborstv-avc1_2500000=7-3277707030000000.mpd
-
-#EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Hard Rock FM Bandung
-http://stream.radiojar.com/fnex9bkswk8uv
-
-#EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Hard Rock FM Surabaya
-http://stream.radiojar.com/yg8ne2v80k8uv
-
-#EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Hard Rock FM Bali
-http://stream.radiojar.com/9k28wsbu5k8uv
-
-#EXTINF:-1  tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml"  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/63/Smooth_fm_jkt.png/"  group-title="KOKO TV LOKAL" type="live" radio="false",KISI FM Bogor
-https://svara-stream.radioddns.net:8443/jakarta_smoothfm_mp3
-
-#EXTVLCOPT:http-referrer=https://www.firstmedia.com
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f0bdfdef0f564819a2b43345b328f989:9f7555440fb310341ddb00cdbc638cea
-#EXTINF:-1 tvg-id="CitraMuslim.id" tvg-name="Citra Muslim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_Citra_Muslim.png/1200px-Logo_Citra_Muslim.png"  group-title="KOKO TV LOKAL" type="live" radio="false", Citra Muslim
-https://atemecdnbalancer-voe.sysln.id/live/eds/CitraMuslimHD/mediampd/CitraMuslimHD.mpd
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d856bf85229c4a42a7b0de45e4c91a31:5633e069ef585f73ccfe2dd6a85a6f48
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_ALQURANALKAREEM_(1)_2025_03_19_08_18_31.png" group-title="KOKO TV LOKAL" type="live" radio="false",Al Quran Al Kareem
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/099aba2d60b44679915cd56f303b975d/index.mpd
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cf8d36bbfa904cb8a1c714dd74217cf2:97c0f4b08a496f8ab05e46f29a71c7c8
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_DMITV-88-WARNA_2025_07_23_10_09_34.png" group-title="KOKO TV LOKAL" type="live" radio="false",DMI TV
-https://d2tjypxxy769fn.cloudfront.net/out/v1/319544fbde164be4b023d62fcd116d14/index.mpd
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c2e6de6943ef47d08c2634a2df4bcece:badf619476b3bf0889ab545e8d3926f6
-#EXTINF:-1  tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_92.png" group-title="KOKO TV LOKAL" type="live" radio="false",Muslim TV
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/a8f14e34c687494fb1454b88742db085/index.mpd
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=730bf9b6641f4ca597fd0d2903ffc574:293446fd53697862b165984b860fd7b0
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_TV9_2025_03_17_15_01_34.png" group-title="KOKO TV LOKAL" type="live" radio="false",TV9 NU
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9688c51b534d4165bf4b0b328e53b980/index.mpd
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=94f0b3d645c64f0dbe2e0990ec290cdf:0dc311915f9decffaf7dfee30c4d8482
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_TVMU_2025_03_17_15_03_28.png" group-title="KOKO TV LOKAL" type="live" radio="false",TVMu
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/980cfe26ff00479c97eb8057a1129c7f/index.mpd
 
 #EXTINF:-1 tvg-id="69" tvg-logo="https://www.visionplus.id/images/repository/317/604317-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",FORMOSA TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=69
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/66f9fcf4947b425886af2289bb0c3244/index.mpd
-#EXTINF:-1 tvg-id="70" tvg-logo="https://www.visionplus.id/images/repository/548/604548-LOGO-m.png"  group-title="KOKO TV LOKAL" type="live" radio="false",SET
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=70
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/a82a32a7b69f40f58ae25d619548d215/index.mpd
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/formosa/index.m3u8
 
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4bTnLfsqZuF2MjiHk1Hh1XMeHcsK_ciw3u7h_dylPw&s=10" group-title="KOKO TV LOKAL" type="live" radio="false",CCTV 1
-http://cdn6.veryfast.filegear-sg.me/live/cctv1/stream.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#EXTINF:-1  tvg-logo="https://gbaike-image.cdn.bcebos.com/f636afc379310a55b319a6aa231c54a98226cffcba6e/f636afc379310a55b319a6aa231c54a98226cffcba6e_1_1?x-bce-process=image/format group-title="KOKO TV LOKAL" type="live" radio="false",f_auto",CCTV 2
-http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -1853,10 +1518,7 @@ http://69.30.245.50/live/chcjt.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/celestialmovies/index.m3u8
 
-##EXTINF:-1 tvg-id="45" tvg-logo="https://www.visionplus.id/images/repository/613/613-LOGO-m.png"  group-title="KOKO TV MOVIE" type="live" radio="false",CCM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/celestialclassic/index.m3u8
+
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_axn.png" group-title="KOKO TV MOVIE" type="live" radio="false",AXN HD 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -2784,113 +2446,83 @@ http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/741567.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Dong Nai City vs Youth Border Guard • 2026 National Volleyball A League Final Round Group B (19:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Alta Badia | Slalom Men | Manche 2 • FIS Alpine Ski World Cup (02:30 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2309770.m3u8?sport=13&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/1981341.m3u8?sport=90&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7a8e2d4eff41acd746dfff2de21735e7.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fba105bb9a083cf2bc6398b7d1791df08.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Melka Nono vs Menge Belashangul • Ethiopian Higher League (22:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] MCR LIMA-HORTA BARCELONA vs DOMUSA TEKNIK ISB • Liga Femenina Challenge 2026/27 (02:45 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/4542399.m3u8?sport=1&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2309892.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe1389bf32867c3b93e09fc194cb545d8.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fef47a299ed88735ebf75770b11597127.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Mumbai City vs Inter Kashi • ISL (21:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F3a7744751cdd47663b118911f3124dec.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fec995e4c274bfa41d8ed3e2a9cf2628f.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Austin Spurs vs Lakeland Magic • Liga G NBA (04:30 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/4517235.m3u8?sport=1&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2309903.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F33e85da76004bba7d123e7749b69e5b2.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9a07394b2cdca16ac436a056d2acd4c9.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Mardin 1969 Spor vs Pendikspor • Liga Pertama Turki (21:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ffcf6cf5aabf114bd049a6a580d1eac8.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Rip City Remix vs Long Island Nets • Liga G NBA (05:00 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/4439267.m3u8?sport=1&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2308678.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Faa2d8e24a68822387257f31d692c4297.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F07a555616afab7be32e00150eacf4197.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Al-Riyadh vs Al Hilal • Liga Profesional Saudi (21:45 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F05ba2cb24e8bfdac9f10193b0972261a.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fac96fe7fc9b7f370a318b00c980eb323.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Chapelton vs Montego Bay • Liga Primer (05:05 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/4455248.m3u8?sport=1&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/4540875.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fc8362d4a66e479921ce15243e24e991e.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fbdeba3b98926407f8f7b50e62096feeb.gif"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] University-Ugra vs Rusichi Kursk • Liga Super (21:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] KSFA Women's B Division League 2026-27 vs SEMI-FINAL 2 • Mercurial Football Club (02:15 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2308003.m3u8?sport=2&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/4542461.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F898fe8e20ed784971f120533baec32f2.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7f7d00906d511bcf48f9a600580ff953.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Safa Baku vs Qarabag • Liga Utama Azerbaijan (21:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F882c8c969e0c43a19a530188ce994d81.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F24bf32c4029f5da6a043a5cd084e8ed6.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Western Illinois vs East-West University • NCAA (05:00 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/4456569.m3u8?sport=1&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2307975.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Semifinal Putra: Yuso Sleman vs Bandung Tectona • Livoli Divisi 1 Rayon Jawa, Bali & Nusa Tenggara (18:50 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F13445cd1b4f04846aad3fb6fd93711ad.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F49ed53216b92130d52d2860a546d25de.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Lowa State vs Northern Arizona • NCAA (06:00 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2310352.m3u8?sport=13&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2308687.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Jake Paul vs Doumbe: Open Workout • Most Valuable Promotions (21:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FCrUGJmjC-IVKSgplP.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FzctQnq86-MRicZGZl.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Texas State Bobcats vs Western Michigan • NCAA - Bowl (02:30 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2309773.m3u8?sport=14&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2309164.m3u8?sport=9&direct=1
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] World Darts Championship vs Day 11 Session 1 • Paddy Power World Darts Championship (19:30 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] KSFA Women's B Division League 2026-27 vs SEMI-FINAL 1 • South United FC (02:15 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/1981338.m3u8?sport=90&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/4542462.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F944e73e1c4b54ba395cc712d5d7e1bd4.jpg&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fc6948e0569df4ffd841e6ab104221302.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Al Wakrah vs Al Sadd • QBL (22:00 WIB • 21/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2264758.m3u8?sport=2&direct=1
-
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Rajadamnern Knockout (December 21, 2026) • Rajadamnern Knockout (December 21, 2026) (19:10 WIB • 21/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2309772.m3u8?sport=14&direct=1
-
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Overseas Dragons vs Hidden Warriors  • Vietnam Pro-Am Basketball Championship 2026 (20:00 WIB • 21/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2310377.m3u8?sport=2&direct=1
-
-#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/7928a596af7f08c2ee21bf46b6251cd5.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Massachusetts vs university of massachusetts boston • NCAA (23:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F7f485205ddac421083ec5ff3b251b7a5.jpg&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F9b61e46d4c84c43ab811453b56892831.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Colegio Los Leones vs Valdivia • LNB Chili (06:30 WIB • 22/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FEy3cXljT-6cAc9jgU.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FdW3j4US0-G2IDt69Q.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Middle Tennessee St vs Appalachian State • NCAA - Bowl (23:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F07a0d635a273c18f6dbc82588a7a8755.gif&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fd651a3eda8728758b7adc43fa294ad82.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Eastern Michigan vs Grace Christian Tigers • NCAA (06:30 WIB • 22/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F4e9422ab24a8dff2521be20e1c129f20.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7d6279804ab2245ce320cdd5e6101213.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Al-Muharraq vs Al-Ahli Manama • Piala King's (23:00 WIB • 21/12/2026) - BG
-https://kokotv.my.id/Videointro.php
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8e8af327f53451563a715a0e1be48668.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F648d61541736aa2c89fc96fcb19ac852.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Al Ittifaq vs Al Khaldiya • Piala King's (23:00 WIB • 21/12/2026) - BG
-https://kokotv.my.id/Videointro.php
-
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Oudomxay Provincial Police vs Savannakhet Provincial University • Prime Minister's Cup Football Tournament (23:00 WIB • 21/12/2026) - BG
-https://kokotv.my.id/Videointro.php
-
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Xang Pheuak School vs Muang Kham • Prime Minister's Cup Football Tournament Season (23:00 WIB • 21/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/8b6bcb23d01545eebfc8c0c0cdd41489.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Bellarmine (W) vs Eastern Kentucky Women • Women's National Collegiate Athletic Association (06:30 WIB • 22/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Mnt0fK029j8/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAx2ei3KE_n785K57diqgmBHGdL7g" group-title="EVENT YOUTUBE" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
@@ -2905,16 +2537,22 @@ https://kocet.my.id/event/yt/stream.m3u8?id=d2N8zMnFuNI&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/d2N8zMnFuNI/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAbNhvZ8cbjZJTnuUsN7y4g4gtMnA" group-title="EVENT YOUTUBE" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=d2N8zMnFuNI&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/K_x8TLZXpnI/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuk678_Tz_MDXMIVpKMBKdE5jC9w" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO | LEONES VS CAIMANES | Liga Señal Colombia Partidos... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=K_x8TLZXpnI&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/K_x8TLZXpnI/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuk678_Tz_MDXMIVpKMBKdE5jC9w" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO | LEONES VS CAIMANES | Liga Señal Colombia Partidos... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=K_x8TLZXpnI&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/INnuH6GAgGk/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDavruaKPFzc0DICEyFriRTIJpdkQ" group-title="EVENT YOUTUBE" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=INnuH6GAgGk&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/INnuH6GAgGk/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDavruaKPFzc0DICEyFriRTIJpdkQ" group-title="EVENT YOUTUBE" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=INnuH6GAgGk&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/6R73ENgHyA0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnTp5ZIshvvvdc1HS7NGhnNx651w" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 EN VIVO: Show navideño desde La Santamaría. Quelec y la... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/6R73ENgHyA0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBindBKCMAOwqnPuXRqKjuSTTW8Pw" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 EN VIVO: ¿Qué le pasó a la Navidad? Show navideño desde... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=6R73ENgHyA0&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/6R73ENgHyA0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnTp5ZIshvvvdc1HS7NGhnNx651w" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 EN VIVO: Show navideño desde La Santamaría. Quelec y la... [Upcoming | Tayang: Segera - STREAM 2]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/6R73ENgHyA0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBindBKCMAOwqnPuXRqKjuSTTW8Pw" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 EN VIVO: ¿Qué le pasó a la Navidad? Show navideño desde... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=6R73ENgHyA0&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/7d1kUt1XvmA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWlESOQ6j2V11Wjp98D2BkPx772Q" group-title="EVENT YOUTUBE" type="live" radio="false",CAN MİLAN ATLETİK - ALP SPOR Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
@@ -3097,24 +2735,12 @@ https://kocet.my.id/event/yt/stream.m3u8?id=YR47h-WFKbA&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/YR47h-WFKbA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLzn3s00LIWEJIP87hJ9WYtWXT2g" group-title="EVENT YOUTUBE" type="live" radio="false",HALKBANK - İBB SPOR KULÜBÜ SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=YR47h-WFKbA&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/JF0JONVhGZg/hq720.jpg?v=6b2937ed&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBc6OxUsAERURtge4LAjYGN_6DIqA" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Wisata Banana Boat Berujung Maut! Satu Wisatawan... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=JF0JONVhGZg&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/JF0JONVhGZg/hq720.jpg?v=6b2937ed&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBc6OxUsAERURtge4LAjYGN_6DIqA" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Wisata Banana Boat Berujung Maut! Satu Wisatawan... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=JF0JONVhGZg&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/A-WI1LRo4u8/hq720.jpg?v=6b28bcef&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCSjWF0-VX6jpvy44cadYSV4HqWmg" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Kabaddi FINALS (Day 11) | Khelo India Youth Games... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=A-WI1LRo4u8&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/A-WI1LRo4u8/hq720.jpg?v=6b28bcef&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCSjWF0-VX6jpvy44cadYSV4HqWmg" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Kabaddi FINALS (Day 11) | Khelo India Youth Games... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=A-WI1LRo4u8&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/1Bg-qjwW6Xk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu0qFVaWcTsXjWxXL5WfEP9d1kNA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Closing Ceremony | Khelo India Youth Games (KIYG )... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=1Bg-qjwW6Xk&stream=1
@@ -3140,56 +2766,348 @@ https://kocet.my.id/event/yt/stream.m3u8?id=ED2lm_4UT6Q&stream=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=ED2lm_4UT6Q&stream=2
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/mumbai-city.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 21/12 Mumbai City vs Inter Kashi | Fin [HD]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png"  group-title="EVENT JUDOL" type="live" radio="false",07:00 22/12 Charlotte Hornets vs Philadelphia 76ers | Ben [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791092_hd/1797791092_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e1389bf32867c3b93e09fc194cb545d8.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 21/12 Mumbai City FC vs Inter Kashi (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/898fe8e20ed784971f120533baec32f2.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 21/12 Safa Baku vs Qarabag (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/33e85da76004bba7d123e7749b69e5b2.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 21/12 [ - ] Mardin 1969 Spor vs Pendikspor [Indian Super League] [HLS]
-https://lilive1.eu.cc/hls/maya-98ad8d9f05529384de249ed4.m3u8
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/e1389bf32867c3b93e09fc194cb545d8.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 21/12 [ - ] Mumbai City FC vs Inter Kashi [Turkish First League] [HLS]
-https://lilive1.eu.cc/hls/maya-ce5be33feefca7682bbe4f53.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-riyadh.png"  group-title="EVENT JUDOL" type="live" radio="false",21:45 21/12 Al-Riyadh vs Al Hilal | Tỵ [HD]
+https://pzhgifbkllliv.vcdn.cloud/1797821323_hd/1797821323_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png"  group-title="EVENT JUDOL" type="live" radio="false",07:00 22/12 Cleveland Cavaliers vs New York Knicks | Vịt [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797678512_hd/1797678512_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
+https://pzhgifbkllliv.vcdn.cloud/1797821236_hd/1797821236_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png"  group-title="EVENT JUDOL" type="live" radio="false",07:00 22/12 Orlando Magic vs Sacramento Kings | Nem [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
+https://pzhgifbkllliv.vcdn.cloud/1797821213_hd/1797821213_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/tSzmuoAr-WtL9K36g.png"  group-title="EVENT JUDOL" type="live" radio="false",07:00 22/12 St.Louis Blues vs Florida Panthers | Fin [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa2d8e24a68822387257f31d692c4297.png"  group-title="EVENT JUDOL" type="live" radio="false",21:45 21/12 Al Riyadh vs Al Hilal (Gà Siêu Gáy) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://pzhgifbkllliv.vcdn.cloud/1797826939_hd/1797826939_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png"  group-title="EVENT JUDOL" type="live" radio="false",07:30 22/12 Brooklyn Nets vs Portland Trail Blazers | Cầy [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:30 21/12 Al Mesaimeer Club Vs Al Arabi Sports Club [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
+https://pzhgifbkllliv.vcdn.cloud/1797821373_hd/1797821373_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png"  group-title="EVENT JUDOL" type="live" radio="false",07:30 22/12 Miami Heat vs Chicago Bulls | Điếc [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47851b271a18f90c37a6ef34e2bc7e80.png"  group-title="EVENT JUDOL" type="live" radio="false",22:30 21/12 Al Mesaimeer Club vs Al-Arabi Sports Club (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://pzhgifbkllliv.vcdn.cloud/1797821347_hd/1797821347_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png"  group-title="EVENT JUDOL" type="live" radio="false",08:00 22/12 Minnesota Timberwolves vs Phoenix Suns | Chồn [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png"  group-title="EVENT JUDOL" type="live" radio="false",23:00 21/12 Al-Ittifaq vs Al Khaldiya (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
+https://pzhgifbkllliv.vcdn.cloud/1797821466_hd/1797821466_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png"  group-title="EVENT JUDOL" type="live" radio="false",08:00 22/12 New Orleans Pelicans vs Memphis Grizzlies | Mickey [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4e9422ab24a8dff2521be20e1c129f20.png"  group-title="EVENT JUDOL" type="live" radio="false",23:00 21/12 Al-Muharraq vs Al-Ahli(Manama) (Gà Siêu Tồ) [HLS]
+https://pzhgifbkllliv.vcdn.cloud/1797821442_hd/1797821442_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png"  group-title="EVENT JUDOL" type="live" radio="false",08:00 22/12 San Antonio Spurs vs Milwaukee Bucks | Cận [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797821418_hd/1797821418_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0ly3wzFG-8KiTm088.png"  group-title="EVENT JUDOL" type="live" radio="false",08:15 22/12 Kansas City Chiefs vs New England Patriots | Riko [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797826807_hd/1797826807_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rcaaQKFG-MucFHXDq.png"  group-title="EVENT JUDOL" type="live" radio="false",10:00 22/12 Las Vegas Golden Knights vs Carolina Hurricanes | Ngu [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797827000_hd/1797827000_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png"  group-title="EVENT JUDOL" type="live" radio="false",10:00 22/12 Los Angeles Lakers vs Indiana Pacers | Vịt [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797821488_hd/1797821488_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png"  group-title="EVENT JUDOL" type="live" radio="false",10:30 22/12 Los Angeles Clippers vs Denver Nuggets | Ben [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797821509_hd/1797821509_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7778a93083d2fa50e4cb4e128f07cf5f.png"  group-title="EVENT JUDOL" type="live" radio="false",13:30 22/12 New Zealand Breakers vs Brisbane Bullets | Cận [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797821537_hd/1797821537_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/dewa-united-fc.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United FC vs Bali United FC | Tỵ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791247_hd/1797791247_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/malut-united.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Malut United vs PSS Sleman | Mù [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791206_hd/1797791206_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/psim-yogyakarta.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 PSIM Yogyakarta vs Garudayaksa | Mickey [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791429_hd/1797791429_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United FC vs Bali United (Gà Siêu Tồ) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Java United F.C. vs PSS Sleman (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 PSIM Yogyakarta vs Garudayaksa FC (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/21934_dewa-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United vs Bali United | Bóng đá | Liga 1 | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/33228_malut-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Java United vs PSS Sleman | Bóng đá | Liga 1 | BLV BLV Xôi Gấc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/21934_dewa-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United vs Bali United | Bóng đá | Liga 1 | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/33228_malut-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Java United vs PSS Sleman | Bóng đá | Liga 1 | BLV BLV Xôi Gấc | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United vs Bali United (LÝ LẠNH LÙNG) [geo]
+https://pull.digitalcdn.net/live/8bfebde2cd8147bcbb7444c424790c8e/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Aras Kargo Nữ vs Fenerbahce Nữ | Sún [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792859_hd/1797792859_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 GS Caltex Nữ vs Expressway Co Nữ | Trĩ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792809_hd/1797792809_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/hoang-anh-gia-lai.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh | Mù [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791457_hd/1797791457_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/xYOD9rXg-viABvcCI.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Samsung Thunders vs Mobis Phoebus | Cầy [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792675_hd/1797792675_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df2ae58b9e658494b940b0bd782901b8.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Hoang Anh Gia Lai vs Hong Linh Ha Tinh (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8054_hoang-anh-gia-lai.jpg"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Gia Lai vs Hong Linh Ha Tinh | Bóng đá | V.League 1 | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8054_hoang-anh-gia-lai.jpg"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Gia Lai vs Hong Linh Ha Tinh | Bóng đá | V.League 1 | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Hoàng Anh Gia Lai vs HL Hà Tĩnh (LÝ LONG) [geo]
+https://pull.digitalcdn.net/live/1b417eace5fe4596a49ae221b65dad97/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Aras Kargo Women vs Fenerbahce Women (LÝ LIỀU LĨNH) [geo]
+https://pull.digitalcdn.net/live/a9394000cbbc4bfaa38f84230deb3569/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/ninh-binh-fc.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Bình FC vs Thể Công Viettel | Súp [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791483_hd/1797791483_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Binh FC vs The Cong-Viettel (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Rayong FC vs Sisaket United (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8051_ninh-binh.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Phu Dong Ninh Binh vs Viettel | Bóng đá | V.League 1 | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8051_ninh-binh.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Phu Dong Ninh Binh vs Viettel | Bóng đá | V.League 1 | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Bình vs Thể Công Viettel (LÝ LÈO) [geo]
+https://pull.digitalcdn.net/live/49e86fd066494bcf8d537266233a93c5/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bengaluru.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru vs Minerva Punjab | Tèo [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791520_hd/1797791520_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru FC vs Minerva Punjab (Gà Siêu Đô) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Konyaspor vs Umraniyespor (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 22/12 Beijing Shougang Ducks vs Suzhou Dragons Kentier | Chồn [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792775_hd/1797792775_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9b1edb3adebae8211e057008d8352b03.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 22/12 Jilin Northeast Tigers vs Shandong Hi-Speed Kirin | Ngu [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792727_hd/1797792727_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Eczacibasi Nữ vs THY Nữ | Sún [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792916_hd/1797792916_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/persebaya-surabaya.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya vs Persik Kediri | Mickey [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791557_hd/1797791557_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/persijap-jepara.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Tỵ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791588_hd/1797791588_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United vs Singha Chiangrai United (Gà Siêu Quậy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4727_persebaya-surabaya.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya vs Persik Kediri | Bóng đá | Liga 1 | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8789_persijap.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Bóng đá | Liga 1 | BLV BLV Khô Mật | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4727_persebaya-surabaya.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya vs Persik Kediri | Bóng đá | Liga 1 | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8789_persijap.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Bóng đá | Liga 1 | BLV BLV Khô Mật | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta (LÝ LẾU LỀU) [geo]
+https://pull.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Eczacibasi Women vs THY Women (LÃM LÀNG) [geo]
+https://pull.digitalcdn.net/live/826ff451d8eb4b64bc336b858b2fa722/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png"  group-title="EVENT JUDOL" type="live" radio="false",19:15 22/12 Al Zulfi vs Al Okhdood (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png"  group-title="EVENT JUDOL" type="live" radio="false",19:15 22/12 Al-Raed SFC vs Al-Jandal (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://imgs.search.brave.com/86oaw7rkf2ZzTTcY5B1DaW6IxcmgiqeANtlAQ2L0-oc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZmxhc2hzY29y/ZS5jb20vcmVzL2lt/YWdlL2RhdGEvMHJu/bXh4ZlUtSVRxdnF5/YWMucG5n"  group-title="EVENT JUDOL" type="live" radio="false",19:40 22/12 PDC vs PDC | Nem [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797793026_hd/1797793026_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f7125ac52f62da0cb062b5b97076979.png"  group-title="EVENT JUDOL" type="live" radio="false",19:45 22/12 Samail vs Oman Club (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSp77LSqVXAeuYLCqO7zVFkuBwfjMEyKLoVYzYTvwO0w&s"  group-title="EVENT JUDOL" type="live" radio="false",20:00 22/12 Al Ittihad vs Tishreen | Cầy [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791716_hd/1797791716_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/f1Df7KeM-29Hb7UEa.png"  group-title="EVENT JUDOL" type="live" radio="false",20:00 22/12 Damascus Al Ahli vs Hottin | Trĩ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791625_hd/1797791625_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png"  group-title="EVENT JUDOL" type="live" radio="false",20:10 22/12 Dhofar SCSC vs Bahla SC (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ziy5KsdM-dEXkR0Wq.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Galatasaray vs Altekma | Bee [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797792960_hd/1797792960_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa vs Yeni Malatyaspor (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-goa.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs Mohun Bagan | Súp [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791773_hd/1797791773_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs Mohun Bagan Super Giant (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/404_goa.jpg"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Goa vs Mohun Bagan | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/404_goa.jpg"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Goa vs Mohun Bagan | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzgh7289q82w/image/small"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs ATK Mohun Bagan (LÝ LÈO) [geo]
+https://pull.digitalcdn.net/live/318105d143c74ab2a2ec8da1ae125bfa/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/abo-qair-semads.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Abo Qair Semads vs Wadi Degla SC | Ngọng [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791858_hd/1797791858_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/asyut-petroleum.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Asyut Petroleum vs Enppi | Tỵ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791901_hd/1797791901_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Abou Qir Fertilizers SC vs Wadi Degla SC (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5044d2027a28b406f28742433359b926.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Adana 01 FK vs Amedspor (Gà Siêu Quậy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37ba92a7284f471683e5089a19da39a5.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Asyut Petroleum vs Enppi (Gà Siêu Đô) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f529ef530687fa527658bf93035bddd0.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Famalicao U23 vs Academico Viseu U23 (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/46e02b8dea22b2951976d1262dd0279f.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Sumgayit FK vs FK Kapaz Ganca (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh0e0zmd7o/image/small"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Asyut Petroleum vs Enppi (LÝ LẦY LỘI) [geo]
+https://pull.digitalcdn.net/live/9c3da25d1bb846bab8e391c1767491ea/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-amkal-moscow.png"  group-title="EVENT JUDOL" type="live" radio="false",22:10 22/12 Al Msnaa vs Al Seeb | Trĩ [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797791920_hd/1797791920_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ad6d65af610226d028067171bfb6839d.png"  group-title="EVENT JUDOL" type="live" radio="false",22:25 22/12 Jeddah Sports Club vs Al-Anwar Club (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Al-Msnaa vs Al Seeb SC (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f0d939fe86baa9686d9f9f1aa34bc191.png"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 İstanbul Başakşehir FK vs Bursaspor (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/103_stanbul-baakehir.jpg"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir vs Bursaspor | Bóng đá | Cup | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/103_stanbul-baakehir.jpg"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir vs Bursaspor | Bóng đá | Cup | BLV BLV Khô Cá | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyovm2wd/image/small"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir FK vs Bursaspor (LÝ LẠNH LÙNG) [geo]
+https://pull.digitalcdn.net/live/47779b5d58074f999e5e0ba5cfdc7e54/index.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV Carot
+https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV Ricky
+https://stm6dad62063600.stream.hdplaylink.com/sklive/ricky/playlist.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV X31 Hd 1111
+https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play 1 - Chuỗi Thể thao và Giải trí
+http://tv.close.vn:8122/udp/225.1.1.2:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play 2
 https://livecdn.fptplay.net/event/ttlogin/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play 3
+http://tv.close.vn:8122/udp/225.1.4.199:30120
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play Multiview VTV1 VTV1-VTV2-VTV4
+http://tv.close.vn:8122/udp/225.1.1.21:30120
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play Multiview VTV2 VTV1-VTV2-VTV4
+http://tv.close.vn:8122/udp/225.1.1.22:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play Multiview VTV3 VTV1-VTV2-VTV4
 http://tv.close.vn:8122/udp/225.1.1.23:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play Quảng Cáo Dolife Hospital
