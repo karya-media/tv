@@ -2166,6 +2166,21 @@ https://dl.dropboxusercontent.com/scl/fi/iitn9s0ld7erilb6xj9om/TERUS-MELAJU-VELU
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7WPfm_4vLZ74V5_jQ059u0xdeVaveRxT2NjKx2NCpHw&s"  group-title="KOKO TV MOVIE" type="live" radio="false",AI - KETENANGAN
 https://dl.dropboxusercontent.com/scl/fi/bujp0uo8ahmwt28ak7qtu/VELUNE-KETENANGAN-DIBALIK-RIUH-Official-Lyric-Video-720-X-1280.mp4?rlkey=06nx49kfjc8sy7luosj6pgo83&st=3dnllc8h&dl=1
 
+#EXTINF:-1 tvg-id="skysport" tvg-logo="https://i.imgur.com/Tcul5s0.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS+
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssarena/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-ad7ac9a3-911a-4116-9789-afedf7c3dfe2.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS MIX
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-39ac89e1-4929-4914-ba82-8d3253c3f570.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS PREMIER LEAGUE
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-f5b1ce15-1552-49e7-bffd-7ff90534ea59.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS BUNDESLIGA 1
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-d802da12-b8b5-4a12-beb7-796a9492c0ca.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS BUNDESLIGA 2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-c9a73538-d275-4399-a1b1-05e5f6df6311.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS BUNDESLIGA 3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-19-3c53f5d6-d180-401f-9dae-7ccd05caf91a.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false", SKY SPORTS BUNDESLIGA 4
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
 #EXTINF:-1 tvg-id="5391" tvg-name="HBO Boxing" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_6d3c024cca6ed64d841c1639775e2d51c5009872.png"  group-title="SPORT LUAR CAMPUR" type="live" radio="false",HBO Boxing
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2446,21 +2461,159 @@ http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/741567.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Third Place Putra: Squad 180 vs Yuso Sleman • Livoli Divisi 1 Rayon Jawa, Bali & Nusa Tenggara (11:00 WIB • 22/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Cyclo-cross - X2O Badkamers Trofee - Hofstade • Cyclo-cross - X2O Badkamers Trofee - Hofstade (20:55 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2310630.m3u8?sport=13&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/2310383.m3u8?sport=15&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F99d66158d73aba97db94392db9440485.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F0c26a540ff8bf7d6bde4b78176ab46d6.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] New Zealand Breakers vs Brisbane Bullets • NBL Australia (13:30 WIB • 22/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fad6d65af610226d028067171bfb6839d.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F112d2346959358934a9daf50169ba7b4.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Jeddah Club vs Al-Anwar Club • Divisi 1 Arab Saudi (22:25 WIB • 22/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://iptvpremium.biz.id/Rbtvlive/live/2308736.m3u8?sport=2&direct=1
+https://iptvpremium.biz.id/Rbtvlive/live/4458833.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Third Place Putri: Merpati Jaya vs Yogamaya • Livoli Divisi 1 Rayon Jawa, Bali & Nusa Tenggara (14:00 WIB • 22/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/30a07d99f1e998754b127edb48f9fbd9.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Yeka Sub City FC vs Yirga Chefe Bunna • Ethiopian Higher League (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4542476.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] España vs Bélgica • Hockey FIH Pro League masculina (22:25 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/2310670.m3u8?sport=11&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc510dae5d95168f431d517cb0d7fdad9.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F94f4b5c04d9b9d9e41c9d0cdabbb9e21.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Goa (Ind) vs ATK Mohun Bagan (Ind) • ISL (21:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4517229.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F1250ea0fb6814e71bb08eb9996a01c99.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0b565bf79378453da0982dfcf95ccc98.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Abou Qir Fertilizers SC vs Wadi Degla SC • Liga Primer Mesir (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4475387.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F37ba92a7284f471683e5089a19da39a5.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F1bd9415259f9b04af4c6164660af9a48.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Asyut Petroleum vs ENPPI • Liga Primer Mesir (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4475389.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fcafffa2ecdd4dcd266fd406ef8491265.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F158892ca646a44bfa5a7b9730da1ed21.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Gil Vicente U23 vs Benfica U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466646.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F32939cf38aa70bf3de1c06833da6bc50.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fdc067cd47969d48c3b6001d9350be407.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Estoril U23 vs Vizela U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466649.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff529ef530687fa527658bf93035bddd0.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd48bf087cac6d7c3f62fb7c8d55f89b5.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Famalicao U23 vs Academico Viseu U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466650.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb39d3c74dea7f5c47361e7733c1932b2.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F1200b6dfbb0a5c057c0eb833fc675606.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Torreense U23 vs Maritimo U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466651.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F4e7a14d03963d6f7728504ab7567b22d.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd9ffcf12edae4c38afbab06b9d0ada5b.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Felgueiras U23 vs Sporting Clube de Portugal U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466652.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd467c3d2a3caf4983596d48e7aa30903.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0dcf33de2f32bb2d72fe50250c612c31.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Moreirense U23 vs Uniao Leiria U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466653.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe7f496f594add2954bb58b2132e1e788.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa1b575c2f233dee47380d00718eb5091.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Santa Clara U23 vs Rio Ave U23 • Liga Revelacao U23 (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4466655.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F46e02b8dea22b2951976d1262dd0279f.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F6e7d0a85acba4a7748913610852cc9cc.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Sumgayit vs FK Kapaz Ganca • Liga Utama Azerbaijan (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4456553.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2F7d82975f4b3354e8b70c04bf8dc0ba02.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2Fecde3d192e47911df4f880df2bcb5822.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Afrika Selatan W vs India Women • ODI Series South Africa vs. India, Women (19:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/2308779.m3u8?sport=6&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F5044d2027a28b406f28742433359b926.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F52a8c01c49d76f1f74ad148b07ef83f9.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Adana 01 FK vs Amedspor • Piala Turki (22:00 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4538987.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff0d939fe86baa9686d9f9f1aa34bc191.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff896ac253c19008aeabfb49c3ef044db.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Basaksehir vs Bursaspor • Piala Turki (22:30 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/4539537.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] Rajadamnern Knockout (22 December 2026) • Rajadamnern Knockout (22 December 2026) (19:10 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/2310381.m3u8?sport=14&direct=1
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2Fc592dafcd99b4bcc61170fcd1c923a4a.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2F18a6eb357f4c2dce4e9835fce31caad4.png"  group-title="EVENT LIVE" type="live" radio="false", 🔴 [Live] India vs Sri Lanka • T20 Series India vs. Sri Lanka (20:30 WIB • 22/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://iptvpremium.biz.id/Rbtvlive/live/2308780.m3u8?sport=6&direct=1
+
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Mysore Vijayanagar FC vs Empire FC • BDFA EMPIRE C PUTTAIAH MEMORIAL CUP 2026-27 (23:00 WIB • 22/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/a771f7f6fba68c13e15657b3630acf1b.gif"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Bahcesehir Kol. vs KK Bosna ASA BH TELECOM • EuroCup Basketball (23:00 WIB • 22/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Febfc004251898b2be7a3e86146d8d748.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F1edeff99a997e57f2aafc65d5834e0d3.jpg"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Kolossos Rhodes vs Rilski Sportist • FIBA Europe Cup (23:00 WIB • 22/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ffe74121213b2dcc8163e2cefdb59ea25.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F2850bf2a7066d21b527b3e3680b8000d.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] Wisconsin Herd vs Salt Lake City Stars • Liga G NBA (23:00 WIB • 22/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://iptvpremium.biz.id/Rbtvlive/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F7a5c399f5898dc4f402513d0dc8425da.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F1741717ee5635347175d89596ece0fc9.png"  group-title="EVENT LIVE" type="live" radio="false", ⏳ [Upcoming] CSKA Moscow vs BC Samara • Liga Persatuan VTB (23:00 WIB • 22/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/0BumqOjgvFs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRywpN-PNAxbxGivEpc0eZ0a2s_w" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO: Liga Profesional de Béisbol Colombiano Vaqueros VS... [Upcoming | Tayang: Segera - STREAM 1]
@@ -2517,6 +2670,12 @@ https://kocet.my.id/event/yt/stream.m3u8?id=INnuH6GAgGk&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/INnuH6GAgGk/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDavruaKPFzc0DICEyFriRTIJpdkQ" group-title="EVENT YOUTUBE" type="live" radio="false",#RTVCAHORA | Conéctate todas las noches con la emisión... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=INnuH6GAgGk&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/INW7JVsoLvs/hq720.jpg?v=6b28d427&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAG8pa_RP6joZu9m_Bkj9H5FXZvBA" group-title="EVENT YOUTUBE" type="live" radio="false",AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR - ON HOTELS ALANYA... [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=INW7JVsoLvs&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/INW7JVsoLvs/hq720.jpg?v=6b28d427&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAG8pa_RP6joZu9m_Bkj9H5FXZvBA" group-title="EVENT YOUTUBE" type="live" radio="false",AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR - ON HOTELS ALANYA... [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=INW7JVsoLvs&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/7d1kUt1XvmA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWlESOQ6j2V11Wjp98D2BkPx772Q" group-title="EVENT YOUTUBE" type="live" radio="false",CAN MİLAN ATLETİK - ALP SPOR Uzman Posta Kadınlar 2. Ligi [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=7d1kUt1XvmA&stream=1
@@ -2691,311 +2850,29 @@ https://kocet.my.id/event/yt/stream.m3u8?id=pKOI4dTKE9Q&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/pKOI4dTKE9Q/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBeVOL0E8Helu-Gh5GOFT1nJp-vMg" group-title="EVENT YOUTUBE" type="live" radio="false",ARKAS SPOR - ŞANLIURFA BÜYÜKŞEHİR BELEDİYE SPOR Arabica... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=pKOI4dTKE9Q&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/YR47h-WFKbA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLzn3s00LIWEJIP87hJ9WYtWXT2g" group-title="EVENT YOUTUBE" type="live" radio="false",HALKBANK - İBB SPOR KULÜBÜ SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/BRmgXHWI9Kw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDSPD-vWbvoAsvKy8s8U2IoN612hA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE: NLEX vs TNT | PBA SEASON 50 GOVERNORS’ CUP FINALS... [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=YR47h-WFKbA&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/YR47h-WFKbA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLzn3s00LIWEJIP87hJ9WYtWXT2g" group-title="EVENT YOUTUBE" type="live" radio="false",HALKBANK - İBB SPOR KULÜBÜ SMS Grup Efeler Ligi [Upcoming | Tayang: Segera - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=BRmgXHWI9Kw&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/BRmgXHWI9Kw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDSPD-vWbvoAsvKy8s8U2IoN612hA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE: NLEX vs TNT | PBA SEASON 50 GOVERNORS’ CUP FINALS... [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=YR47h-WFKbA&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Eo0gX0PnNCU/hq720.jpg?v=6b29fdbf&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8qeEqaSghYYhomHG1I1hRO7QFvA" group-title="EVENT YOUTUBE" type="live" radio="false",[BREAKING NEWS] Sidang Putusan Eks Menag Yaqut Cholil Kasus... [LIVE - STREAM 1]
+https://kocet.my.id/event/yt/stream.m3u8?id=BRmgXHWI9Kw&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/N3yGxVZ1Hf0/hq720.jpg?v=6b2a8c60&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKgxLHUL82glYdARPWDstnUi1OOw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] ARMY Siap-Siap! Jakarta Bersolek Ungu Jelang Konser... [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=Eo0gX0PnNCU&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Eo0gX0PnNCU/hq720.jpg?v=6b29fdbf&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8qeEqaSghYYhomHG1I1hRO7QFvA" group-title="EVENT YOUTUBE" type="live" radio="false",[BREAKING NEWS] Sidang Putusan Eks Menag Yaqut Cholil Kasus... [LIVE - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=N3yGxVZ1Hf0&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/N3yGxVZ1Hf0/hq720.jpg?v=6b2a8c60&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKgxLHUL82glYdARPWDstnUi1OOw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] ARMY Siap-Siap! Jakarta Bersolek Ungu Jelang Konser... [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=Eo0gX0PnNCU&stream=2
+https://kocet.my.id/event/yt/stream.m3u8?id=N3yGxVZ1Hf0&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/fPhW7u20vwM/hq720.jpg?v=6b2941ae&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBl-_wADG1aVvz_rUbt_N4_lReTcg" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Wrestling | (Day 12) Khelo India Youth Games (KIYG )... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=fPhW7u20vwM&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/fPhW7u20vwM/hq720.jpg?v=6b2941ae&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBl-_wADG1aVvz_rUbt_N4_lReTcg" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Wrestling | (Day 12) Khelo India Youth Games (KIYG )... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=fPhW7u20vwM&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/q6ONdRsdjek/hq720.jpg?v=6b294140&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB4kR57Ye_ufPpKme7aLwU0kOeJw" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - KHO KHO Finals ( Day 12) | Khelo India Youth Games... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=q6ONdRsdjek&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/q6ONdRsdjek/hq720.jpg?v=6b294140&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB4kR57Ye_ufPpKme7aLwU0kOeJw" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - KHO KHO Finals ( Day 12) | Khelo India Youth Games... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=q6ONdRsdjek&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ED2lm_4UT6Q/hq720.jpg?v=6b2940f5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXKcVQAiGGlQmlD_1ArULuiu-Qdw" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Volleyball Finals (DAY 12) | Khelo India Youth Games... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=ED2lm_4UT6Q&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/ED2lm_4UT6Q/hq720.jpg?v=6b2940f5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXKcVQAiGGlQmlD_1ArULuiu-Qdw" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Volleyball Finals (DAY 12) | Khelo India Youth Games... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=ED2lm_4UT6Q&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/I3UzrMzMwMg/hq720.jpg?v=6b29f110&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGuFfb1fdsfw9MAj25nGBL-6SZgQ" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - (Day 12) | Khelo India Youth Games (KIYG ) 2026 | PB... [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=I3UzrMzMwMg&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/I3UzrMzMwMg/hq720.jpg?v=6b29f110&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGuFfb1fdsfw9MAj25nGBL-6SZgQ" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - (Day 12) | Khelo India Youth Games (KIYG ) 2026 | PB... [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=I3UzrMzMwMg&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/1Bg-qjwW6Xk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu0qFVaWcTsXjWxXL5WfEP9d1kNA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Closing Ceremony | Khelo India Youth Games (KIYG )... [Upcoming | Tayang: Segera - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=1Bg-qjwW6Xk&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/1Bg-qjwW6Xk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu0qFVaWcTsXjWxXL5WfEP9d1kNA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE - Closing Ceremony | Khelo India Youth Games (KIYG )... [Upcoming | Tayang: Segera - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=1Bg-qjwW6Xk&stream=2
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7778a93083d2fa50e4cb4e128f07cf5f.png"  group-title="EVENT JUDOL" type="live" radio="false",13:30 22/12 New Zealand Breakers vs Brisbane Bullets | Cận [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797821537_hd/1797821537_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Dewa United Fc Vs Bali United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Java United F C Vs Pss Sleman [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69ef10b47146e04fbe6d4363.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Psim Yogyakarta Vs Garudayaksa Fc [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",15:30 22/12 Psim Yogyakarta Vs Garudayaksa Fc [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69cf6331585c5992182f4160.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Hoang Anh Gia Lai Vs Hong Linh Ha Tinh [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",17:00 22/12 Hoang Anh Gia Lai Vs Hong Linh Ha Tinh [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69b8e6f43bcf2231c35d5144.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Binh FC vs The Cong-Viettel (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Binh Fc Vs The Cong Viettel [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Binh Fc Vs The Cong Viettel [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Rayong FC vs Sisaket United (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Rayong Fc Vs Sisaket United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Rayong Fc Vs Sisaket United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 [ - ] Ninh Bình vs Thể Công-Viettel [VĐQG Việt Nam] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnBkcGM2d2g3Z3FqN3BkamQwb3lpcTFycw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 [ - ] Ninh Bình vs Thể Công-Viettel [VĐQG Việt Nam] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmluc29vbG91ZTJwejFvcmk0bjhocWk2dA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 [ - ] Ninh Bình vs Thể Công-Viettel [VĐQG Việt Nam] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms4OWlqc2tvdmVreHcwczJlZ3diNGJrbQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small"  group-title="EVENT JUDOL" type="live" radio="false",18:00 22/12 Ninh Bình vs Thể Công Viettel (LÝ LÈO) [geo]
-https://pull1.digitalcdn.net/live/49e86fd066494bcf8d537266233a93c5/index.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bengaluru.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru vs Minerva Punjab | Tèo [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791520_hd/1797791520_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru FC vs Minerva Punjab (Gà Siêu Đô) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru Fc Vs Minerva Punjab [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Bengaluru Fc Vs Minerva Punjab [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Konyaspor Vs Umraniyespor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Konyaspor Vs Umraniyespor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png"  group-title="EVENT JUDOL" type="live" radio="false",18:30 22/12 Konyaspor vs Umraniyespor (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 22/12 Beijing Shougang Ducks vs Suzhou Dragons Kentier | Chồn [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797792775_hd/1797792775_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9b1edb3adebae8211e057008d8352b03.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 22/12 Jilin Northeast Tigers vs Shandong Hi-Speed Kirin | Ngu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797792727_hd/1797792727_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Eczacibasi Nữ vs THY Nữ | Sún [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797792916_hd/1797792916_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/persebaya-surabaya.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya vs Persik Kediri | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791557_hd/1797791557_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/persijap-jepara.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Tỵ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791588_hd/1797791588_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4727_persebaya-surabaya.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya vs Persik Kediri | Bóng đá | Liga 1 | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8789_persijap.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Bóng đá | Liga 1 | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4727_persebaya-surabaya.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya vs Persik Kediri | Bóng đá | Liga 1 | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/8789_persijap.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta | Bóng đá | Liga 1 | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara Vs Persatuan Sepakbola Indonesia Jakarta [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara Vs Persatuan Sepakbola Indonesia Jakarta [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara Vs Persatuan Sepakbola Indonesia Jakarta [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara Vs Persatuan Sepakbola Indonesia Jakarta [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya Vs Persatuan Sepak Bola Indonesia Kediri [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya Vs Persatuan Sepak Bola Indonesia Kediri [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya Vs Persatuan Sepak Bola Indonesia Kediri [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya Vs Persatuan Sepak Bola Indonesia Kediri [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United Vs Singha Chiangrai United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United Vs Singha Chiangrai United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United Vs Singha Chiangrai United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United Vs Singha Chiangrai United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a9776215126529dede9bf51.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 True Bangkok United vs Singha Chiangrai United (Gà Siêu Quậy) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persebaya-surabaya-18240"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 [ - ] Persebaya Surabaya vs Persik Kediri [VĐQG Indonesia] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnU0b2s0OWdvZHhnMXRmOGc2NG03Mmt2Nw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persijap-15028"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 [ - ] Persijap vs Persija [VĐQG Indonesia] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnhtbndqMWtpa3V2ODV0OHZlcjd4a2VvYQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Eczacibasi Women vs THY Women (LÃM LÀNG) [geo]
-https://pull1.digitalcdn.net/live/826ff451d8eb4b64bc336b858b2fa722/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small"  group-title="EVENT JUDOL" type="live" radio="false",19:00 22/12 Persijap Jepara vs Persija Jakarta (LÝ LẾU LỀU) [geo]
-https://pull1.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png"  group-title="EVENT JUDOL" type="live" radio="false",19:15 22/12 Al Zulfi vs Al Okhdood (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png"  group-title="EVENT JUDOL" type="live" radio="false",19:15 22/12 Al-Raed SFC vs Al-Jandal (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://imgs.search.brave.com/86oaw7rkf2ZzTTcY5B1DaW6IxcmgiqeANtlAQ2L0-oc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZmxhc2hzY29y/ZS5jb20vcmVzL2lt/YWdlL2RhdGEvMHJu/bXh4ZlUtSVRxdnF5/YWMucG5n"  group-title="EVENT JUDOL" type="live" radio="false",19:40 22/12 PDC vs PDC | Nem [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797793026_hd/1797793026_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f7125ac52f62da0cb062b5b97076979.png"  group-title="EVENT JUDOL" type="live" radio="false",19:45 22/12 Samail vs Oman Club (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSp77LSqVXAeuYLCqO7zVFkuBwfjMEyKLoVYzYTvwO0w&s"  group-title="EVENT JUDOL" type="live" radio="false",20:00 22/12 Al Ittihad vs Tishreen | Cầy [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791716_hd/1797791716_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/f1Df7KeM-29Hb7UEa.png"  group-title="EVENT JUDOL" type="live" radio="false",20:00 22/12 Damascus Al Ahli vs Hottin | Trĩ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791625_hd/1797791625_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png"  group-title="EVENT JUDOL" type="live" radio="false",20:10 22/12 Dhofar SCSC vs Bahla SC (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ziy5KsdM-dEXkR0Wq.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Galatasaray vs Altekma | Bee [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797792960_hd/1797792960_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa Vs Yeni Malatyaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa Vs Yeni Malatyaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa Vs Yeni Malatyaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa Vs Yeni Malatyaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 22/12 Kasimpasa vs Yeni Malatyaspor (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-goa.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs Mohun Bagan | Súp [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797791773_hd/1797791773_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/404_goa.jpg"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Goa vs Mohun Bagan | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/404_goa.jpg"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Goa vs Mohun Bagan | Bóng đá | Indian Super League | BLV BLV Tam Mao | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs Mohun Bagan Super Giant (Gà Siêu Tốc) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3003,14 +2880,6 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Fc Goa Vs Mohun Bagan Super Giant [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Fc Goa Vs Mohun Bagan Super Giant [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Fc Goa Vs Mohun Bagan Super Giant [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://playback.livetl005.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Fc Goa Vs Mohun Bagan Super Giant [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
@@ -3019,17 +2888,7 @@ https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Santa Clara U23 Vs Rio Ave U23 [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 Santa Clara U23 Vs Rio Ave U23 [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzgh7289q82w/image/small"  group-title="EVENT JUDOL" type="live" radio="false",21:00 22/12 FC Goa vs ATK Mohun Bagan (LÝ LÈO) [geo]
-https://pull1.digitalcdn.net/live/318105d143c74ab2a2ec8da1ae125bfa/index.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/abo-qair-semads.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Abo Qair Semads vs Wadi Degla SC | Ngọng [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797791858_hd/1797791858_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/asyut-petroleum.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Asyut Petroleum vs Enppi | Tỵ [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3042,14 +2901,6 @@ https://live2.zktsva.app/live/301263.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Adana 01 Fk Vs Amedspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Adana 01 Fk Vs Amedspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Adana 01 Fk Vs Amedspor [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3069,15 +2920,7 @@ https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Felgueiras U23 Vs Sporting Cp U23 [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69cf6331585c5992182f4160.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Felgueiras U23 Vs Sporting Cp U23 [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://playback.livetl005.com/live/69cf6331585c5992182f4160.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Gil Vicente U23 Vs Benfica U23 [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69b8e6f43bcf2231c35d5144.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Gil Vicente U23 Vs Benfica U23 [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3086,8 +2929,6 @@ https://playback.livetl005.com/live/69b8e6f43bcf2231c35d5144.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh0e0zmd7o/image/small"  group-title="EVENT JUDOL" type="live" radio="false",22:00 22/12 Asyut Petroleum vs Enppi (LÝ LẦY LỘI) [geo]
-https://pull1.digitalcdn.net/live/9c3da25d1bb846bab8e391c1767491ea/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-amkal-moscow.png"  group-title="EVENT JUDOL" type="live" radio="false",22:10 22/12 Al Msnaa vs Al Seeb | Trĩ [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3096,26 +2937,10 @@ https://pzhgifbkllliv.vcdn.cloud/1797791920_hd/1797791920_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/103_stanbul-baakehir.jpg"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir vs Bursaspor | Bóng đá | Cup | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/103_stanbul-baakehir.jpg"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir vs Bursaspor | Bóng đá | Cup | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Al-Msnaa vs Al Seeb SC (Gà Siêu Péo) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Istanbul Basaksehir Fk Vs Bursaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69ef10b47146e04fbe6d4363.m3u8
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Istanbul Basaksehir Fk Vs Bursaspor [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6aef22d1f72fb30b985aafbe.m3u8
 #EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Istanbul Basaksehir Fk Vs Bursaspor [HLS]
 #EXTVLCOPT:http-referrer=https://gavango.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3128,8 +2953,6 @@ https://playback.livetl005.com/live/6aef22d1f72fb30b985aafbe.m3u8
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyovm2wd/image/small"  group-title="EVENT JUDOL" type="live" radio="false",22:30 22/12 Basaksehir FK vs Bursaspor (LÝ LẠNH LÙNG) [geo]
-https://pull1.digitalcdn.net/live/47779b5d58074f999e5e0ba5cfdc7e54/index.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV Carot
 https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV Ricky
