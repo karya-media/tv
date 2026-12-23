@@ -118,4 +118,25 @@ class JSONReportWriter:
                 "unused_epg_entries": [e.id for e in epg.unused_epg_entries],
             }
 
+        if report.quarantine is not None:
+            quarantine = report.quarantine
+            data["quarantine"] = {
+                "threshold": quarantine.threshold,
+                "removed_count": len(quarantine.removed),
+                "newly_removed": quarantine.newly_removed_count,
+                "recovered": quarantine.recovered_count,
+                "tracked": quarantine.tracked_count,
+                "skipped_reason": quarantine.skipped_reason,
+                "removed": [
+                    {
+                        "name": c.name,
+                        "url": c.url,
+                        "strikes": c.strikes,
+                        "last_status": c.last_status,
+                        "failing_since": c.since.isoformat(),
+                    }
+                    for c in quarantine.removed
+                ],
+            }
+
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")

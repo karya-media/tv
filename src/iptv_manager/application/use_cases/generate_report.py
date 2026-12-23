@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
-from iptv_manager.application.dto.validation_report import ValidationReport
+from iptv_manager.application.dto.validation_report import QuarantineSummary, ValidationReport
 from iptv_manager.application.use_cases.compare_with_xmltv import XMLTVComparisonResult
 from iptv_manager.application.use_cases.merge_playlists import MergeResult
 from iptv_manager.application.use_cases.validate_logos import LogoValidationSummary
@@ -25,6 +25,7 @@ class GenerateReportUseCase:
         stream_summary: StreamValidationSummary | None = None,
         logo_summary: LogoValidationSummary | None = None,
         epg_comparison: XMLTVComparisonResult | None = None,
+        quarantine: QuarantineSummary | None = None,
     ) -> ValidationReport:
         return ValidationReport(
             generated_at=datetime.now(UTC),
@@ -33,4 +34,5 @@ class GenerateReportUseCase:
             stream_summary=stream_summary,
             logo_summary=logo_summary,
             epg_comparison=epg_comparison,
+            quarantine=quarantine,
         )

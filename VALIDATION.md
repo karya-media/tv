@@ -3,10 +3,9 @@
 Dokumen ini menjelaskan cara `iptv-manager report` memeriksa apakah sebuah channel
 benar-benar bisa diputar, apa arti setiap status, dan cara mengatur perilakunya.
 
-Ini **tahap 1**. Yang belum ada (tahap berikutnya): riwayat validasi lintas run,
-karantina, dan pengeluaran channel yang terbukti mati dari playlist. Saat ini hasil
-validasi hanya tampil di laporan dan dipakai untuk memilih varian terbaik; **tidak ada
-channel yang dihapus dari playlist hanya karena hasil validasi**.
+Dokumen ini mencakup dua tahap: pemeriksaan stream yang akurat (HTTP dan FFprobe) dan
+pengeluaran channel yang benar-benar mati dari playlist (karantina, lihat bagian
+"Channel offline dikeluarkan").
 
 ## Cara kerja
 
@@ -45,6 +44,58 @@ Stream yang lolos HTTP tetapi gagal dibaca FFprobe juga berstatus `recheck`.
 Jika FFprobe sendiri tidak bisa dijalankan (misalnya binary tidak terpasang), hasil
 channel dibiarkan apa adanya; itu masalah lingkungan, bukan bukti tentang channel.
 
+## Channel offline dikeluarkan (karantina)
+
+Channel yang **terbukti mati** dikeluarkan dari semua playlist yang diterbitkan, tetapi hanya
+setelah bukti yang cukup, dan kembali otomatis begitu hidup lagi.
+
+**Aturannya**
+
+1. **Hanya bukti pasti yang dihitung.** Satu "hitungan mati" diberikan hanya untuk hasil
+   `offline` atau `dns_error` (kesehatan `inactive`). Timeout, blokir wilayah, error SSL,
+   error 5xx, dan stream yang lolos HTTP tapi tidak terbaca FFprobe (kesehatan `recheck`)
+   **tidak menambah dan tidak menghapus hitungan**. Channel yang belum sempat diperiksa karena
+   batas waktu juga tidak dihitung.
+2. **Harus dari pemeriksaan terpisah.** Hitungan baru hanya ditambah bila sudah lewat
+   `IPTV_QUARANTINE_MIN_INTERVAL_MINUTES` (60) sejak hitungan terakhir, sehingga beberapa run
+   beruntun (misalnya run terjadwal lalu run dari push) tidak dihitung sebagai tiga bukti.
+3. **Dikeluarkan pada hitungan ke-3** (`IPTV_QUARANTINE_STRIKES`). Dengan jadwal tiap 2 jam itu
+   sekitar 4 sampai 6 jam sejak pertama gagal; bisa lebih lama bila GitHub melewati jadwal.
+4. **Pulih otomatis.** Satu hasil `active` langsung menghapus catatan channel itu dan
+   mengembalikannya ke playlist. Channel yang dikeluarkan tetap diperiksa di setiap run, jadi
+   pemulihan tidak perlu campur tangan.
+5. **Pengaman gangguan jaringan.** Jika kurang dari 5% stream terbaca dalam satu run (dari
+   sedikitnya 50 stream), run itu dianggap tidak dapat dipercaya dan **tidak mengubah riwayat
+   sama sekali**. Jaringan runner yang bermasalah tidak bisa mengosongkan playlist.
+6. Channel yang sudah tidak ada di sumber dilupakan dari riwayat.
+
+**Yang dikeluarkan dan yang tidak**
+
+- Dikeluarkan dari **semua** bundle: bundle `*` (`all.m3u`), bundle berbasis `group:`, dan
+  bundle berbasis nama file.
+- **File sumber di `data/categories/` tidak pernah diubah.** Hanya hasil yang diterbitkan.
+- Penomoran `tvg-chno` tetap berurutan tanpa lompatan setelah pengurangan.
+- Bundle yang seluruh channel-nya mati ditulis ulang kosong (hanya `#EXTM3U`), bukan dibiarkan
+  berisi file lama.
+- `iptv-manager merge` dan `report --skip-streams` menghormati karantina yang sudah ada, tetapi
+  tidak memperbarui riwayat (tidak ada hasil validasi baru).
+
+**Berkas riwayat:** `data/validation_history.json`, di-commit oleh pipeline agar bertahan antar
+run. Isinya hanya channel yang punya hitungan mati, jadi kecil. Entri hanya berubah bila ada hal
+berarti (hitungan bertambah atau status berubah), sehingga channel yang tetap mati tidak membuat
+file berubah di setiap run.
+
+**Melihat apa yang dikeluarkan:** laporan memuat bagian "Offline Channels Removed" (HTML),
+`quarantine` (JSON), dan sheet "Removed (offline)" (XLSX): nama, URL, status terakhir, jumlah
+pemeriksaan mati, dan sejak kapan gagal.
+
+**Mengendalikan:**
+
+- Matikan seluruhnya: `IPTV_QUARANTINE_STRIKES=0`.
+- Kembalikan satu channel secara manual: hapus entrinya dari `data/validation_history.json`.
+- Reset semua: hapus file itu.
+- Berkas yang rusak diabaikan dengan peringatan (tidak ada channel yang dihapus).
+
 ## Retry
 
 Hanya kegagalan yang mungkin sementara (`timeout`, `error`) yang diulang, dengan jeda,
@@ -69,6 +120,10 @@ Semua bisa diatur lewat environment variable berawalan `IPTV_`.
 | `IPTV_VALIDATION_RETRY_DELAY_SECONDS` | 2 | Jeda antar percobaan |
 | `IPTV_VALIDATION_MAX_CONCURRENCY` | 50 | Pemeriksaan HTTP bersamaan |
 | `IPTV_VALIDATION_DEADLINE_SECONDS` | 2400 | Batas total fase validasi |
+| `IPTV_QUARANTINE_STRIKES` | 3 | Pemeriksaan mati terpisah sebelum channel dikeluarkan (0 = nonaktif) |
+| `IPTV_QUARANTINE_MIN_INTERVAL_MINUTES` | 60 | Jarak minimal antar hitungan mati |
+| `IPTV_QUARANTINE_MIN_ACTIVE_RATIO` | 0.05 | Di bawah ini, run dianggap tidak dapat dipercaya |
+| `IPTV_QUARANTINE_GUARD_MIN_SAMPLE` | 50 | Jumlah stream minimal agar pengaman itu berlaku |
 | `IPTV_FFPROBE_MAX_STREAMS` | 300 | Jumlah stream yang di-FFprobe per run (0 = nonaktif) |
 | `IPTV_FFPROBE_MAX_CONCURRENCY` | 8 | FFprobe bersamaan |
 | `IPTV_FFPROBE_TIMEOUT_SECONDS` | 15 | Batas waktu satu FFprobe |
@@ -99,5 +154,7 @@ Nilai `ffprobe`: `readable`, `unreadable`, atau `not_probed`.
 - 404/410 sekarang `offline` (sebelumnya `error`); 451 sekarang `geo_restricted`.
 - Pemilihan varian terbaik (`--max-variants`) kini mengutamakan channel berkesehatan
   `active`. Batas varian tetap nonaktif secara bawaan.
+- Channel yang terbukti mati kini hilang dari playlist (lihat bagian karantina), sehingga
+  jumlah channel di `all.m3u` dan bundle lain bisa turun dari waktu ke waktu.
 - Run lebih lama karena ada retry dan FFprobe. Batas waktu di atas menjaga total run
   tetap di bawah batas job.

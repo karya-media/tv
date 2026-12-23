@@ -15,13 +15,38 @@ exist if it lived in domain/entities instead.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime
 
 from iptv_manager.application.use_cases.compare_with_xmltv import XMLTVComparisonResult
 from iptv_manager.application.use_cases.merge_playlists import MergeResult
 from iptv_manager.application.use_cases.validate_logos import LogoValidationSummary
 from iptv_manager.application.use_cases.validate_streams import StreamValidationSummary
+
+
+@dataclass(frozen=True, slots=True)
+class QuarantinedChannel:
+    """A channel removed from the published playlists as confirmed dead."""
+
+    name: str
+    url: str
+    strikes: int
+    last_status: str
+    since: datetime
+    """When it first failed (not when it crossed the threshold)."""
+
+
+@dataclass(slots=True)
+class QuarantineSummary:
+    threshold: int
+    removed: list[QuarantinedChannel] = field(default_factory=list)
+    newly_removed_count: int = 0
+    recovered_count: int = 0
+    tracked_count: int = 0
+    """Channels with some strikes but not yet enough to be removed."""
+    skipped_reason: str | None = None
+    """Set when this run was ignored as unreliable (see
+    UpdateValidationHistoryUseCase) - the history was left unchanged."""
 
 
 @dataclass(slots=True)
@@ -32,3 +57,4 @@ class ValidationReport:
     stream_summary: StreamValidationSummary | None = None
     logo_summary: LogoValidationSummary | None = None
     epg_comparison: XMLTVComparisonResult | None = None
+    quarantine: QuarantineSummary | None = None

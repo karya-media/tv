@@ -96,6 +96,18 @@ class Settings(BaseSettings):
     validation_deadline_seconds: float = 2400.0
     user_agent: str = "IPTV-Playlist-Manager/0.1"
 
+    # --- Quarantine: removing channels that are genuinely dead ---
+    # Separate dead checks (see UpdateValidationHistoryUseCase) before a
+    # channel is removed from published playlists. 0 turns removal off.
+    quarantine_strikes: int = 3
+    # A strike is only counted if this long has passed since the last one.
+    quarantine_min_interval_minutes: int = 60
+    # If fewer than this share of streams are reachable in a run (with at
+    # least quarantine_guard_min_sample streams), the run is ignored: the
+    # validator's network is the likelier culprit, not every channel.
+    quarantine_min_active_ratio: float = 0.05
+    quarantine_guard_min_sample: int = 50
+
     # --- FFprobe ---
     ffprobe_binary: str = "ffprobe"
     ffprobe_timeout_seconds: float = 15.0
@@ -146,6 +158,10 @@ class Settings(BaseSettings):
     @property
     def master_path(self) -> Path:
         return self.project_root / self.data_dir / self.master_dir_name
+
+    @property
+    def validation_history_path(self) -> Path:
+        return self.project_root / self.data_dir / "validation_history.json"
 
     @property
     def epg_path(self) -> Path:
