@@ -252,3 +252,87 @@ def test_unreadable_history_file_is_ignored_not_fatal(make_env):
     assert result.exit_code == 0, result.output
     assert "ignoring" in result.output
     assert DEAD in env.bundle("all")  # nothing removed on bad data
+
+
+class TestExemptions:
+    """Channels whose failures from GitHub's servers prove nothing."""
+
+    GEO = "http://geo.example.com/kompas.m3u8"
+    CDN = "http://cdn.provider.example.org/x.m3u8"
+    NAMED = "http://named.example.net/m.m3u8"
+    PLAIN = "http://plain.example.com/p.m3u8"
+    M3U = (
+        "#EXTM3U\n"
+        f'#EXTINF:-1 group-title="Sports",Alive\n{ALIVE}\n'
+        f'#EXTINF:-1 group-title="News",Kompas TV [Geo-blocked]\n{GEO}\n'
+        f'#EXTINF:-1 group-title="News",Provider Channel\n{CDN}\n'
+        f'#EXTINF:-1 group-title="News",Metro TV HD\n{NAMED}\n'
+        f'#EXTINF:-1 group-title="News",Plain Dead\n{PLAIN}\n'
+    )
+
+    def _kill_all_but_alive(self, env: Env) -> None:
+        for url in (self.GEO, self.CDN, self.NAMED, self.PLAIN):
+            env.statuses[url] = StreamStatus.DNS_ERROR
+
+    def test_geo_tagged_channels_are_never_removed(self, make_env):
+        env = make_env(channels=self.M3U)
+        self._kill_all_but_alive(env)
+
+        for _ in range(5):
+            assert env.report().exit_code == 0
+
+        assert self.GEO in env.bundle("all")
+        assert self.GEO not in env.history()
+        assert self.PLAIN not in env.bundle("all")  # an ordinary dead channel still goes
+
+    def test_hosts_and_names_listed_in_the_file_are_never_removed(self, make_env):
+        env = make_env(channels=self.M3U)
+        (env.root / "data" / "quarantine_exempt.txt").write_text(
+            "# provider that blocks datacenters\nhost:*.provider.example.org\nname:metro tv hd\n",
+            encoding="utf-8",
+        )
+        self._kill_all_but_alive(env)
+
+        for _ in range(5):
+            env.report()
+
+        everything = env.bundle("all")
+        assert self.CDN in everything and self.NAMED in everything
+        assert self.PLAIN not in everything
+        assert set(env.history()) == {self.PLAIN}
+
+    def test_a_channel_removed_earlier_returns_as_soon_as_it_is_exempted(self, make_env):
+        env = make_env(channels=self.M3U)
+        env.statuses[self.CDN] = StreamStatus.DNS_ERROR
+        for _ in range(3):
+            env.report()
+        assert self.CDN not in env.bundle("all")
+
+        (env.root / "data" / "quarantine_exempt.txt").write_text(
+            "host:cdn.provider.example.org\n", encoding="utf-8"
+        )
+
+        # `merge` has no new validation results; it just re-reads the history,
+        # and must already respect the new exemption.
+        assert runner.invoke(cli_main.app, ["merge"]).exit_code == 0
+        assert self.CDN in env.bundle("all")
+
+        # The next full run also clears the stale record.
+        env.report()
+        assert self.CDN not in env.history()
+        assert self.CDN in env.bundle("all")
+
+    def test_a_malformed_exemptions_file_is_ignored_with_a_warning(self, make_env):
+        env = make_env(channels=self.M3U)
+        (env.root / "data" / "quarantine_exempt.txt").write_text(
+            "this line is not valid\n", encoding="utf-8"
+        )
+        self._kill_all_but_alive(env)
+
+        for _ in range(3):
+            result = env.report()
+
+        assert result.exit_code == 0, result.output
+        assert "ignoring" in result.output
+        assert self.GEO in env.bundle("all")  # the built-in geo rule still protects it
+        assert self.PLAIN not in env.bundle("all")

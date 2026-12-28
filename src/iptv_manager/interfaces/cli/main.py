@@ -66,6 +66,7 @@ from iptv_manager.domain.entities.channel import Channel
 from iptv_manager.domain.entities.epg_channel import EPGChannel
 from iptv_manager.domain.entities.epg_programme import EPGProgramme
 from iptv_manager.domain.entities.playlist import Playlist
+from iptv_manager.domain.entities.quarantine_exemptions import QuarantineExemptions
 from iptv_manager.domain.entities.stream_validation_result import StreamStatus
 from iptv_manager.domain.entities.validation_history import ValidationHistory
 from iptv_manager.infrastructure.parsers.m3u_parser import M3UParser
@@ -89,6 +90,10 @@ from iptv_manager.infrastructure.sources.channel_order_file import parse_channel
 from iptv_manager.infrastructure.sources.epg_sources_file import parse_epg_sources_file
 from iptv_manager.infrastructure.sources.local_file_source import LocalFilePlaylistSource
 from iptv_manager.infrastructure.sources.playlist_bundles_file import parse_playlist_bundles_file
+from iptv_manager.infrastructure.sources.quarantine_exempt_file import (
+    QuarantineExemptFileError,
+    parse_quarantine_exempt_file,
+)
 from iptv_manager.infrastructure.sources.remote_url_source import RemoteUrlPlaylistSource
 from iptv_manager.infrastructure.sources.sources_file import parse_sources_file
 from iptv_manager.infrastructure.validators.ffprobe_analyzer import FFprobeAnalyzer
@@ -528,8 +533,25 @@ def _load_history(settings: Settings) -> ValidationHistory:
         return ValidationHistory()
 
 
+def _load_exemptions(settings: Settings) -> QuarantineExemptions:
+    """data/quarantine_exempt.txt. A malformed file falls back to the
+    built-in rule (geo-tagged channels only) with a warning."""
+    path = settings.project_root / "data" / "quarantine_exempt.txt"
+    try:
+        return parse_quarantine_exempt_file(path)
+    except QuarantineExemptFileError as exc:
+        typer.echo(f"warning: ignoring {path}: {exc}", err=True)
+        return QuarantineExemptions()
+
+
 def _load_quarantined_urls(settings: Settings) -> set[str]:
-    return _load_history(settings).quarantined_urls(settings.quarantine_strikes)
+    history = _load_history(settings)
+    exemptions = _load_exemptions(settings)
+    return {
+        url
+        for url in history.quarantined_urls(settings.quarantine_strikes)
+        if not exemptions.matches(history.entries[url].name, url)
+    }
 
 
 def _update_quarantine(
@@ -548,6 +570,7 @@ def _update_quarantine(
         summary.results,
         now=datetime.now(UTC),
         policy=_quarantine_policy(settings),
+        exemptions=_load_exemptions(settings),
     )
     save_validation_history(update.history, settings.validation_history_path)
     if update.skipped_reason:

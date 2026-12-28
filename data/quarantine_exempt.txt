@@ -1,0 +1,15 @@
+# Channel yang TIDAK PERNAH dikeluarkan sebagai "offline", apa pun hasil pemeriksaan.
+#
+# Pemeriksaan dijalankan dari server GitHub di luar negeri. Sebagian penyedia memblokir
+# alamat server luar negeri, atau namanya hanya bisa ditemukan (DNS) dari dalam Indonesia.
+# Dari sana channel itu tampak mati padahal normal untuk Anda.
+#
+# Channel bertanda [Geo-blocked] di namanya SUDAH otomatis dikecualikan, tidak perlu ditulis di sini.
+#
+# Satu entri per baris:
+#   host:edge.metrotvnews.com     hostname persis
+#   host:*.dens.tv                dens.tv beserta semua subdomainnya
+#   name:Metro TV HD              nama channel persis (huruf besar/kecil diabaikan)
+#
+# Cara memastikan sebuah channel perlu dikecualikan: buka URL-nya dari HP atau PC di Indonesia.
+# Kalau bisa diputar di sana tetapi muncul di laporan "Offline Channels Removed", tambahkan di sini.

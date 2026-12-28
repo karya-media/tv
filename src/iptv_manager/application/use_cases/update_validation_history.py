@@ -21,6 +21,9 @@ The rules, in order of importance:
    network is far more likely to be at fault than every channel at
    once, so the run is ignored entirely.
 5. Channels that no longer exist in the sources are forgotten.
+6. Exempt channels (geo-tagged, or listed by the maintainer) are never
+   given a strike, and any record already held for one is dropped: from
+   the validator's foreign vantage point their failures prove nothing.
 """
 
 from __future__ import annotations
@@ -28,6 +31,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta
 
+from iptv_manager.domain.entities.quarantine_exemptions import QuarantineExemptions
 from iptv_manager.domain.entities.stream_validation_result import (
     StreamHealth,
     StreamValidationResult,
@@ -63,6 +67,7 @@ class UpdateValidationHistoryUseCase:
         *,
         now: datetime,
         policy: QuarantinePolicy,
+        exemptions: QuarantineExemptions | None = None,
     ) -> HistoryUpdate:
         if policy.strikes <= 0 or not results:
             return HistoryUpdate(history=history)
@@ -87,6 +92,10 @@ class UpdateValidationHistoryUseCase:
         for result in results:
             url = result.channel.url.raw
             entry = entries.get(url)
+
+            if exemptions is not None and exemptions.matches(result.channel.name, url):
+                entries.pop(url, None)
+                continue
 
             if result.health is StreamHealth.ACTIVE:
                 if entry is not None:
