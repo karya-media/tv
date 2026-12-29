@@ -7,6 +7,13 @@
    "name": "TVR Parlemen (720p) [Not 24/7]",
    "strikes": 3
   },
+  "http://103.180.240.141:8080/hls/main1/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Public 4K TV HD",
+   "strikes": 1
+  },
   "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun": {
    "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
    "last_status": "offline",
@@ -66,23 +73,9 @@
   "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Balikpapan TV",
-   "strikes": 1
-  },
-  "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Batam TV (480p) [Not 24/7]",
-   "strikes": 1
-  },
-  "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "Fajar TV (720p) [Not 24/7]",
-   "strikes": 3
+   "strikes": 2
   },
   "http://122.248.43.242:1935/JAWAPOSTVBALI/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -112,6 +105,13 @@
    "name": "Jawapos TV Semarang",
    "strikes": 3
   },
+  "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "JTV Kediri",
+   "strikes": 1
+  },
   "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-25T21:37:39.563487+00:00",
    "last_status": "offline",
@@ -129,9 +129,9 @@
   "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "JTV Malang",
-   "strikes": 1
+   "strikes": 2
   },
   "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -140,26 +140,12 @@
    "name": "JTV",
    "strikes": 3
   },
-  "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Kawanua TV",
-   "strikes": 1
-  },
   "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Padang TV (720p) [Not 24/7]",
    "strikes": 3
-  },
-  "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Riau TV (1080p) [Not 24/7]",
-   "strikes": 1
   },
   "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -175,19 +161,12 @@
    "name": "Simpang5 TV (360p) [Not 24/7]",
    "strikes": 3
   },
-  "http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "SMTV Sumedang",
-   "strikes": 1
-  },
   "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Sultra TV",
-   "strikes": 1
+   "strikes": 2
   },
   "http://124.109.47.101/hls/stream1.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -251,6 +230,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Golden Edge (1080p)",
    "strikes": 3
+  },
+  "http://15.204.246.24:8080/CHVHD/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "ChileVision (1080p)",
+   "strikes": 1
   },
   "http://151.236.247.171:8080/nova/index.m3u8": {
    "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
@@ -476,6 +462,13 @@
    "name": "CBC",
    "strikes": 3
   },
+  "http://186.33.57.100:8000/play/a25t/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "IVC Panregional (1080p)",
+   "strikes": 1
+  },
   "http://187.102.210.46/IPE/index.m3u8": {
    "first_failed_at": "2026-12-26T11:21:40.894442+00:00",
    "last_status": "offline",
@@ -530,20 +523,6 @@
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Trivu (1080p)",
-   "strikes": 3
-  },
-  "http://193.33.39.108:9000/play/a05r": {
-   "first_failed_at": "2026-12-25T16:07:12.749572+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-26T11:21:40.894442+00:00",
-   "name": "Viasat Nature (Hungary)",
-   "strikes": 3
-  },
-  "http://193.33.39.108:9007/play/a00p": {
-   "first_failed_at": "2026-12-25T16:07:12.749572+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-26T11:21:40.894442+00:00",
-   "name": "Viasat History (Hungary)",
    "strikes": 3
   },
   "http://195.184.91.188:8080/play/14/index.m3u8": {
@@ -714,6 +693,13 @@
    "name": "Jek TV (720p) [Not 24/7]",
    "strikes": 1
   },
+  "http://31.131.139.253:9002/novoros/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Novorossiya TV (1080p) [Geo-blocked]",
+   "strikes": 1
+  },
   "http://31.222.235.15/mosfilm/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -766,30 +752,23 @@
   "http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "CCTV 14",
-   "strikes": 2
+   "strikes": 3
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv15hd.m3u8?auth=testpub": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "CCTV 15",
-   "strikes": 2
+   "strikes": 3
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "CCTV 2",
-   "strikes": 2
-  },
-  "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub": {
-   "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "CETV-3",
-   "strikes": 2
+   "strikes": 3
   },
   "http://4.59.210.197:8815/udp/127.0.0.1:6002": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -825,6 +804,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "TNT (Russia) HD (1080p)",
    "strikes": 3
+  },
+  "http://45.166.93.156:9999/play/a0jo/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "UNE TV (1080p)",
+   "strikes": 1
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -931,12 +917,12 @@
    "name": "PANDA",
    "strikes": 3
   },
-  "http://50.7.120.34:8080/RTP_MEMORIA/index.m3u8": {
-   "first_failed_at": "2026-12-27T01:56:14.111422+00:00",
+  "http://50.7.120.34:8080/RTP_3/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-27T17:14:46.196759+00:00",
-   "name": "RTP_MEMORIA",
-   "strikes": 3
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "RTP_3",
+   "strikes": 1
   },
   "http://50.7.120.34:8080/SIC_CARAS/index.m3u8": {
    "first_failed_at": "2026-12-26T22:17:50.456114+00:00",
@@ -965,6 +951,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SIC_RADICAL",
    "strikes": 3
+  },
+  "http://50.7.120.34:8080/SPORTING_TV/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "SPORTING_TV",
+   "strikes": 1
   },
   "http://50.7.120.34:8080/SYFY/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -1007,13 +1000,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Tele Radio Sciacca (240p) [Not 24/7]",
    "strikes": 3
-  },
-  "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "HLDQ-DTV (406p) [Not 24/7]",
-   "strikes": 1
   },
   "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8": {
    "first_failed_at": "2026-12-26T22:17:50.456114+00:00",
@@ -1179,9 +1165,9 @@
   "http://85.11.189.178:8080/bTV/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "bTV (576p)",
-   "strikes": 1
+   "strikes": 2
   },
   "http://89.44.231.73:7000/eurosport": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -1316,13 +1302,6 @@
    "name": "Prime Canada TV (720p) [Not 24/7]",
    "strikes": 3
   },
-  "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Toronto 360 TV (720p) [Not 24/7]",
-   "strikes": 1
-  },
   "http://cdn3.veryfast.filegear-sg.me/live/cctv13/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "dns_error",
@@ -1365,13 +1344,6 @@
    "name": "Radio Shanson (720p) [Not 24/7]",
    "strikes": 3
   },
-  "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Malappuram Cable Vision (1080p)",
-   "strikes": 1
-  },
   "http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -1385,13 +1357,6 @@
    "last_strike_at": "2026-12-25T06:41:46.579226+00:00",
    "name": "Bailen TV (720p) [Not 24/7]",
    "strikes": 2
-  },
-  "http://dethich.pw/vtv5tn/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV5 Tay Nguyen HD (1080p)",
-   "strikes": 1
   },
   "http://edge.linknetott.swiftserve.com/channelgroup5/cg542production/ch262/03.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -1470,13 +1435,6 @@
    "name": "Nablus TV (720p) [Not 24/7]",
    "strikes": 3
   },
-  "http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "TV Opoja (720p) [Not 24/7]",
-   "strikes": 3
-  },
   "http://iptv.watchhd.to:5050/didi1909/8mMDqRPor23t/310091": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -1515,44 +1473,44 @@
   "http://livealone302.iqilu.com/iqilu/nkpd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Agricultural Science Channel (406p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livealone302.iqilu.com/iqilu/qlpd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Qilu Channel (1080p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livealone302.iqilu.com/iqilu/sepd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Children's Channel (406p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livealone302.iqilu.com/iqilu/shpd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Life Channel (1080p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livealone302.iqilu.com/iqilu/typd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livealone302.iqilu.com/iqilu/zypd.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Shandong TV Variety Channel (406p) [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/manifest.mpd": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -1981,6 +1939,13 @@
    "name": "Xi'an Silk Road Channel (404p) [Not 24/7]",
    "strikes": 3
   },
+  "http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "TV7 Benevento (288p) [Not 24/7]",
+   "strikes": 1
+  },
   "http://streamingcws20.com:1935/tmtv/videotmtv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -2002,26 +1967,33 @@
    "name": "Legislative Assembly TV Nunavut",
    "strikes": 3
   },
+  "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "TV Show Oruro (720p)",
+   "strikes": 1
+  },
   "http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "TV Sur Canal 9 (620p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "http://tvratu.my.id/nissa/index.mpd?id=204&type=dash": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "SCTV (Vidio)",
-   "strikes": 1
+   "strikes": 2
   },
   "http://tvratu.my.id/nissa/index.mpd?id=205&type=dash": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Indosiar (Vidio)",
-   "strikes": 1
+   "strikes": 2
   },
   "http://tvratu.my.id/nissa/index.mpd?id=782&type=dash": {
    "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
@@ -2107,6 +2079,13 @@
    "name": "Pingxiang TV News Channel (576p) [Not 24/7]",
    "strikes": 3
   },
+  "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Resurrection TV (720p)",
+   "strikes": 1
+  },
   "https://183.bozztv.com/giatv/giatv-opinionsurc/opinionsurc/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "dns_error",
@@ -2128,18 +2107,18 @@
    "name": "AbejalesTV (720p)",
    "strikes": 3
   },
+  "https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Adoram TV (720p) [Not 24/7]",
+   "strikes": 1
+  },
   "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8": {
    "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T09:14:47.498107+00:00",
    "name": "Bolivia Punto TV (1080p)",
-   "strikes": 3
-  },
-  "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "PI MEDIA TV (1080p)",
    "strikes": 3
   },
   "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8": {
@@ -2169,20 +2148,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Talkin Live Classics TV (480p)",
    "strikes": 3
-  },
-  "https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Video Mix TV (1080p)",
-   "strikes": 1
-  },
-  "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Lixdof TV (720p)",
-   "strikes": 1
   },
   "https://31u.duckdns.org/hls/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2338,27 +2303,6 @@
    "name": "Astro Blitar TV (720p)",
    "strikes": 3
   },
-  "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Banten TV",
-   "strikes": 1
-  },
-  "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/chunklist_w1429108522.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Bungo TV",
-   "strikes": 1
-  },
-  "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Bungo TV",
-   "strikes": 1
-  },
   "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -2379,20 +2323,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Tegar TV Lampung (480p)",
    "strikes": 3
-  },
-  "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/chunklist_w1267801285.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "TV Tabalong",
-   "strikes": 1
-  },
-  "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "TV Tabalong",
-   "strikes": 1
   },
   "https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2464,6 +2394,13 @@
    "name": "Lokale Omroep Zeewolde (720p)",
    "strikes": 3
   },
+  "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Canal 10 Durango (1080p)",
+   "strikes": 1
+  },
   "https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -2484,6 +2421,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Rial TV (720p)",
    "strikes": 3
+  },
+  "https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Giornale Radio TV (720p)",
+   "strikes": 1
   },
   "https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2516,9 +2460,9 @@
   "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "dlaCiebie.tv (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
@@ -2527,26 +2471,12 @@
    "name": "MBC Gyeongnam TV (1080p) [Not 24/7]",
    "strikes": 2
   },
-  "https://63b2dc7196c38.streamlock.net:1937/KAWANUATV/_definst_/myStream/chunklist_w552982770.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Kawanua TV",
-   "strikes": 1
-  },
-  "https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8": {
-   "first_failed_at": "2026-12-27T17:14:46.196759+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T07:10:54.138517+00:00",
-   "name": "CVN TV",
-   "strikes": 3
-  },
   "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2618,13 +2548,6 @@
    "name": "Ahasa TV (1080p)",
    "strikes": 3
   },
-  "https://akativi.siar.us/live/akativi.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "JAKTV (Vision +)",
-   "strikes": 1
-  },
   "https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "dns_error",
@@ -2677,30 +2600,30 @@
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Channel S (United Kingdom) (576p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Ananda TV (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "ATN Bangla UK (576p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Channel S (Bangladesh) (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2712,9 +2635,9 @@
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "My TV (Bangladesh) (480p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-25T06:41:46.579226+00:00",
@@ -2728,13 +2651,6 @@
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Lucas & Friends",
-   "strikes": 3
-  },
-  "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8": {
-   "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T17:35:19.796514+00:00",
-   "name": "Rupashi Bangla TV (720p)",
    "strikes": 3
   },
   "https://aprende-usea.streaming.media.azure.net/9317ea3f-03a0-4266-9292-ac97a0e41c4d/output-20230609-123537-manifest.ism/manifest(format=m3u8-cmaf).m3u8": {
@@ -2754,16 +2670,16 @@
   "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "La Exitosa TV Riberalta (720p)",
-   "strikes": 1
-  },
-  "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Radio Mega TV Amazonia (720p)",
    "strikes": 2
+  },
+  "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Hosanna TV (720p)",
+   "strikes": 1
   },
   "https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=19046": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2796,9 +2712,9 @@
   "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "WiseHumanTv (1080p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://avr.host247.net/live/emantv/playlist.m3u8": {
    "first_failed_at": "2026-12-26T11:21:40.894442+00:00",
@@ -2810,9 +2726,9 @@
   "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "RasoulallahTv (1080p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2971,9 +2887,9 @@
   "https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Guardian Talk Radio (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://cdn-th-vip.livestreaming.in.th/policetv/policetv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -2988,6 +2904,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Living Faith TV (540p)",
    "strikes": 3
+  },
+  "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "HGPTV (720p) [Not 24/7]",
+   "strikes": 1
   },
   "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -3016,6 +2939,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SANGAJI TV",
    "strikes": 3
+  },
+  "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Boas Novas (1080p)",
+   "strikes": 1
   },
   "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -3094,6 +3024,13 @@
    "name": "Canal Peniel (720p) [Not 24/7]",
    "strikes": 3
   },
+  "https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Naranja TV (720p)",
+   "strikes": 1
+  },
   "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
@@ -3104,9 +3041,9 @@
   "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Mindanow Network (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://cdn08jtedge.indihometv.com/dassdvr/130/curiosity/manifest_wuseetv.mpd": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -3304,6 +3241,13 @@
    "name": "Islandia (720p)",
    "strikes": 3
   },
+  "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Melody FM (720p) [Not 24/7]",
+   "strikes": 1
+  },
   "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -3345,13 +3289,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "8XM",
    "strikes": 3
-  },
-  "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Star TV (Mongolia) (1080p)",
-   "strikes": 1
   },
   "https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -3507,11 +3444,11 @@
    "name": "Villa Elisa Radio TV (1080p)",
    "strikes": 3
   },
-  "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Productiva TV (720p)",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "RCC TV (1080p) [Not 24/7]",
    "strikes": 1
   },
   "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion": {
@@ -3643,118 +3580,27 @@
   "https://dethich.pw/dongnai3/index.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Dong Nai TV 3 (720p)",
-   "strikes": 2
-  },
-  "https://dethich.pw/thvl1/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Vinh Long TV 1 (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/thvl3/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Vinh Long TV 3 (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/thvl4/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Vinh Long TV 4 (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv1/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV1 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv10/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV10 (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv3/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV3 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv4/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV4 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv5/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV5 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv5tnb/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV5 Tay Nam Bo HD (1080p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv6/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV6 (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv7/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV7 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv8/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV8 HD (720p)",
-   "strikes": 1
-  },
-  "https://dethich.pw/vtv9/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "VTV9 HD (720p)",
-   "strikes": 1
+   "strikes": 3
   },
   "https://dga1op10s1u3leo.52c26716e2e875.click/live/selcukbeinsports1/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
+   "last_status": "dns_error",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SELCUK FEED 1",
    "strikes": 3
   },
   "https://dga1op10s1u3leo.52c26716e2e875.click/live/selcukbeinsports3/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
+   "last_status": "dns_error",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SELCUK FEED 2",
    "strikes": 3
   },
   "https://dga1op10s1u3leo.52c26716e2e875.click/live/selcukbeinsports5/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
+   "last_status": "dns_error",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SELCUK FEED 3",
    "strikes": 3
@@ -3783,16 +3629,16 @@
   "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Sportitalia (1080p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Sportitalia Solocalcio",
-   "strikes": 1
+   "strikes": 2
   },
   "https://dl.nontony.uk/2024-spring/slime.s3/SOKUJA.ID-TSDTK.S3-01.720p.mp4": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4025,11 +3871,32 @@
    "name": "Isekai de Cheat Skill wo Te ni Shita Ore wa spesial episode",
    "strikes": 3
   },
-  "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Zonavision TV (720p) [Not 24/7]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Telesambre (504p)",
+   "strikes": 1
+  },
+  "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "ACTV (Belgium) (504p)",
+   "strikes": 1
+  },
+  "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "BX1 (504p)",
+   "strikes": 1
+  },
+  "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Bouke (504p)",
    "strikes": 1
   },
   "https://duoak7vltfob0.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_2/master.m3u8": {
@@ -4067,26 +3934,12 @@
    "name": "dTVi",
    "strikes": 3
   },
-  "https://e.siar.us/live/smtv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "SMTV",
-   "strikes": 1
-  },
   "https://e.siar.us/live/surabayatv.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SURABAYA TV",
    "strikes": 3
-  },
-  "https://e.siar.us/live/tvmu.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "TVMu",
-   "strikes": 1
   },
   "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4109,6 +3962,13 @@
    "name": "TransMedia (720p)",
    "strikes": 3
   },
+  "https://edge.enhdtv.com/8190/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "UMSA TVU LP (720p)",
+   "strikes": 1
+  },
   "https://edge.enhdtv.com/8192/index.m3u8": {
    "first_failed_at": "2026-12-27T17:14:46.196759+00:00",
    "last_status": "offline",
@@ -4123,19 +3983,19 @@
    "name": "Red America TV (1080p)",
    "strikes": 3
   },
+  "https://edge.enhdtv.com/sigloxxi/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Siglo XXI TV (720p)",
+   "strikes": 1
+  },
   "https://edge.enhdtv.com/vostv/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Vos TV (Bolivia) (1080p)",
-   "strikes": 1
-  },
-  "https://edge.essastream.com/telemilenio/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Santiago TV (720p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://edge.livestreaminggroup.info/ruta66tvlive/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4150,6 +4010,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Bir TV (720p)",
    "strikes": 3
+  },
+  "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Guneydogu TV (720p)",
+   "strikes": 1
   },
   "https://edge11.vedge.infomaniak.com/livecast/ik:impacttv-2/manifest.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4199,13 +4066,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Mario Pinto TV (720p) [Not 24/7]",
    "strikes": 3
-  },
-  "https://eu1.servers10.com:8081/8116/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Radio Carnaval TV (720p) [Not 24/7]",
-   "strikes": 1
   },
   "https://eu1.servers10.com:8081/8162/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4347,13 +4207,6 @@
    "name": "Al-Iman TV",
    "strikes": 3
   },
-  "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "CromTV (1080p) [Not 24/7]",
-   "strikes": 1
-  },
   "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -4361,18 +4214,18 @@
    "name": "Tour Spot TV (1280p) [Not 24/7]",
    "strikes": 3
   },
+  "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Lepanto TV (1080p)",
+   "strikes": 1
+  },
   "https://frikanalen.no/stream/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Frikanalen (720p)",
-   "strikes": 3
-  },
-  "https://fta.ektv.in/live/144/144_0.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "FashionTV (India) (576p)",
    "strikes": 3
   },
   "https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8": {
@@ -4438,6 +4291,13 @@
    "name": "Njata TV (576p) [Not 24/7]",
    "strikes": 3
   },
+  "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Dodoma TV (360p) [Not 24/7]",
+   "strikes": 1
+  },
   "https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -4455,9 +4315,9 @@
   "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "MERU TV (720p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4497,9 +4357,9 @@
   "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Capuchin TV",
-   "strikes": 1
+   "strikes": 2
   },
   "https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4676,6 +4536,34 @@
    "name": "Ogun State TV (576p)",
    "strikes": 3
   },
+  "https://hls.lauthaitv.cc/live/ain-ajman-auepro/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:45 29/12 Al Ain FC vs Ajman (NGƯỜI CAT) [hls]",
+   "strikes": 1
+  },
+  "https://hls.lauthaitv.cc/live/shar-nasr-uaepro/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "19:55 29/12 Al Sharjah vs Al Nasr Dubai (NGƯỜI SÓI) [hls]",
+   "strikes": 1
+  },
+  "https://hls.lauthaitv.cc/live/tala-cerami-egyprem/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:00 29/12 Tala'ea El Gaish vs Ceramica Cleopatra FC (NGƯỜI BẠC) [hls]",
+   "strikes": 1
+  },
+  "https://hls.lauthaitv.cc/live/talaba-mosul-irq/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:00 29/12 Al Talaba vs Mosul FC (NGƯỜI TRÂU) [hls]",
+   "strikes": 1
+  },
   "https://hls.lulzy.eu/vxmas_1080/index.m3u8": {
    "first_failed_at": "2026-12-27T09:14:22.891193+00:00",
    "last_status": "offline",
@@ -4742,9 +4630,9 @@
   "https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "CTN (Cambodia) (576p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4773,13 +4661,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Hegyvidek TV",
    "strikes": 3
-  },
-  "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Jambi TV",
-   "strikes": 1
   },
   "https://jawapostv.siar.us/jawapostv/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -4994,16 +4875,16 @@
   "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Kantipur TV",
-   "strikes": 1
+   "strikes": 2
   },
   "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Kantipur TV SD (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://kudos111.terranovax1.cfd/kuk4/usergendx0thc60skrdnnd.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5131,6 +5012,20 @@
    "name": "11 TV [Geo-blocked]",
    "strikes": 3
   },
+  "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "ABC Teleshow (720p)",
+   "strikes": 1
+  },
+  "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Canal 25 Ayacucho (720p)",
+   "strikes": 1
+  },
   "https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -5148,30 +5043,23 @@
   "https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Solar Television (720p)",
-   "strikes": 2
-  },
-  "https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8": {
-   "first_failed_at": "2026-12-27T17:14:46.196759+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T07:10:54.138517+00:00",
-   "name": "Universitaria TV (720p)",
    "strikes": 3
   },
-  "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
+  "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "ABTelevision (720p)",
-   "strikes": 2
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Telesystem TV (720p)",
+   "strikes": 1
   },
-  "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
+  "https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Amazonica TV (720p)",
-   "strikes": 2
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "TV Norte Chiclayo (720p)",
+   "strikes": 1
   },
   "https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5187,12 +5075,68 @@
    "name": "Arpegio TV (720p)",
    "strikes": 3
   },
+  "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Atlantis Radio TV (720p)",
+   "strikes": 1
+  },
   "https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Cajamarca TV (720p)",
    "strikes": 3
+  },
+  "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Eveo (720p) [Not 24/7]",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/hero/live.m3u8?hd=true": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Hero (720p) [Not 24/7]",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/jim/live.m3u8?hd=true": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Jim (720p)",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/liv/live.m3u8?hd=true": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Liv (720p)",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/mtv3/live.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "MTV3 (720p)",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/nelonen/live.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Nelonen (720p)",
+   "strikes": 1
+  },
+  "https://live-fi.tvkaista.net/sub/live.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "MTV Sub (720p)",
+   "strikes": 1
   },
   "https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5236,19 +5180,19 @@
    "name": "Canal 27 (1080p)",
    "strikes": 2
   },
+  "https://live.castmaxcloud.com/live/hstv.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "HSTV (720p)",
+   "strikes": 1
+  },
   "https://live.cineramatvbo.com/hls/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Cinerama Television (720p)",
    "strikes": 3
-  },
-  "https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "CLTV 36 (720p) [Not 24/7]",
-   "strikes": 1
   },
   "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5260,9 +5204,9 @@
   "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8": {
    "first_failed_at": "2026-12-26T11:21:40.894442+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-27T17:14:46.196759+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Moselle TV (720p) [Not 24/7]",
-   "strikes": 2
+   "strikes": 3
   },
   "https://live.ctbperth.net.au/hls/0/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5288,9 +5232,9 @@
   "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "El-Heddaf TV (1080p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5337,9 +5281,9 @@
   "https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Quarto Canale Flegreo (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://live.mariatvcdn.com/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5390,19 +5334,19 @@
    "name": "CC NET (1080p)",
    "strikes": 3
   },
+  "https://live.skystream.in/live/drishya5060/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Drishya TV (576p)",
+   "strikes": 1
+  },
   "https://live.skystream.in/live/krlatoday/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Kerala Today TV (1080p)",
-   "strikes": 1
-  },
-  "https://live.skystream.in/live/thanimatvtvm/index.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "Thanima (1080p)",
-   "strikes": 3
+   "strikes": 2
   },
   "https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5533,9 +5477,9 @@
   "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Canale 5 [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5547,9 +5491,9 @@
   "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "dns_error",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Italia 1 [Geo-blocked]",
-   "strikes": 2
+   "strikes": 3
   },
   "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5631,9 +5575,9 @@
   "https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "NCTV79 (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://livestream.tweedekamer.nl/live/tilanuskamer/73/prog_index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5768,6 +5712,13 @@
    "name": "SINPO TV",
    "strikes": 1
   },
+  "https://maximatv.net/hls/stream.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Maxima TV",
+   "strikes": 1
+  },
   "https://maxstream.malingtv.workers.dev/stream/0_1gshn4os.mpd": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -5817,6 +5768,13 @@
    "name": "Vida Nueva TV",
    "strikes": 3
   },
+  "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "HLCG-DTV",
+   "strikes": 1
+  },
   "https://media.neuquen.gov.ar/rtn/television/media.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -5841,9 +5799,9 @@
   "https://media.streambrothers.com:19360/8036/8036.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Maya TV",
-   "strikes": 1
+   "strikes": 2
   },
   "https://media.streambrothers.com:19360/8308/8308.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5879,13 +5837,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Television Comayagua Canal 40 (720p) [Not 24/7]",
    "strikes": 3
-  },
-  "https://mgstv.siar.us/live/mgstv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "MGSTV (360p) [Not 24/7]",
-   "strikes": 1
   },
   "https://mist01.homestream.fun/hls/interactivotv2/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -5942,6 +5893,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Canal Calima TV (720p)",
    "strikes": 3
+  },
+  "https://movil.ejeserver.com/live/nets.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Canal Nets (720p) [Not 24/7]",
+   "strikes": 1
   },
   "https://movil.ejeserver.com/live/tvrivera.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -6079,9 +6037,9 @@
   "https://netstreaming.eu/hd1.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Hunedoara 1 (480p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash": {
    "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
@@ -6391,138 +6349,75 @@
    "name": "WPLG 10.1 (720p)",
    "strikes": 3
   },
-  "https://pujatv.siar.us/live/pujatv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/5eb04532f30a477782ace455df89e4f5/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Puja TV Aceh (1080p) [Not 24/7]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "20:00 29/12 Al Arabi vs Al Hussein (LÝ LONG) [geo]",
    "strikes": 1
   },
-  "https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/6ad99dd4ef42483cb12fab1044b41111/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "18:35 03/01 QingDao Eagles vs Suzhou Dragons Kentier | Mickey [HD]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:00 29/12 Talaea El Gaish vs Ceramica Cleopatra (LÝ LẠNH LÙNG) [geo]",
    "strikes": 1
   },
-  "https://pzhgifbkllliv.vcdn.cloud/1798381480_hd/1798381480_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/928c24b98a054398babcbdf2f8bb5441/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "15:45 29/12 Melbourne Victory FC vs Wellington Phoenix | Tỵ [HD]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:45 29/12 Al-Ain FC vs Ajman (LÝ LẦY LỘI) [geo]",
    "strikes": 1
   },
-  "https://pzhgifbkllliv.vcdn.cloud/1798382829_hd/1798382829_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/99aa3b01d26d4210ba717eaaf267a940/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:00 29/12 Kheybar Khorramabad vs Esteghlal Tehran | Hấu [HD]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "19:55 29/12 Al Sharjah vs Al Nasr (LÝ LÈO) [geo]",
    "strikes": 1
   },
-  "https://pzhgifbkllliv.vcdn.cloud/1798382853_hd/1798382853_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/ed9b58e4da0f42fca782b29efeaaaa6a/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:45 29/12 Mes Shahr-e Babak vs Teraktor-Sazi | Trĩ [HD]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "22:25 29/12 Al-Wehda FC vs Jeddah SC (LÃM LÀNG) [geo]",
    "strikes": 1
   },
-  "https://pzhgifbkllliv.vcdn.cloud/1798382881_hd/1798382881_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
+  "https://pull1.digitalcdn.net/live/f6090b62821949ac87b0e18946e280db/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:55 29/12 Al-Sharjah vs Al Nasr Dubai | Tỵ [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798382913_hd/1798382913_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:55 29/12 Dubai United vs Khor Fakkan | Mason [HD]",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "23:00 29/12 Al Wehdat vs Al Jazeera (LÝ LÈO) [geo]",
    "strikes": 1
   },
   "https://pzhgifbkllliv.vcdn.cloud/1798382940_hd/1798382940_hd@720p.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "20:00 29/12 Âl Arabu Irbid vs Al Hussein | Súp [HD]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://pzhgifbkllliv.vcdn.cloud/1798383249_hd/1798383249_hd@720p.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "22:00 29/12 Wadi Degla vs Asyut | Tỵ [HD]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://pzhgifbkllliv.vcdn.cloud/1798383310_hd/1798383310_hd@720p.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "22:00 29/12 Al Talaba vs Al Mosul | Trĩ [HD]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://pzhgifbkllliv.vcdn.cloud/1798383384_hd/1798383384_hd@720p.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "22:45 29/12 Al Ain vs Ajman Club | Mason [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383568_hd/1798383568_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "15:30 29/12 Sydney Kings vs Melbourne United | Vịt [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383602_hd/1798383602_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "17:00 29/12 Anyang Jung Kwan Jang Red Boosters vs Changwon LG Sakers | Nem [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383630_hd/1798383630_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "18:35 29/12 Suzhou Dragons Kentier vs Xinjiang Flying Tigers | Mickey [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383662_hd/1798383662_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "18:35 29/12 Shenzhen Leopards vs Ningbo Rockets | Cú [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383710_hd/1798383710_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:10 29/12 Macau Hou Chon vs KCC Egis | Cận [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383893_hd/1798383893_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "17:00 29/12 GS Caltex Nữ vs Hungkuk Nữ | Trĩ [HD]",
-   "strikes": 1
-  },
-  "https://pzhgifbkllliv.vcdn.cloud/1798383941_hd/1798383941_hd@720p.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "19:40 29/12 Giải vô địch phi tiêu thế giới PDC 2027 vs PDC 2027 | Nem [HD]",
-   "strikes": 1
-  },
-  "https://radioaalsmeer.nl:4443/live/tv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Radio Aalsmeer TV (720p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://radiomaria.inovanex.stream/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -6601,6 +6496,13 @@
    "name": "DAZN 5",
    "strikes": 3
   },
+  "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Nouvelle Caledonie 1ere (1080p)",
+   "strikes": 1
+  },
   "https://raw.githubusercontent.com/vannyruru-ui/Antv/refs/heads/main/Antv.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -6632,23 +6534,23 @@
   "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Bruno Masi TV (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Caritas TV (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Dismar Radio TV (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -6663,6 +6565,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "MiTV (720p)",
    "strikes": 3
+  },
+  "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Republica TV (720p)",
+   "strikes": 1
   },
   "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -6797,12 +6706,12 @@
    "name": "REAL MADRID TV",
    "strikes": 3
   },
-  "https://rodjatv.com/rodjatv/live.m3u8": {
-   "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
+  "https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Rodja.tv",
-   "strikes": 2
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "TVS Television Network (480p)",
+   "strikes": 1
   },
   "https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8": {
    "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
@@ -6830,13 +6739,6 @@
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "ArubaTV +",
-   "strikes": 3
-  },
-  "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8": {
-   "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-25T06:41:46.579226+00:00",
-   "name": "Balchi TV (1080p)",
    "strikes": 3
   },
   "https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8": {
@@ -6888,19 +6790,19 @@
    "name": "OK Weinstrasse Neustadt (432p) [Geo-blocked]",
    "strikes": 3
   },
-  "https://s1.cystream.net/live/faros2/playlist.m3u8": {
-   "first_failed_at": "2026-12-27T17:14:46.196759+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-27T17:14:46.196759+00:00",
-   "name": "Faros TV2 (480p) [Geo-blocked]",
-   "strikes": 1
-  },
   "https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Diaspora TV",
    "strikes": 3
+  },
+  "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Kora TV",
+   "strikes": 1
   },
   "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8": {
    "first_failed_at": "2026-12-27T09:14:22.891193+00:00",
@@ -6916,12 +6818,26 @@
    "name": "El Sonorense (1080p) [Not 24/7]",
    "strikes": 3
   },
+  "https://s5.mexside.net:1936/medios/medios/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "California Medios TV (720p)",
+   "strikes": 1
+  },
   "https://saktitv.siar.us/saktitv/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Sakti TV",
    "strikes": 3
+  },
+  "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "FashionTV (India) (576p)",
+   "strikes": 1
   },
   "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8": {
    "first_failed_at": "2026-12-27T22:42:39.521012+00:00",
@@ -6958,54 +6874,12 @@
    "name": "Savane TV",
    "strikes": 3
   },
-  "https://sckita.my.id/kita/max/stream.mpd?id=0_7vx2webw&type=dash": {
-   "first_failed_at": "2026-12-24T09:14:47.498107+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T23:20:04.848362+00:00",
-   "name": "Cinemax IND",
-   "strikes": 3
-  },
-  "https://sckita.my.id/kita/max/stream.mpd?id=0_k7eh4erk&type=dash": {
-   "first_failed_at": "2026-12-24T09:14:47.498107+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T23:20:04.848362+00:00",
-   "name": "HBO HITS IND",
-   "strikes": 3
-  },
-  "https://sckita.my.id/kita/max/stream.mpd?id=0_qqui53si&type=dash": {
-   "first_failed_at": "2026-12-24T09:14:47.498107+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T23:20:04.848362+00:00",
-   "name": "HBO FAMILU IND",
-   "strikes": 3
-  },
-  "https://sckita.my.id/kita/max/stream.mpd?id=0_s6bo567h&type=dash": {
-   "first_failed_at": "2026-12-24T09:14:47.498107+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T23:20:04.848362+00:00",
-   "name": "HBO Signature IND",
-   "strikes": 3
-  },
-  "https://sckita.my.id/kita/max/stream.mpd?id=0_xgdr0qbd&type=dash": {
-   "first_failed_at": "2026-12-24T09:14:47.498107+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-24T23:20:04.848362+00:00",
-   "name": "HBO IND",
-   "strikes": 3
-  },
   "https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "ISA TV (1080p)",
-   "strikes": 2
-  },
-  "https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Radio UNIACC (720p)",
-   "strikes": 1
+   "strikes": 3
   },
   "https://secure3.todostreaming.es/live/imastv-livestream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7013,6 +6887,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Imas TV Ciudad Real (1080p) [Not 24/7]",
    "strikes": 3
+  },
+  "https://secure5.todostreaming.es/live/division-alm.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Canal Donana (720p) [Not 24/7]",
+   "strikes": 1
   },
   "https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7023,10 +6904,10 @@
   },
   "https://selaparangtv.siar.us/live/selaparangtv.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_status": "dns_error",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Selaparang TV (720p) [Not 24/7]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://sirius.greenhosting.ru/PingvinRu/video.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7034,20 +6915,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Pingviins (720p)",
    "strikes": 3
-  },
-  "https://soportedvb.click:3413/live/televerlive.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Telever (1080p) [Not 24/7]",
-   "strikes": 1
-  },
-  "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Sriwijaya TV (720p) [Not 24/7]",
-   "strikes": 1
   },
   "https://srv.panelcast.net/dorian/dorian/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7301,6 +7168,20 @@
    "name": "Asia TV (720p)",
    "strikes": 3
   },
+  "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Champion TV",
+   "strikes": 1
+  },
+  "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Espoir TV (720p)",
+   "strikes": 1
+  },
   "https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -7315,19 +7196,19 @@
    "name": "Le Monde en 24h",
    "strikes": 3
   },
-  "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "RL PRO TV (480p)",
-   "strikes": 1
-  },
   "https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8": {
    "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-25T06:41:46.579226+00:00",
    "name": "HLKU-DTV (360p) [Not 24/7]",
    "strikes": 2
+  },
+  "https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Globo TV (Honduras) (1080p)",
+   "strikes": 1
   },
   "https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7343,6 +7224,13 @@
    "name": "Canal Cvision (720p) [Not 24/7]",
    "strikes": 3
   },
+  "https://stream.farra.com.py/live/farra_low.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Farra Play (576p)",
+   "strikes": 1
+  },
   "https://stream.hc2tv.bj/2/live/stream.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "dns_error",
@@ -7356,13 +7244,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "TR24 Television (720p)",
    "strikes": 3
-  },
-  "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Jogja TV",
-   "strikes": 1
   },
   "https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7441,6 +7322,13 @@
    "name": "ME24 Tamil (720p)",
    "strikes": 3
   },
+  "https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Canal TRV (576p)",
+   "strikes": 1
+  },
   "https://stream.ottlive.co.in/9plusnews/index.m3u8": {
    "first_failed_at": "2026-12-23T19:23:30.343975+00:00",
    "last_status": "offline",
@@ -7454,13 +7342,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "KBC News (1080p)",
    "strikes": 3
-  },
-  "https://stream.ottlive.co.in/tv7national/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "TV7 National (1080p)",
-   "strikes": 1
   },
   "https://stream.radiojar.com/rrqf78p3bnzuv.mp3?1729556952": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7489,6 +7370,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "CNM TV (720p) [Not 24/7]",
    "strikes": 3
+  },
+  "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "SenJeunes TV (480p) [Not 24/7]",
+   "strikes": 1
   },
   "https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7553,12 +7441,12 @@
    "name": "Kanal D2 (1080i)",
    "strikes": 3
   },
-  "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8": {
-   "first_failed_at": "2026-12-26T17:58:44.232274+00:00",
+  "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-27T01:56:14.111422+00:00",
-   "name": "NACTV",
-   "strikes": 3
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Radio Romania Antena Satelor (720p) [Not 24/7]",
+   "strikes": 1
   },
   "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7581,19 +7469,19 @@
    "name": "TUDN (Mexico) (1080p)",
    "strikes": 3
   },
+  "https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "AM Canal",
+   "strikes": 1
+  },
   "https://streaming.grupocsanetwork.com:19360/canal15/canal15.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "dns_error",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "El 15 TV (720p) [Not 24/7]",
    "strikes": 3
-  },
-  "https://streaming.hostpannel.lat/hls/video_156/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Onza TV (1080p)",
-   "strikes": 1
   },
   "https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7616,6 +7504,13 @@
    "name": "TV Gideoes (1080p) [Not 24/7]",
    "strikes": 3
   },
+  "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Teleguarico (1280p)",
+   "strikes": 1
+  },
   "https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -7637,19 +7532,33 @@
    "name": "GlobalTV (480p) [Not 24/7]",
    "strikes": 3
   },
-  "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8": {
-   "first_failed_at": "2026-12-27T22:42:39.521012+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "KandelaTV (480p)",
-   "strikes": 3
-  },
   "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8": {
    "first_failed_at": "2026-12-24T17:35:19.796514+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-25T06:41:46.579226+00:00",
    "name": "Lara en Redes",
    "strikes": 2
+  },
+  "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Claro Vision TV (720p) [Not 24/7]",
+   "strikes": 1
+  },
+  "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Cibaena TV (720p)",
+   "strikes": 1
+  },
+  "https://streamunoapp.com:3960/live/claroteledomlive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Claro Television Dominicana (360p)",
+   "strikes": 1
   },
   "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7668,9 +7577,9 @@
   "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Asharq Radio (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7787,23 +7696,16 @@
   "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Union TV (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "AGR FM TV (720p)",
-   "strikes": 2
-  },
-  "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Venus Media (1080p)",
-   "strikes": 1
+   "strikes": 3
   },
   "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7847,6 +7749,13 @@
    "name": "Radio Rancagua FM (720p)",
    "strikes": 3
   },
+  "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Imperial TV (720p)",
+   "strikes": 1
+  },
   "https://tv.city.bg/play/tshls/citytv/index.m3u8": {
    "first_failed_at": "2026-12-25T21:37:39.563487+00:00",
    "last_status": "offline",
@@ -7864,9 +7773,9 @@
   "https://tv.miasonovision.ec/sonovision/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Sonovision (614p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://tv.radiohosting.online:1936/TV344/TV344/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -7882,19 +7791,19 @@
    "name": "Sion TV (1080p)",
    "strikes": 3
   },
+  "https://tv.telselec.cl:3376/live/nublefmlive.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Radio Nuble (720p)",
+   "strikes": 1
+  },
   "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "JBN TV (1080p)",
-   "strikes": 1
-  },
-  "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "JEMR TV (1080p) [Geo-blocked]",
-   "strikes": 1
+   "strikes": 2
   },
   "https://tv.webmedialive.com/unciontv/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8025,22 +7934,15 @@
   "https://tvsen6.aynaott.com/golfchannel/index.m3u8": {
    "first_failed_at": "2026-12-28T07:10:54.138517+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Golf Channel (United States) (576p)",
-   "strikes": 2
+   "strikes": 3
   },
   "https://tvsen6.aynaott.com/msnbc/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "MS NOW (432p)",
-   "strikes": 3
-  },
-  "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8": {
-   "first_failed_at": "2026-12-27T22:42:39.521012+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "Telebolivar (720p)",
    "strikes": 3
   },
   "https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8": {
@@ -8057,13 +7959,6 @@
    "name": "Caras TV (1080p)",
    "strikes": 3
   },
-  "https://uzivo.rtrs.tv/tv/live/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "RTRS TV (576p) [Not 24/7]",
-   "strikes": 1
-  },
   "https://v1.tustreaming.cl/aysentv/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -8077,13 +7972,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Atacama TV",
    "strikes": 3
-  },
-  "https://v2.tustreaming.cl/fmplus/index.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "FM Plus TV (720p)",
-   "strikes": 1
   },
   "https://v3.siar.us/humabetangtv/live/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8123,8 +8011,15 @@
   "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "TRT (Venezuela) (410p) [Not 24/7]",
+   "strikes": 2
+  },
+  "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Somos TV (720p) [Not 24/7]",
    "strikes": 1
   },
   "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8": {
@@ -8151,9 +8046,9 @@
   "https://vdo.plathong.net/live8794/live8794/playlist.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Baan Baan TV 73",
-   "strikes": 1
+   "strikes": 2
   },
   "https://vdo.ssl-stream.com:3412/stream/play.m3u8": {
    "first_failed_at": "2026-12-27T09:14:22.891193+00:00",
@@ -8218,12 +8113,26 @@
    "name": "Nande Portetepe TV",
    "strikes": 3
   },
+  "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Oasis TV (Paraguay) (720p)",
+   "strikes": 1
+  },
   "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "RB TV (1080p)",
    "strikes": 3
+  },
+  "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "TV Canindeyu (1080p)",
+   "strikes": 1
   },
   "https://video.ipstream.cl:3459/hybrid/play.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8239,6 +8148,20 @@
    "name": "Aviva TV (288p) [Not 24/7]",
    "strikes": 3
   },
+  "https://video.telemotril.com/telemotril-channel-1/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Telemotril (1080p)",
+   "strikes": 1
+  },
+  "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Alcance FM PLAY TV",
+   "strikes": 1
+  },
   "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
    "last_status": "offline",
@@ -8252,6 +8175,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "SQCS Canal 4 (1080p)",
    "strikes": 3
+  },
+  "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Metropolitana del Cuzco (768p)",
+   "strikes": 1
   },
   "https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8273,6 +8203,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Little Guyana TV (1080p)",
    "strikes": 3
+  },
+  "https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "WELU 8.1 (480p) [Not 24/7]",
+   "strikes": 1
   },
   "https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8340,8 +8277,15 @@
   "https://video2.lhdserver.es/canal9cosespu/live.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Canal 9 Cosespu",
+   "strikes": 2
+  },
+  "https://video2.lhdserver.es/despiertatv/live.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Despierta TV (1080p) [Not 24/7]",
    "strikes": 1
   },
   "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8": {
@@ -8372,12 +8316,12 @@
    "name": "Canal 4 Tenerife",
    "strikes": 3
   },
-  "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8": {
-   "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
+  "https://videostream.chileservidores.com:8081/chiloe1/index.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
-   "name": "Canal 5 TV Chepes",
-   "strikes": 3
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Radio Chiloe (720p)",
+   "strikes": 1
   },
   "https://vidsemar.pages.dev/terraluna2/8237.mpd": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8417,9 +8361,9 @@
   "https://vmttv.dpdns.org/tv360?id=175": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "ON Phim Viet (1080p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://vmttv.dpdns.org/tv360?id=davinci-hd": {
    "first_failed_at": "2026-12-25T16:07:12.749572+00:00",
@@ -8427,6 +8371,13 @@
    "last_strike_at": "2026-12-26T11:21:40.894442+00:00",
    "name": "Da Vinci Asia Vietnam (1080p)",
    "strikes": 3
+  },
+  "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "ON Golf (1080p)",
+   "strikes": 1
   },
   "https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8459,9 +8410,9 @@
   "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8": {
    "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
    "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
    "name": "Canal 13 Chiquimula (720p)",
-   "strikes": 1
+   "strikes": 2
   },
   "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8518,13 +8469,6 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Netalkole TV (720p) [Not 24/7]",
    "strikes": 3
-  },
-  "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8": {
-   "first_failed_at": "2026-12-28T19:28:51.887392+00:00",
-   "last_status": "offline",
-   "last_strike_at": "2026-12-28T19:28:51.887392+00:00",
-   "name": "ACI Sport TV SD (1080p)",
-   "strikes": 1
   },
   "https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
@@ -8602,6 +8546,13 @@
    "last_strike_at": "2026-12-24T00:47:59.934751+00:00",
    "name": "Ada TV",
    "strikes": 3
+  },
+  "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8": {
+   "first_failed_at": "2026-12-29T03:18:08.027804+00:00",
+   "last_status": "offline",
+   "last_strike_at": "2026-12-29T03:18:08.027804+00:00",
+   "name": "Zainabia Channel",
+   "strikes": 1
   },
   "https://zfmzoetermeer.nl/live/master.m3u8": {
    "first_failed_at": "2026-12-23T12:36:59.492560+00:00",
