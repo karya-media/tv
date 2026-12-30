@@ -1,6 +1,4 @@
 ﻿#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-#EXTINF:-1 tvg-id="DhammaTV.id"tvg-logo="https://iili.io/JbtnPvR.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Dhamma TV
-https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/ktYodsw.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jupnas Gizi (MBG TV)
 https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTVKediri.id"tvg-logo="https://wiki.edunitas.com/_sepakbola/_baca_image.php?td=21&kodegb=200px-Kilisuci_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Kilisuci TV Kediri
@@ -35,8 +33,6 @@ https://5bf7b725107e5.streamlock.net/mqtv/mqtv/chunklist_w1120365025.m3u8
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
 #EXTINF:-1 tvg-id="BantenTV.id"tvg-logo="https://iili.io/JbtnwkQ.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Banten TV
 https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
-#EXTINF:-1 tvg-id="Garuda.TV.id"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmNB9OGzinChxmzFzLV0VlS6qsNMtGsO5hTGVYjn4Sf_zB2M6UF8neicI&s=10"group-title="Indonesia;Lainnya":http-referrer="":http-user-agent="",Garuda TV
-https://hgmtv.com:19360/garudatvlivestreaming/1080p.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/hk4Z8wi.jpeg"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",INDOSIAR
 https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #EXTINF:-1 tvg-id=""tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='9358838'&EntityType='Item'&EntityId='556877'&Width=264&Height=250"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",KARTUN ANAK: TG Junior
@@ -55,18 +51,6 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/751a0982779f4edd904205eb351e220d/in
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://d84q7nw4qf3j3.cloudfront.net/out/v1/45c0752c6b6b4397b80243ac9fed96fd/index.mpd
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 1
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757575&extension=ts&play_token=mQrh4fFom7
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 10
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757584&extension=ts&play_token=CoEcrMgOai
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 2
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757576&extension=ts&play_token=IVAtEIN9zO
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 3
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757577&extension=ts&play_token=GZMXGUfy2Z
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 4
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757578&extension=ts&play_token=vEd6MoAXmo
-#EXTINF:-1 tvg-id=""tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/PL OD HBO MAX/OD HBO MAX.png"group-title="Indonesia;Olahraga":http-referrer="":http-user-agent="",HBOMAX PREMIERE 5
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1757579&extension=ts&play_token=YNUFVcWvqn
 #EXTINF:-1 tvg-id=""tvg-logo="https://github.com/Qingtvnew/test/raw/main/hits.png"group-title="Indonesia;Olahraga":http-referrer="https://www.visionplus.id/":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0",HITS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -122,8 +106,6 @@ http://gpxm88.top/BiGXCLD-2025-MAIO/xgAAA7R3FDxVP/354116.ts
 http://opplextv.cyou:8080/nasir6160/nasir/350997
 #EXTINF:-1 tvg-id="Bali.TV.id"tvg-logo="https://static.mncnow.id/images/channel/cda6a457/7e41_r32.jpg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Bali TV
 https://d2tjypxxy769fn.cloudfront.net/out/v1/44a2d1ab71a740babb233cf14832c59d/index.mpd
-#EXTINF:-1 tvg-id="TimorTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/Logo_Timor_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Timor TV
-http://122.248.43.242:1935/TIMORTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="MTATV.id"tvg-logo="https://iili.io/Jbtnakl.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",TATV
 https://tatv.siar.us/tatv/live.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="MTATV.id"tvg-logo="https://i.imgur.com/1f0EC7t.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",TATV (720p) [Not 24/7]
@@ -132,34 +114,19 @@ https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 #EXTINF:-1 tvg-id="AhsanTV.id"tvg-logo="https://i.imgur.com/dZdUbYd.png"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 tvg-id="AhsanTV.id"tvg-logo="non"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Ahsan TV (Alt 2)
-https://flv.intechmedia.net/live/ch4.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="non"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Al-Iman TV
-https://flv.intechmedia.net/live/ch9.m3u8
 #EXTINF:-1 tvg-id="AshillTV.id"tvg-logo="https://raw.githubusercontent.com/whs4030/Logo/refs/heads/main/AshiilTV.png"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",AshillTV
 https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8
 #EXTINF:-1 tvg-id="DMITV.id"tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",DMI TV (576i)
 https://tvstreamcast.com/tawaftv.m3u8
-#EXTINF:-1 tvg-id="IAmChannel.id"tvg-logo="https://i.imgur.com/Gg6OcGT.png"group-title="Indonesia;Lokal;Agama":http-referrer="https://iamchannel.org/":http-user-agent="",I Am Channel
-#EXTVLCOPT:http-referrer=https://iamchannel.org/
-https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
-#EXTINF:-1 tvg-id="IzzahTV.id"tvg-logo="https://i.imgur.com/my7aqLc.png"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Izzah TV
-https://streaming.radiosalamjambi.com/izzahtv.m3u8
-#EXTINF:-1 tvg-id="MadaniTV.id"tvg-logo="https://i.imgur.com/8aonQ0v.png"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Madani TV
-https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="non"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Madinah Live (Saudi Arabia)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sunna-tv/4c4285a859e7a6e9772b0c82a8095dc9/index.mpd
 #EXTINF:-1 tvg-id="Makkah.TV.id"tvg-logo="non"group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",Makkah Live (Saudi Arabia)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-quran-tv/5ade268066b7ec605d753d973d37e0e5/index.mpd
-#EXTINF:-1 tvg-id="TV10.id"tvg-logo=""group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",TV 10
-https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV9.id"tvg-logo=""group-title="Indonesia;Lokal;Agama":http-referrer="":http-user-agent="",TV9
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://static.mncnow.id/images/channel/9e658daa/252e_r32.jpg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1",JTV
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://atemecdnbalancer-voe.sysln.id/live/eds/JTV/mpd/JTV.mpd
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV
-http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="DhohoTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/id/8/86/DhohoTV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36",Dhoho TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://dhohotv.siar.us/dhohotv/live/playlist.m3u8?checkedby:iptvcat.com
@@ -173,14 +140,6 @@ https://banjartv.siar.us/banjartv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTabalong.id"tvg-logo="https://tvtabalong.com/wp-content/uploads/2022/03/logo-tv-tabalong.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36",TV Tabalong
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
-#EXTINF:-1 tvg-id="BalikpapanTV.id"tvg-logo="https://i.imgur.com/P3whqna.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Balikpapan TV
-http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="FajarTV.id"tvg-logo="https://i.imgur.com/mkuXxRK.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Fajar TV (720p) [Not 24/7]
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="PadangTV.id"tvg-logo="https://i.imgur.com/EL2BfxY.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Padang TV (720p) [Not 24/7]
-http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="BatamTV.id"tvg-logo="https://i.imgur.com/lo7YXnW.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Batam TV (480p) [Not 24/7]
-http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JambiTV.id"tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-id="BungoTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f1/Bungo_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Bungo TV
@@ -199,8 +158,6 @@ https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/in
 https://wahyu1ptv.pages.dev/RodjaTV-HD.m3u8
 #EXTINF:-1 tvg-id="WesalTV.id"tvg-logo="https://raw.githubusercontent.com/whs4030/Logo/refs/heads/main/Wesal_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",WesalTV
 https://wahyu1ptv.pages.dev/WesalTV-HD.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo=""group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Insan TV
-https://flv.intechmedia.net/live/ch1.m3u8?chcat=FTA&md5=Ao7_KPpGl1MEiZCDSkEaSg&expires=1751171808
 #EXTINF:-1 tvg-id="AlBahjahTV.id"tvg-logo="https://i.imgur.com/52dlDZk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
 #EXTINF:-1 tvg-id="NabawiTV.id"tvg-logo="https://i.imgur.com/O8WONFB.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Nabawi TV
@@ -291,21 +248,9 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id"tvg-logo="https://i.imgur.com/iYTimXh.png"group-title="Indonesia;Lokal":http-referrer="https://live.efarinatv.net/":http-user-agent="",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/cOI1Gcv.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jagantara TV
-https://flv.intechmedia.net/live/ch119.m3u8
-#EXTINF:-1 tvg-id="JawaPosTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jawa Pos TV Jakarta
-http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JekTV.id"tvg-logo="https://i.imgur.com/wh75d1f.png"group-title="Indonesia;Lokal":http-referrer="http://jektv.co.id/livestreaming/":http-user-agent="",Jek TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Kediri
-http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Madiun
-http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Malang
-http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Kawanua TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaTV.id"tvg-logo="https://i.imgur.com/xkCrfHz.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Magna TV
@@ -316,15 +261,11 @@ https://mgstv.siar.us/live/mgstv.m3u8
 #EXTINF:-1 tvg-id="PKTV.id"tvg-logo="https://i.imgur.com/mldv8Sf.png"group-title="Indonesia;Lokal":http-referrer="https://pktvkaltim.com/acara/live-content/?noamp=mobile":http-user-agent="",PKTV
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PONTV.id"tvg-logo="https://i.imgur.com/P5erWzm.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",PONTV
-http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PujaTVAceh.id"tvg-logo="https://i.imgur.com/0TqABCL.png"group-title="Indonesia;Lokal":http-referrer="https://www.pujatvaceh.com/":http-user-agent="",Puja TV Aceh (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
 https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="RadarTasikmalayaTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Radar Tasikmalaya TV (720p) [Not 24/7]
 https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SampitTV.id"tvg-logo="https://i.imgur.com/8cFJa8G.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Sampit TV (720p) [Not 24/7]
-https://sampit-tv.siar.us/live/sampit-tv.m3u8
 #EXTINF:-1 tvg-id="SangajiTV.id"tvg-logo="https://i.imgur.com/4rTNT8F.png"group-title="Indonesia;Lokal":http-referrer="https://sangajitv.co.id/":http-user-agent="",Sangaji TV (Alt 2)
 #EXTVLCOPT:http-referrer=https://sangajitv.co.id/
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
@@ -352,8 +293,6 @@ https://malang.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png"group-title="Indonesia;Lokal":http-referrer="https://parahyangan.staratv.id/":http-user-agent="",Stara TV Parahyangan
 #EXTVLCOPT:http-referrer=https://parahyangan.staratv.id/
 https://parahyangan.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="STV.id"tvg-logo="https://i.imgur.com/EIrXgT8.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",STV (720p) [Not 24/7]
-http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/JVZdVBa.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Tribunnews.Com
 https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
 #EXTINF:-1 tvg-id="UGTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/UGTV_Indonesia.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",UGTV
@@ -370,21 +309,9 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id"tvg-logo="https://i.imgur.com/iYTimXh.png"group-title="Indonesia;Lokal":http-referrer="https://live.efarinatv.net/":http-user-agent="",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/cOI1Gcv.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jagantara TV
-https://flv.intechmedia.net/live/ch119.m3u8
-#EXTINF:-1 tvg-id="JawaPosTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Jawa Pos TV Jakarta
-http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JekTV.id"tvg-logo="https://i.imgur.com/wh75d1f.png"group-title="Indonesia;Lokal":http-referrer="http://jektv.co.id/livestreaming/":http-user-agent="",Jek TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Kediri
-http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Madiun
-http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id"tvg-logo="https://i.imgur.com/mIDWIQk.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",JTV Malang
-http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Kawanua TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaTV.id"tvg-logo="https://i.imgur.com/xkCrfHz.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Magna TV
@@ -395,15 +322,11 @@ https://mgstv.siar.us/live/mgstv.m3u8
 #EXTINF:-1 tvg-id="PKTV.id"tvg-logo="https://i.imgur.com/mldv8Sf.png"group-title="Indonesia;Lokal":http-referrer="https://pktvkaltim.com/acara/live-content/?noamp=mobile":http-user-agent="",PKTV
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PONTV.id"tvg-logo="https://i.imgur.com/P5erWzm.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",PONTV
-http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PujaTVAceh.id"tvg-logo="https://i.imgur.com/0TqABCL.png"group-title="Indonesia;Lokal":http-referrer="https://www.pujatvaceh.com/":http-user-agent="",Puja TV Aceh (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
 https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="RadarTasikmalayaTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Radar Tasikmalaya TV (720p) [Not 24/7]
 https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SampitTV.id"tvg-logo="https://i.imgur.com/8cFJa8G.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Sampit TV (720p) [Not 24/7]
-https://sampit-tv.siar.us/live/sampit-tv.m3u8
 #EXTINF:-1 tvg-id="SangajiTV.id"tvg-logo="https://i.imgur.com/4rTNT8F.png"group-title="Indonesia;Lokal":http-referrer="https://sangajitv.co.id/":http-user-agent="",Sangaji TV (Alt 2)
 #EXTVLCOPT:http-referrer=https://sangajitv.co.id/
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
@@ -431,8 +354,6 @@ https://malang.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png"group-title="Indonesia;Lokal":http-referrer="https://parahyangan.staratv.id/":http-user-agent="",Stara TV Parahyangan
 #EXTVLCOPT:http-referrer=https://parahyangan.staratv.id/
 https://parahyangan.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="STV.id"tvg-logo="https://i.imgur.com/EIrXgT8.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",STV (720p) [Not 24/7]
-http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/JVZdVBa.jpeg"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",Tribunnews.Com
 https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
 #EXTINF:-1 tvg-id="UGTV.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/UGTV_Indonesia.png"group-title="Indonesia;Lokal":http-referrer="":http-user-agent="",UGTV
