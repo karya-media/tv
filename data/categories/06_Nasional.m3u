@@ -61,8 +61,6 @@ https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
 #EXTINF:-1 tvg-id="MDTV.id"tvg-logo="https://i.imgur.com/N19eGsM.jpeg"group-title="Indonesia;Indonesia":http-referrer="":http-user-agent="",MDTV
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
-#EXTINF:-1 tvg-id="MDTV.id"tvg-logo="https://i.imgur.com/oaBCedP.jpeg"group-title="Indonesia;Indonesia":http-referrer="":http-user-agent="",MDTV
-http://202.150.161.212:5000/live/channel31/playlist.m3u8
 #EXTINF:-1 tvg-id="Nusantara.TV.id"tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nusantaratv.png"group-title="Indonesia;Indonesia":http-referrer="":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",Nusantara TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
@@ -70,12 +68,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DAAI.TV.id"tvg-logo="https://i.imgur.com/YC7JCHo.png"group-title="Indonesia;Religious":http-referrer="":http-user-agent="",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-#EXTINF:-1 tvg-id="BNChannel.id"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png"group-title="Indonesia;News":http-referrer="https://youtv.live/":http-user-agent="",BN Channel
-#EXTVLCOPT:http-referrer=https://youtv.live/
-https://flv.intechmedia.net/live/ch112.m3u8
-#EXTINF:-1 tvg-id="VTV..uy"tvg-logo="https://i.ibb.co.com/gVBgWFJ/vtv.png"group-title="Indonesia;Indonesia":http-referrer="":http-user-agent="YouTV/1.5.6-prod.release (Linux;Android 7.1.1) ExoPlayerLib/2.12.3",VTV
-#EXTVLCOPT:http-user-agent=YouTV/1.5.6-prod.release (Linux;Android 7.1.1) ExoPlayerLib/2.12.3
-https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 tvg-id="BTV.id"tvg-logo="https://i.ibb.co/WzLwj3X/IMG-20230703-155036.jpg"group-title="Indonesia;Indonesia":http-referrer="":http-user-agent="",B+ TV
 https://tv.btnrwanda.com:3432/live/bpluslive.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png"group-title="Indonesia;Entertainment":http-referrer="":http-user-agent="",Smile TV
