@@ -399,108 +399,7 @@ https://dsgtq5sngxkde.cloudfront.net/reformed/index.m3u8
 
 
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="Berita RTM" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/berita_bckg.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Berita RTM
-https://d25tgymtnqzu8s.cloudfront.net/main/VPxRb6/dl_1080p.m3u8
 
-
-#EXTINF:-1 tvg-id="TV6" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/SALURAN_1920x1080px_TV6.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",TV 6
-
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/ROLL_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",ROLL
-https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/SNAP_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",SNAP
-https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/APETITO_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",APETITO
-https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/LEAD_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",LEAD
-https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/AURA_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",AURA
-https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/FITRAH_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",FITRAH
-https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/JR_CHANNEL.jpg"  group-title="KOKO TV LOKAL" type="live" radio="false",JR.
-https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://www.astro.com.my/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="AstroAwani.my" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Astro_Awani.png"  group-title="KOKO TV LOKAL" type="live" radio="false",Astro Awani
-https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8?c
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/Sooka_Travel_%26_Taste.png" group-title="KOKO TV LOKAL" type="live" radio="false",Travel&Taste 
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Sooka_Drama_Hotpot.png" group-title="KOKO TV LOKAL" type="live" radio="false",Drama Hotpot
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Sooka_Filem_Mantap.png" group-title="KOKO TV LOKAL" type="live" radio="false",Filem Mantap
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1  tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtS7CYLgeH78GQEdoZETZ-aIhXDpfd8c_79w&s" group-title="KOKO TV LOKAL" type="live" radio="false",Lawak Sentral
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-logo="https://telegra.ph/file/5231dea66798aba2c94b7.png"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/Sooka_Drama_Hebat.png" tvg-id="xxx" group-title="KOKO TV LOKAL" type="live" radio="false",DRAMA HEBAT
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id=""  ch-number="136" tvg-logo="https://aqfadtv.xyz/logos/OhMyCeria.png" group-title="KOKO TV LOKAL" type="live" radio="false",Oh My Ceria!
-https://f9169865dbd747b4a24602e856a9c7a2.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/951fbca46ac9b52422f8e3d6d4d6dab33623c3cc/FASTOO_CH7_CERIA/dash.mpd
 
 
 
@@ -2463,12 +2362,30 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 #EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/080/916/979/small/red-live-event-label-with-play-button-icon-for-special-occasion-streaming-and-online-coverage-vector.jpg"  group-title="EVENT LIVE" type="live" radio="false",Waiting Event - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/lwALP3WoUgE/hq720.jpg?v=6b29ed81&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLUJx6obuzxgPb0jdVQ4bOg3quOg" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO: Liga Profesional de Béisbol Colombiano Vaqueros VS... [LIVE - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/VXXhgsmfZzc/hq720.jpg?v=6b34be83&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJE5nVRjM2qENraqWJMUGJuNYXew" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 INDONESIA vs YEMEN | REWATCH AFC U17 ASIAN CUP 2025 [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=lwALP3WoUgE&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/lwALP3WoUgE/hq720.jpg?v=6b29ed81&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLUJx6obuzxgPb0jdVQ4bOg3quOg" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO: Liga Profesional de Béisbol Colombiano Vaqueros VS... [LIVE - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=VXXhgsmfZzc&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/VXXhgsmfZzc/hq720.jpg?v=6b34be83&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJE5nVRjM2qENraqWJMUGJuNYXew" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 INDONESIA vs YEMEN | REWATCH AFC U17 ASIAN CUP 2025 [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=lwALP3WoUgE&stream=2
+https://kocet.my.id/event/yt/stream.m3u8?id=VXXhgsmfZzc&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/XRE86DFJJbA/hq720.jpg?v=6b34b180&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBE5Srrd8jYF4i1gUrBeRvsZlNQEg" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 KOREA vs INDONESIA | REWATCH AFC U17 ASIAN CUP 2025 [LIVE - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=XRE86DFJJbA&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/XRE86DFJJbA/hq720.jpg?v=6b34b180&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBE5Srrd8jYF4i1gUrBeRvsZlNQEg" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 KOREA vs INDONESIA | REWATCH AFC U17 ASIAN CUP 2025 [LIVE - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=XRE86DFJJbA&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/XvhunSrqvKI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBixKisShlG_orSJeNiNTHaD2hqYw" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 INDONESIA vs DPR KOREA | REWATCH AFC U17 ASIAN CUP 2025 [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=XvhunSrqvKI&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/XvhunSrqvKI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBixKisShlG_orSJeNiNTHaD2hqYw" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 INDONESIA vs DPR KOREA | REWATCH AFC U17 ASIAN CUP 2025 [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=XvhunSrqvKI&stream=2
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/9zW8xZ5EMv4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtJ8SFmspe4NoD-OK01qOhhkm_KA" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 AFGHANISTAN vs INDONESIA | REWATCH AFC U17 ASIAN CUP 2025 [Upcoming | Tayang: Segera - STREAM 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=9zW8xZ5EMv4&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/9zW8xZ5EMv4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtJ8SFmspe4NoD-OK01qOhhkm_KA" group-title="EVENT YOUTUBE" type="live" radio="false",🔴 AFGHANISTAN vs INDONESIA | REWATCH AFC U17 ASIAN CUP 2025 [Upcoming | Tayang: Segera - STREAM 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://kocet.my.id/event/yt/stream.m3u8?id=9zW8xZ5EMv4&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/KUBtboiPZhw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDn1LfSyp3U4ChBYWVK_2bv2Ixftg" group-title="EVENT YOUTUBE" type="live" radio="false",EN VIVO: Liga Profesional de Béisbol Colombiano Tigres VS... [Upcoming | Tayang: 01-05-2027 - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=KUBtboiPZhw&stream=1
@@ -2643,225 +2560,37 @@ https://kocet.my.id/event/yt/stream.m3u8?id=IUcO1pPutbo&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/IUcO1pPutbo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAXbGimbOijaaQI9J0VI0AJQYbqg" group-title="EVENT YOUTUBE" type="live" radio="false",MKE ANKARAGÜCÜ T.E.B. - GÖLBAŞI İNCEK SPOR Uzman Posta... [Upcoming | Tayang: 01-02-2027 - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=IUcO1pPutbo&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/uvnCYQGpdsg/hq720.jpg?v=6b344015&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhcxFW64Op3eAfrwfocY4SkbyxTw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Nataru 2026/2027: Ujian Ketahanan Pasokan Energi |... [LIVE - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/uKUD8R3kvmw/hq720.jpg?v=6b34cff1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACllPQBryei40tbNiIInbxXJyULw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Amran Tunggu Keppres Untuk Pimpin Satgas Investasi |... [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=uvnCYQGpdsg&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/uvnCYQGpdsg/hq720.jpg?v=6b344015&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhcxFW64Op3eAfrwfocY4SkbyxTw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Nataru 2026/2027: Ujian Ketahanan Pasokan Energi |... [LIVE - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=uKUD8R3kvmw&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/uKUD8R3kvmw/hq720.jpg?v=6b34cff1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACllPQBryei40tbNiIInbxXJyULw" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Amran Tunggu Keppres Untuk Pimpin Satgas Investasi |... [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=uvnCYQGpdsg&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zZtKkbnpdDE/hq720.jpg?v=6b346951&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_9aEuuPS5n2W-OYq8PK8Zi53DWQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Stok Pangan Aman, Harga Tetap Dikawal | NEU [LIVE - STREAM 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=zZtKkbnpdDE&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/zZtKkbnpdDE/hq720.jpg?v=6b346951&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_9aEuuPS5n2W-OYq8PK8Zi53DWQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Stok Pangan Aman, Harga Tetap Dikawal | NEU [LIVE - STREAM 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=zZtKkbnpdDE&stream=2
+https://kocet.my.id/event/yt/stream.m3u8?id=uKUD8R3kvmw&stream=2
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=1
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/nTVWUuQsXzE/hq720.jpg?v=6ae81401&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOAuGItWgTIa6wRybY8OQ3NDtKjA" group-title="EVENT YOUTUBE" type="live" radio="false",LIVE STREAMING 24 JAM NUSANTARA TV [LIVE - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://kocet.my.id/event/yt/stream.m3u8?id=nTVWUuQsXzE&stream=2
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/li41riIW-H0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2O0R7S7--hMMQpVDZOXDq_sQ-xQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Semarang 2027: Di Balik Kalender Event, Ada Ekonomi... [Upcoming | Tayang: Segera - STREAM 1]
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Z-pQpvGxptM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA57bZkgIjO7njLs2lOyHTcJm78vQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Ekonomi 2027 Kuat, Dompet Selamat? | SUARA NUSANTARA [Upcoming | Tayang: Segera - STREAM 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=li41riIW-H0&stream=1
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/li41riIW-H0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2O0R7S7--hMMQpVDZOXDq_sQ-xQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Semarang 2027: Di Balik Kalender Event, Ada Ekonomi... [Upcoming | Tayang: Segera - STREAM 2]
+https://kocet.my.id/event/yt/stream.m3u8?id=Z-pQpvGxptM&stream=1
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/Z-pQpvGxptM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA57bZkgIjO7njLs2lOyHTcJm78vQ" group-title="EVENT YOUTUBE" type="live" radio="false",[LIVE] Ekonomi 2027 Kuat, Dompet Selamat? | SUARA NUSANTARA [Upcoming | Tayang: Segera - STREAM 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://kocet.my.id/event/yt/stream.m3u8?id=li41riIW-H0&stream=2
+https://kocet.my.id/event/yt/stream.m3u8?id=Z-pQpvGxptM&stream=2
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50WUENdk_2iYr7GZzgvQRTHJCxRMOCSaQqKHmCZ6evA&s=10"  group-title="EVENT JUDOL" type="live" radio="false",10:00 30/12 CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026 | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546741_hd/1798546741_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png"  group-title="EVENT JUDOL" type="live" radio="false",10:00 30/12 Portland Trail Blazers vs Brooklyn Nets | Cú [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546690_hd/1798546690_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png"  group-title="EVENT JUDOL" type="live" radio="false",10:00 30/12 Sacramento Kings vs Philadelphia 76ers | Ben [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546659_hd/1798546659_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/YNzyDZjl-xC30mm91.png"  group-title="EVENT JUDOL" type="live" radio="false",10:00 30/12 Toronto Maple Leafs vs Anaheim Ducks | Ngu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798547026_hd/1798547026_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png"  group-title="EVENT JUDOL" type="live" radio="false",10:30 30/12 Los Angeles Lakers vs Houston Rockets | Vịt [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546712_hd/1798546712_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6eae40b446299cfb06316430ae387475.png"  group-title="EVENT JUDOL" type="live" radio="false",11:00 01/01 Auckland FC vs Adelaide United (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png"  group-title="EVENT JUDOL" type="live" radio="false",11:45 01/01 Kashima Antlers vs Gamba Osaka (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png"  group-title="EVENT JUDOL" type="live" radio="false",12:50 30/12 Brisbane Roar Women vs Perth Glory Women (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/56fd66bc-5edb-4e56-a2d8-1d2eb15818c6"  group-title="EVENT JUDOL" type="live" radio="false",12:50 30/12 Brisbane Roar Women vs Perth Glory Women (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/brisbanew-perthw-ausw/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png"  group-title="EVENT JUDOL" type="live" radio="false",13:00 01/01 Newcastle Jets Women vs Wellington Phoenix Women (Gà Siêu Quỷ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png"  group-title="EVENT JUDOL" type="live" radio="false",14:00 01/01 North District vs Eastern SC (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png"  group-title="EVENT JUDOL" type="live" radio="false",15:00 30/12 Ayutthaya FC vs Ratchaburi FC (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png"  group-title="EVENT JUDOL" type="live" radio="false",15:00 01/01 Western Sydney Wanderers FC vs Macarthur FC (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a4a98c9-f517-4821-adf8-0c50d5affa3b"  group-title="EVENT JUDOL" type="live" radio="false",15:00 30/12 Ayutthaya United vs Ratchaburi FC (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/ayut-ratcha-thalc/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/fd1ef26f7174d02a5a30dbe9e69b45f9.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 30/12 Brisbane Bullets vs Adelaide 36ers | Cầy [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798385745_hd/1798385745_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png"  group-title="EVENT JUDOL" type="live" radio="false",15:30 01/01 Tasmania JackJumpers vs Perth Wildcats | Vịt [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546332_hd/1798546332_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/brisbane-roar.png"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar FC vs Perth Glory FC | Trĩ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798383998_hd/1798383998_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/399_brisbane-roar-fc.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar vs Perth Glory | Bóng đá | A-League Men | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/399_brisbane-roar-fc.jpg"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar vs Perth Glory | Bóng đá | A-League Men | BLV BLV Khô Cay | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar vs Perth Glory (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/728a3b2a-ca5a-4262-b0ea-9cc9faa915dc"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar vs Perth Glory (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/brisbane-perth-aleague/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 [ - ] Brisbane Roar vs Perth Glory [VĐQG Úc] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnprazZlZ3V4bWZ4OGJ3amJubjVpeXRuZA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 [ - ] Brisbane Roar vs Perth Glory [VĐQG Úc] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnJxZ3J4YmpvNjN0ZjR2bnphNDU2NnptMA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 [ - ] Brisbane Roar vs Perth Glory [VĐQG Úc] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnF3bmF4a3c5Z3F6ZGIxcHBkdTB3ZDl5Nw/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh3vxvqg8n/image/small"  group-title="EVENT JUDOL" type="live" radio="false",15:40 30/12 Brisbane Roar vs Perth Glory (LÝ LẠNH LÙNG) [geo]
-https://pull1.digitalcdn.net/live/681be68ccbd942649bf36a368b345c63/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 30/12 IBK Nữ vs Daejeon JKJ Nữ | Sún [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798386170_hd/1798386170_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 30/12 Ulsan Hyundai Mobis Phoebus vs Daegu KoGas Pegasus | Nem [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798385773_hd/1798385773_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 30/12 IBK Women vs Daejeon JKJ Women (LÝ LIỀU LĨNH) [geo]
-https://pull1.digitalcdn.net/live/12871e178d7942c8a33341427de397aa/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jkzICadM-bRJembjh.png"  group-title="EVENT JUDOL" type="live" radio="false",17:00 30/12 U19 Thanh Hóa vs U19 Sông Lam Nghệ An (LÝ LONG ) [geo]
-https://pull1.digitalcdn.net/live/e925c8b1592f48cda5f913b52886b2ec/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/d9402c45678d1909b21345896cbdf526.png"  group-title="EVENT JUDOL" type="live" radio="false",16:00 30/12 [ - ] Zwekapin FC Women vs Myawady FC Women [Australia A-League] [HLS]
+https://lilive1.eu.cc/hls/maya-6bc0720dca7ac4afb58d3f6f.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/buriram-united.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Buriram United vs Bangkok Glass | Trĩ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798384023_hd/1798384023_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/chiangrai-united.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Chiangrai United vs Port FC | Tỵ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798384053_hd/1798384053_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7565_buriram-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Buriram vs Pathum United | Bóng đá | Thai League 1 | BLV BLV Tam Mao | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/378_chiangrai-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Chiangrai Utd vs Port MTI FC | Bóng đá | Thai League 1 | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7565_buriram-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Buriram vs Pathum United | Bóng đá | Thai League 1 | BLV BLV Tam Mao | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/378_chiangrai-united.jpg"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Chiangrai Utd vs Port MTI FC | Bóng đá | Thai League 1 | BLV BLV Khô Cá | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Singha Chiangrai United vs Port FC (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Buriram United vs BG Pathum United (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/buri-pathum-thait1/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Chiangrai United vs Port FC (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/chiang-port-thait1/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 [ - ] Buriram United vs BG Pathum United [VĐQG Thái Lan] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NjQ4MTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVod3pkNDl5a2JhNnM3NGE0b3owazU0dA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/singha-chiangrai-united-8295"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 [ - ] Singha Chiangrai United vs Port FC [VĐQG Thái Lan] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NjQ4MzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhmMTQwaWNsb2kyemthMmllaWdhbmZnOA/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small"  group-title="EVENT JUDOL" type="live" radio="false",18:00 30/12 Buriram United vs BG Pathum United (LÝ LA LÀNG) [geo]
-https://pull1.digitalcdn.net/live/11f078bf08194bde89da303129c73b4e/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 30/12 Guangzhou Loong Lions vs Beijing Shougang Ducks | Ngu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798386042_hd/1798386042_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 30/12 NanJing Monkey Kings vs Tianjin Pioneers | Cú [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798386063_hd/1798386063_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 30/12 QingDao Eagles vs Shanghai Jiushi Sharks | Chồn [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798386122_hd/1798386122_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1cb8d991c7b1dbf8f56adbb08619f919.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 30/12 SiChuan Jingqiang Blue Whales vs Shandong Hi-Speed Kirin | Cầy [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798386148_hd/1798386148_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 30/12 Zhejiang Lions vs Jilin Northeast Tigers | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798385806_hd/1798385806_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 01/01 Guangzhou Loong Lions vs Suzhou Dragons Kentier | Ngu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546358_hd/1798546358_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG"  group-title="EVENT JUDOL" type="live" radio="false",18:35 01/01 Tianjin Pioneers vs SiChuan Jingqiang Blue Whales | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798546412_hd/1798546412_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png"  group-title="EVENT JUDOL" type="live" radio="false",18:35 03/01 QingDao Eagles vs Suzhou Dragons Kentier | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bg-pathum-united.png"  group-title="EVENT JUDOL" type="live" radio="false",19:00 30/12 Avotthava PK vs Ratchaburi FC | Tèo [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798578253_hd/1798578253_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5306_kuching-city.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:15 30/12 Kuching City FC vs Penang | Bóng đá | Super League | BLV BLV Khô Cóc | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5306_kuching-city.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:15 30/12 Kuching City FC vs Penang | Bóng đá | Super League | BLV BLV Khô Cóc | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png"  group-title="EVENT JUDOL" type="live" radio="false",19:15 30/12 Kuching City FC vs Penang FC (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f"  group-title="EVENT JUDOL" type="live" radio="false",19:15 30/12 Kuching City FC vs Penang FC (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/kuching-penang-massup/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small"  group-title="EVENT JUDOL" type="live" radio="false",19:15 30/12 Kuching City FC vs Penang (LÃM LÀNG) [geo]
-https://pull1.digitalcdn.net/live/031e5550a15849289cad84e201c54ae8/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfe8cbdf8348f0ce663a2eabe2f59dcd.png"  group-title="EVENT JUDOL" type="live" radio="false",19:20 30/12 Al Saqer vs Hajer (Gà Siêu Péo) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/millwall.png"  group-title="EVENT JUDOL" type="live" radio="false",19:30 01/01 Millwall vs Wolves | Mason [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798545975_hd/1798545975_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png"  group-title="EVENT JUDOL" type="live" radio="false",19:30 01/01 Millwall vs Wolverhampton Wanderers (Gà Siêu Đô) [HLS]
@@ -2869,7 +2598,7 @@ https://pzhgifbkllliv.vcdn.cloud/1798545975_hd/1798545975_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://m.dongqiudi.com/_zb/img/vcg/VCG111688702116-m.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:40 30/12 Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 | Nem [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798386218_hd/1798386218_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6336_damac.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:40 30/12 Damac vs Al Jabalain | Bóng đá | Division 1 | BLV Khầy Lương Khô | Main
@@ -2885,7 +2614,7 @@ https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/abha.png"  group-title="EVENT JUDOL" type="live" radio="false",19:50 01/01 Abha vs Al-Fateh SC | Hấu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798546073_hd/1798546073_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png"  group-title="EVENT JUDOL" type="live" radio="false",19:50 01/01 Abha vs Al Fateh (Gà Siêu Bệu) [HLS]
@@ -2893,11 +2622,11 @@ https://pzhgifbkllliv.vcdn.cloud/1798546073_hd/1798546073_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-wahdauae.png"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 Al Wahda vs Hatta | Hấu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798384545_hd/1798384545_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/shabab-al-ahli.png"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 Shabab Al Ahli vs Ittihad Kalba | Súp [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798384580_hd/1798384580_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/393_al-wahda.jpg"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 Al Wahda vs Hatta | Bóng đá | Pro League | BLV BLV Khô Cay | Main
@@ -2926,16 +2655,24 @@ https://live2.zktsva.app/live/931452.m3u8
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6632daa0-788b-4421-ae5d-ab64247f5073"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 Shabab Al Ahli vs Ittihad Kalba FC (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/shabab-itti-uaepro/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/21da55d164e80f29bdfd9f8cef55a76b.png"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 [ - ] Al Wahda(UAE) vs Hatta [Oman Professional League] [HLS]
+https://lilive1.eu.cc/hls/maya-1c41fbfdc10c335276e58c13.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/05e87b1dbb904915a4a97fc095b73d20.png"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 [ - ] Shabab Al Ahli vs Ittihad Kalba FC [Oman Professional League] [HLS]
+https://lilive1.eu.cc/hls/maya-fde6b076a9b07d482da10c81.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small"  group-title="EVENT JUDOL" type="live" radio="false",19:55 30/12 Shabab Al Ahli vs Ittihad Kalba FC (LÝ LÈO ) [geo]
-https://pull1.digitalcdn.net/live/80a85429e86d4c54807f019bd645b382/index.m3u8
+https://pull.digitalcdn.net/live/80a85429e86d4c54807f019bd645b382/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png"  group-title="EVENT JUDOL" type="live" radio="false",20:00 30/12 Al-Baqaa vs Shabab Al Ordon (Gà Siêu Đô) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64qiJhL1b9QhY0HdXO7lRuGl9wqi7Nq9E-Cy4wQczSg&s"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al Naft vs Al Zawara | Tèo [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jcDwiYCN-SUoVDTGC.png"  group-title="EVENT JUDOL" type="live" radio="false",20:00 30/12 Al Buqaa vs Shabab Al Ordon (Nếp Cẩm) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/c6ab1000cdf1cf451a95c235150901b0.png"  group-title="EVENT JUDOL" type="live" radio="false",20:00 30/12 [ - ] Al-Baqaa vs Shabab Al Ordon [United Arab Emirates Adnoc Pro-League] [HLS]
+https://lilive1.eu.cc/hls/maya-4b4362de71a924ebbb82d441.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64qiJhL1b9QhY0HdXO7lRuGl9wqi7Nq9E-Cy4wQczSg&s"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al Naft vs Al Zawara | Bee [HD]
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798385618_hd/1798385618_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1798619375_hd/1798619375_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al-Mina'a SC vs Al Shorta (Gà Siêu Bệu) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -2950,28 +2687,44 @@ https://live2.zktsva.app/live/301263.m3u8
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/396940ff-72d9-4bc6-820b-0e7f97fab229"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al-Naft SC vs Al Zawraa (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/naft-zawraa-irq/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8IIhl0Qq-KptdoeRG.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al Minaa vs Al Shorta (Nobita) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/8f6a96375a4c1fb7540460af4bd51c27.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 [ - ] Al-Mina'a SC vs Al Shorta [Iraq Stars League] [HLS]
+https://lilive1.eu.cc/hls/maya-f361f2e072e04679241ba4d9.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/e705b2f0f397a980fc71a0529cb972f8.png"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 [ - ] Al-Naft SC vs Al Zawraa SC [Italy Amateur Eccellenza Puglia] [HLS]
+https://lilive1.eu.cc/hls/maya-775ffa70a778bfdcb8edf39e.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv8z3repz/image/small"  group-title="EVENT JUDOL" type="live" radio="false",20:30 30/12 Al-Minaa SC vs Al Shorta (LÝ LẠNH LÙNG) [geo]
-https://pull1.digitalcdn.net/live/032e6baddf4e478584a8e85b809486d7/index.m3u8
+https://pull.digitalcdn.net/live/032e6baddf4e478584a8e85b809486d7/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pGjNfA0jq3_1lc0Airq6mfxS-5D1i8xyOYVYw-D27U7wpt8SNujZ_BdODKX2ngAZoN0W_JlcY70=s900-c-k-c0x00ffffff-no-rj"  group-title="EVENT JUDOL" type="live" radio="false",21:00 30/12 Quads Kickstarter vs Quads Kickstarter | Ngu [HD]
+#EXTVLCOPT:http-referrer=https://giovang.click/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798606818_hd/1798606818_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png"  group-title="EVENT JUDOL" type="live" radio="false",21:00 01/01 Neom SC vs Al Ahli SC (Gà Siêu Ngố) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GArR1dCa-CATmi5yJ.png"  group-title="EVENT JUDOL" type="live" radio="false",21:40 30/12 Al Adalah vs Al Zulfi | Fin [HD]
+#EXTVLCOPT:http-referrer=https://giovang.click/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798606394_hd/1798606394_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png"  group-title="EVENT JUDOL" type="live" radio="false",21:40 30/12 Al-Adalah vs Al Zulfi (Gà Ô Long) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/MgWJ84Pq-CATmi5yJ.png"  group-title="EVENT JUDOL" type="live" radio="false",21:40 30/12 Al Adalah vs Al Zulfi (Bút Chì) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small"  group-title="EVENT JUDOL" type="live" radio="false",21:40 30/12 Al-Adalah vs Al Zulfi (LÝ LONG) [geo]
-https://pull1.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
+https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/birmingham-city.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 01/01 Birmingham vs Portsmouth | Hấu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798546204_hd/1798546204_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bristol-city.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 01/01 Bristol City vs West Ham United | Ngọng [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798546243_hd/1798546243_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/southampton.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 01/01 Southampton vs Cardiff City | Tèo [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798546272_hd/1798546272_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/028b628544b64ba8a37e771161c90b9a.png"  group-title="EVENT JUDOL" type="live" radio="false",22:00 01/01 Birmingham City vs Portsmouth (Gà Siêu Bệu) [HLS]
@@ -3007,7 +2760,7 @@ https://live2.zktsva.app/live/795819.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-jazirauae.png"  group-title="EVENT JUDOL" type="live" radio="false",22:45 30/12 Al-Jazira(UAE) vs Baniyas | Tỵ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-referrer=https://giovang.click/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798385706_hd/1798385706_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7826_al-jazira.jpg"  group-title="EVENT JUDOL" type="live" radio="false",22:45 30/12 Al Jazira vs Bani Yas | Bóng đá | Pro League | BLV BLV Khô Cá | Main
@@ -3024,8 +2777,14 @@ https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-j
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8"  group-title="EVENT JUDOL" type="live" radio="false",22:45 30/12 Al-Jazira(UAE) vs Baniyas Club (NGƯỜI CAT) [hls]
 https://hls.lauthaitv.cc/live/jazira-bani-uaepro/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/9352b8e0b9515b84abf716a32c42777e.png"  group-title="EVENT JUDOL" type="live" radio="false",22:45 30/12 [ - ] Al-Jazira(UAE) vs Baniyas Club [United Arab Emirates Adnoc Pro-League] [HLS]
+https://lilive1.eu.cc/hls/maya-5641184900798a45cba07742.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small"  group-title="EVENT JUDOL" type="live" radio="false",22:45 30/12 Al Jazira vs Baniyas Club (LÝ LÈO ) [geo]
-https://pull1.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8
+https://pull.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8t0XF0eM-K8APFB8k.png"  group-title="EVENT JUDOL" type="live" radio="false",23:00 30/12 Al Faisaly Amman vs Al Salt | Hấu [HD]
+#EXTVLCOPT:http-referrer=https://giovang.click/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798614965_hd/1798614965_hd@720p.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27e1bfe40810453c59c7cd66fffd2418.png"  group-title="EVENT JUDOL" type="live" radio="false",23:00 30/12 Al Quwa Al Jawiya vs Al Jolan SC (Gà Siêu Tốc) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3043,7 +2802,7 @@ https://hls.lauthaitv.cc/live/quwa-jolan-irq/index.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8e66dc-11ed-4b16-8d46-e72247cc524c"  group-title="EVENT JUDOL" type="live" radio="false",23:00 30/12 Wydad Temara vs Raja Club Athletic (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/wydad-raja-botalo/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhk6o5qg8n/image/small"  group-title="EVENT JUDOL" type="live" radio="false",23:00 30/12 Newroz SC(IRQ) vs Erbil (LÃM LÀNG) [geo]
-https://pull1.digitalcdn.net/live/0558160c147b415f9462253d6369e4e0/index.m3u8
+https://pull.digitalcdn.net/live/0558160c147b415f9462253d6369e4e0/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png"  group-title="EVENT JUDOL" type="live" radio="false",23:30 01/01 Al Nassr vs Al Hilal (Gà Siêu Phệ + Gà Siêu Quỷ) [HLS]
 #EXTVLCOPT:http-referrer=https://gavang33.ag/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3056,8 +2815,6 @@ https://live2.zktsva.app/live/931452.m3u8
 https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV Ricky
 https://stm6dad62063600.stream.hdplaylink.com/sklive/ricky/playlist.m3u8
-#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",SaoKeTV X31 Hd 1111
-https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play 1 - Chuỗi Thể thao và Giải trí
 http://tv.close.vn:8122/udp/225.1.1.2:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi"  group-title="EVENT JUDOL" type="live" radio="false",FPT Play 2
@@ -3168,6 +2925,10 @@ https://broadcaster-station.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/
 https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico"  group-title="EVENT JUDOL" type="live" radio="false",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",Man City lo không giữ nổi Haaland, săn "số 9" cùng MU - Arsenal (Clip 1 phút Bóng đá 24H)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-30/1798613951-bantin1phut3012_720p.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",Tuyển Việt Nam: HLV Kim Sang Sik mừng và lo gì sau lượt đi V-League
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -3176,6 +2937,10 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-29/1798535570-code8_720p.
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-28/1798446781-video9x16-1080.m3u8
+#EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",Al Nassr - Al Wasl: Kịch tính 3 bàn và thẻ đỏ (Cúp C1 châu Á)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-28/cp_special_video_ban_quyen_khac-1798395076-alnassr-alwasl1.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="EVENT JUDOL" type="live" radio="false",Everton - Sunderland: Siêu phẩm sút xa, trận thứ 600 buồn thảm của Moyes (Ngoại hạng Anh)
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
