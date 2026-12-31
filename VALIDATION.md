@@ -68,6 +68,12 @@ setelah bukti yang cukup, dan kembali otomatis begitu hidup lagi.
    sedikitnya 50 stream), run itu dianggap tidak dapat dipercaya dan **tidak mengubah riwayat
    sama sekali**. Jaringan runner yang bermasalah tidak bisa mengosongkan playlist.
 6. Channel yang sudah tidak ada di sumber dilupakan dari riwayat.
+7. **Channel yang dikecualikan tidak pernah diberi hitungan dan tidak pernah dikeluarkan.**
+   Pemeriksaan berjalan dari server GitHub di luar negeri, jadi gagal dari sana belum tentu
+   berarti channel mati untuk Anda. Dikecualikan otomatis: channel yang namanya bertanda
+   `[Geo-blocked]` (atau `[Geo-restricted]`), karena sumbernya sendiri menyatakan channel itu
+   hanya bisa dibuka dari wilayah tertentu. Sisanya bisa Anda daftarkan di
+   `data/quarantine_exempt.txt` (lihat di bawah).
 
 **Yang dikeluarkan dan yang tidak**
 
@@ -89,7 +95,23 @@ file berubah di setiap run.
 `quarantine` (JSON), dan sheet "Removed (offline)" (XLSX): nama, URL, status terakhir, jumlah
 pemeriksaan mati, dan sejak kapan gagal.
 
+**Mengecualikan channel atau penyedia tertentu:** isi `data/quarantine_exempt.txt`, satu entri
+per baris (baris `#` diabaikan):
+
+```
+host:edge.metrotvnews.com      hostname persis
+host:*.dens.tv                 dens.tv beserta semua subdomainnya
+name:Metro TV HD               nama channel persis (huruf besar/kecil diabaikan)
+```
+
+Cara memastikan channel perlu dikecualikan: buka URL-nya dari HP atau PC di Indonesia. Jika bisa
+diputar di sana tetapi muncul di laporan "Offline Channels Removed", daftarkan di berkas itu.
+Pengecualian berlaku segera: `merge` langsung menampilkan kembali channel yang sebelumnya
+dikeluarkan, dan run penuh berikutnya menghapus catatannya. Berkas yang salah format diabaikan
+dengan peringatan (aturan `[Geo-blocked]` tetap berlaku).
+
 **Mengendalikan:**
+
 
 - Matikan seluruhnya: `IPTV_QUARANTINE_STRIKES=0`.
 - Kembalikan satu channel secara manual: hapus entrinya dari `data/validation_history.json`.

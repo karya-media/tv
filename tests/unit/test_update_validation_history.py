@@ -7,6 +7,7 @@ from iptv_manager.application.use_cases.update_validation_history import (
     UpdateValidationHistoryUseCase,
 )
 from iptv_manager.domain.entities.channel import Channel
+from iptv_manager.domain.entities.quarantine_exemptions import QuarantineExemptions
 from iptv_manager.domain.entities.stream_validation_result import (
     StreamStatus,
     StreamValidationResult,
@@ -188,3 +189,54 @@ class TestNetworkOutageGuard:
 
         assert update.skipped_reason is None
         assert len(update.history.entries) == 3
+
+
+class TestExemptions:
+    def _exempt_run(self, history, results, at, exemptions):
+        return UpdateValidationHistoryUseCase().execute(
+            history, results, now=at, policy=POLICY, exemptions=exemptions
+        )
+
+    def test_an_exempt_channel_never_gets_a_strike(self):
+        exemptions = QuarantineExemptions(names=frozenset({"a"}))
+        history = ValidationHistory()
+        for i in range(6):
+            update = self._exempt_run(
+                history, [_result(StreamStatus.OFFLINE)], T0 + i * 2 * HOUR, exemptions
+            )
+            history = update.history
+
+        assert history.entries == {}
+        assert update.newly_quarantined == []
+
+    def test_a_geo_tagged_channel_is_exempt_by_default(self):
+        tagged = _result(StreamStatus.DNS_ERROR, name="Kompas TV [Geo-blocked]")
+        update = self._exempt_run(ValidationHistory(), [tagged], T0, QuarantineExemptions())
+
+        assert update.history.entries == {}
+
+    def test_an_existing_record_is_dropped_once_the_channel_becomes_exempt(self):
+        history = ValidationHistory()
+        for i in range(3):
+            history = _run(history, [_result(StreamStatus.OFFLINE)], T0 + i * 2 * HOUR).history
+        assert history.quarantined_urls(3) == {URL}
+
+        update = self._exempt_run(
+            history,
+            [_result(StreamStatus.OFFLINE)],
+            T0 + 10 * HOUR,
+            QuarantineExemptions(hosts=frozenset({"x.com"})),
+        )
+
+        assert update.history.entries == {}
+
+    def test_other_channels_are_still_tracked(self):
+        other = _result(StreamStatus.OFFLINE, url="http://y.com/b.m3u8", name="B")
+        update = self._exempt_run(
+            ValidationHistory(),
+            [_result(StreamStatus.OFFLINE), other],
+            T0,
+            QuarantineExemptions(hosts=frozenset({"x.com"})),
+        )
+
+        assert list(update.history.entries) == ["http://y.com/b.m3u8"]
